@@ -22,7 +22,7 @@ callout-appearance: simple
 
 ![](libs/_Images/Schnittstelle_Rose.png){style="width:40%"}
 
-[Quelle: biogartenliving.de/rosen-schneiden/]{style="font-size: 1.1rem"}
+[Quelle: biogartenliving.de/rosen-schneiden/]{style="font-size: 1rem"}
 
 :::
 
@@ -30,7 +30,8 @@ callout-appearance: simple
 
 ![](libs/_Images/PCIe_J1900_SoC_ITX_Mainboard_IMG_1820.jpg){style="width:60%"}
 
-[PCIe-Schacht für variable Busbreiten, Wikimedia Commons, Urheber Hans Haase]{style="font-size: 1.1rem"}
+[PCIe-Schacht für variable Busbreiten]{.fragment style="font-size: 1.6rem"}  
+[Wikimedia Commons, Urheber Hans Haase]{style="font-size: 1rem"}
 
 :::
 ::::
@@ -44,10 +45,10 @@ callout-appearance: simple
 :::
 
 
-## Ziele
+## Ziele {.hidden}
 
 - Grundprinzipien von REST und SOAP kennen
-- Unterschiede erklären und begründen koennen, wann welcher Ansatz geeignet ist
+- Unterschiede erklären und begründen können, wann welcher Ansatz geeignet ist
 
 Kurz:
 
@@ -55,12 +56,42 @@ Kurz:
 - SOAP wird in Enterprise-Umgebungen verwendet
 
 
-## Themenkreise
+## Themenkreise {.hidden}
 
 | Nr. | Themenkreis | Schwerpunkt |
 |-----|-------------|-------------|
 | 1 | REST | Ressourcenorientierte Webservices, HTTP-Methoden, Statelessness |
 | 2 | SOAP | XML-basierte Webservices, WSDL, Envelope-Struktur |
+
+
+## Ziele
+
+- HTTP-Methoden kennen und anwenden können:  
+  `GET, POST, PUT, PATCH, DELETE`
+- REST-APIs abfragen und die Ergebnisse weiterverarbeiten können
+- Eigene REST-APIs erstellen
+- SOAP kennen und von REST abgrenzen können
+
+
+## HTTP-Methoden
+
+CRUD = **C**reate - **R**ead - **U**pdate - **D**elete
+
+::: {style="font-size: 1.9rem"}
+
+| HTTP-Methode | CRUD-Operation | Beschreibung |
+|-------------|---------------|-------------|
+| GET | Read | Ressource abrufen |
+| POST | Create | Neue Ressource erstellen |
+| PUT | Update | Ressource vollständig ersetzen |
+| PATCH | Update (teilweise) | Ressource teilweise ändern |
+| DELETE | Delete | Ressource löschen |
+
+:::
+
+::: notes
+Vgl. Lernkarte AP2 2025 Nr. 116: ohne HTML, nur CRUD
+:::
 
 
 ## REST: Definition
@@ -70,19 +101,45 @@ Kurz:
 - REST = *Representational State Transfer*
 
 
-## REST: 6 Prinzipien
+## REST APIs: Grundlagen
+
+:::: {style="font-size: 1.9rem"}
+
+Grundlagen siehe [LF7: REST](https://johannesloetzsch.github.io/LF7/rest.html)
+
+::: incremental
+
+- REST = *Representational State Transfer*  
+- API = *Application Programming Interface*  
+- REST-API: Set von Regeln und Konventionen für den Aufbau von Webdiensten
+- Nutzt **Standard-HTTP-Methoden** (wie `GET, POST, PUT, DELETE`) zur Interaktion mit Ressourcen, die durch **eindeutige URLs** identifiziert werden
+- Zustandslos: jede Anfrage enthält alle Informationen, die benötigt werden, um sie zu bearbeiten, ohne sich auf frühere Anfragen zu beziehen
+
+:::
+::::
+
+::: notes
+Lernkarte AP2 2025 Nr. 163
+:::
+
+
+## REST APIs: 6 Prinzipien
 
 ::: {style="font-size: 1.8rem"}
 
 | Prinzip | Bedeutung |
 |---------|-----------|
 | Client-Server | Klare Trennung von Client und Server |
-| Stateless (Zustandslos) | Jede Anfrage enthält alle nötige Information, Server speichert keinen Client-Zustand |
-| Cacheable | Antworten können zwischengespeichert werden |
-| Uniform Interface | Einheitliche Schnittstelle (URLs, HTTP-Methoden) |
-| Layered System | Mehrschichtige Architektur möglich (z.B. Load Balancer dazwischen) |
-| Code on Demand (optional) | Server kann ausführbaren Code an Client senden |
+| *Stateless* (Zustandslos) | Jede Anfrage enthält alle nötige Information, Server speichert keinen Client-Zustand |
+| *Cacheable* | Antworten können zwischengespeichert werden, um Leistung zu verbessern |
+| *Uniform Interface* | Einheitliche Schnittstelle (URLs, HTTP-Methoden) |
+| *Layered System* | Mehrschichtige Architektur möglich (z.B. Load Balancer dazwischen); gewährleistet Flexibilität |
+| *Code on Demand* (optional) | Server kann ausführbaren Code an Client senden |
 
+:::
+
+::: notes
+Lernkarte AP2 2025 Nr. 164
 :::
 
 
@@ -92,7 +149,7 @@ CRUD = **C**reate - **R**ead - **U**pdate - **D**elete
 
 ::: {style="font-size: 1.8rem"}
 
-| HTTP-Methode | CRUD-Operation | Beschreibung | Beispiel |
+| HTTP-Methode | CRUD-Operation | Beschreibung | REST-Beispiel |
 |-------------|---------------|-------------|----------|
 | GET | Read | Ressource abrufen | `GET /api/kunden/42` |
 | POST | Create | Neue Ressource erstellen | `POST /api/kunden` |
@@ -100,6 +157,10 @@ CRUD = **C**reate - **R**ead - **U**pdate - **D**elete
 | PATCH | Update (teilweise) | Ressource teilweise ändern | `PATCH /api/kunden/42` |
 | DELETE | Delete | Ressource löschen | `DELETE /api/kunden/42` |
 
+:::
+
+::: notes
+Vgl. Lernkarte AP2 2025 Nr. 116: ohne HTML, nur CRUD
 :::
 
 
