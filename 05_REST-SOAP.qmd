@@ -45,7 +45,7 @@ callout-appearance: simple
 :::
 
 
-## Ziele {.hidden}
+## Ziele {.hide}
 
 - Grundprinzipien von REST und SOAP kennen
 - Unterschiede erklären und begründen können, wann welcher Ansatz geeignet ist
@@ -56,7 +56,7 @@ Kurz:
 - SOAP wird in Enterprise-Umgebungen verwendet
 
 
-## Themenkreise {.hidden}
+## Themenkreise {.hide}
 
 | Nr. | Themenkreis | Schwerpunkt |
 |-----|-------------|-------------|
@@ -77,7 +77,7 @@ Kurz:
 
 CRUD = **C**reate - **R**ead - **U**pdate - **D**elete
 
-::: {style="font-size: 1.9rem"}
+::: {.fragment style="font-size: 1.9rem"}
 
 | HTTP-Methode | CRUD-Operation | Beschreibung |
 |-------------|---------------|-------------|
@@ -90,7 +90,7 @@ CRUD = **C**reate - **R**ead - **U**pdate - **D**elete
 :::
 
 ::: notes
-Vgl. Lernkarte AP2 2025 Nr. 116: ohne HTML, nur CRUD
+Vgl. Lernkarte AP2 2025 Nr. 116: ohne HTTP, nur CRUD
 :::
 
 
