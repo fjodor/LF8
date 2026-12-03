@@ -94,11 +94,20 @@ Vgl. Lernkarte AP2 2025 Nr. 116: ohne HTTP, nur CRUD
 :::
 
 
-## REST: Definition
+## REST: Grundidee
+
+:::: {.incremental style="font-size: 2rem"}
 
 - REST ist ein Architekturstil für verteilte Systeme, der auf dem HTTP-Protokoll basiert
 - Ressourcen werden über URLs identifiziert und mit HTTP-Methoden manipuliert.
 - REST = *Representational State Transfer*
+  + *Representation:* Darstellung einer Ressource in einem bestimmten Format  
+    Server hält Datensatz; Client erhält eine Repräsentation: Darstellung z. B. in JSON
+  + *State*: Zustand; jede Anfrage enthält alle Informationen, die zur Bearbeitung nötig sind; 
+    Server speichert **keine** Sitzungszustände *(session states)* zwischen Anfragen
+  + *Transfer*: Übertragung von Repräsentationen zwischen Client und Server über das Netzwerk
+
+::::
 
 
 ## REST APIs: Grundlagen
@@ -129,7 +138,7 @@ Lernkarte AP2 2025 Nr. 163
 
 | Prinzip | Bedeutung |
 |---------|-----------|
-| Client-Server | Klare Trennung von Client und Server |
+| *Client-Server* | Klare Trennung von Client und Server |
 | *Stateless* (Zustandslos) | Jede Anfrage enthält alle nötige Information, Server speichert keinen Client-Zustand |
 | *Cacheable* | Antworten können zwischengespeichert werden, um Leistung zu verbessern |
 | *Uniform Interface* | Einheitliche Schnittstelle (URLs, HTTP-Methoden) |
