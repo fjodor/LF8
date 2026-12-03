@@ -110,6 +110,22 @@ Vgl. Lernkarte AP2 2025 Nr. 116: ohne HTTP, nur CRUD
 ::::
 
 
+## REST: Grundidee (2)
+
+:::: {.incremental style="font-size: 2rem"}
+
+*Representational State Transfer bedeutet:*
+
+> Der Zustand einer Anwendung wird dadurch verändert, dass Client und Server Repräsentationen von Ressourcen austauschen.
+
+- Ein Client erhält eine Repräsentation einer Ressource
+- Der Client verändert die Ressource gegebenenfalls ...
+- und sendet eine neue Repräsentation zurück an den Server
+- Ein Client arbeitet mit den Darstellungen von Objekten (z. B. JSON-Daten) und verändert damit den Zustand einer Anwendung über HTTP.
+- Warum passt REST so gut zu HTTP-Methoden?
+- HTTP-Methoden wie `GET, POST, PUT und DELETE` beschreiben, wie die Repräsentationen übertragen und verändert werden
+
+
 ## REST APIs: Grundlagen
 
 :::: {style="font-size: 1.9rem"}
