@@ -20,15 +20,15 @@ callout-appearance: simple
 :::: columns
 ::: {.column .fragment}
 
-![](libs/_Images/Schnittstelle_Rose.png){style="width:40%"}
+1) ![](libs/_Images/Schnittstelle_Rose.png){style="width:80%"}
 
-[Quelle: biogartenliving.de/rosen-schneiden/]{style="font-size: 1rem"}
+[Quelle: biogartenliving.de/rosen-schneiden/]{.fragment style="font-size: 1rem"}
 
 :::
 
 ::: {.column .fragment}
 
-![](libs/_Images/PCIe_J1900_SoC_ITX_Mainboard_IMG_1820.jpg){style="width:60%"}
+2) ![](libs/_Images/PCIe_J1900_SoC_ITX_Mainboard_IMG_1820.jpg){style="width:60%"}
 
 [PCIe-Schacht für variable Busbreiten]{.fragment style="font-size: 1.6rem"}  
 [Wikimedia Commons, Urheber Hans Haase]{style="font-size: 1rem"}
@@ -38,14 +38,15 @@ callout-appearance: simple
 
 ::: fragment
 
-`https://example.com/surveys/123/responses`
+3) `https://example.com/surveys/123/responses`
 
-[URL Endpoint, REST API]{style="font-size: 1.6rem"}
+[URL Endpoint, REST API]{.fragment style="font-size: 1.6rem"}
 
 :::
 
+:::: {.content-hidden}
 
-## Ziele {.hide}
+## Ziele
 
 - Grundprinzipien von REST und SOAP kennen
 - Unterschiede erklären und begründen können, wann welcher Ansatz geeignet ist
@@ -63,6 +64,8 @@ Kurz:
 | 1 | REST | Ressourcenorientierte Webservices, HTTP-Methoden, Statelessness |
 | 2 | SOAP | XML-basierte Webservices, WSDL, Envelope-Struktur |
 
+::::
+
 
 ## Ziele
 
@@ -75,7 +78,7 @@ Kurz:
 
 ## HTTP-Methoden
 
-CRUD = **C**reate - **R**ead - **U**pdate - **D**elete
+CRUD = [**C**reate - **R**ead - **U**pdate - **D**elete]{.fragment}
 
 ::: {.fragment style="font-size: 1.9rem"}
 
@@ -96,21 +99,33 @@ Vgl. Lernkarte AP2 2025 Nr. 116: ohne HTTP, nur CRUD
 
 ## REST: Grundidee
 
-:::: {.incremental style="font-size: 2rem"}
+:::: {.incremental style="font-size: 2.2rem"}
 
 - REST ist ein Architekturstil für verteilte Systeme, der auf dem HTTP-Protokoll basiert
 - Ressourcen werden über URLs identifiziert und mit HTTP-Methoden manipuliert.
-- REST = *Representational State Transfer*
-  + *Representation:* Darstellung einer Ressource in einem bestimmten Format  
-    Server hält Datensatz; Client erhält eine Repräsentation: Darstellung z. B. in JSON
-  + *State*: Zustand; jede Anfrage enthält alle Informationen, die zur Bearbeitung nötig sind; 
-    Server speichert **keine** Sitzungszustände *(session states)* zwischen Anfragen
-  + *Transfer*: Übertragung von Repräsentationen zwischen Client und Server über das Netzwerk
+- **REST = *Representational State Transfer***
 
 ::::
 
 
 ## REST: Grundidee (2)
+
+:::: {.incremental style="font-size: 2rem"}
+
+**REST = *Representational State Transfer***
+
+- **Representation:** Darstellung einer Ressource in einem bestimmten Format  
+  + Server hält Datensatz
+  + Client erhält eine Repräsentation: Darstellung z. B. in JSON
+- **State:** Zustand
+  + jede Anfrage enthält alle Informationen, die zur Bearbeitung nötig sind
+  + Server speichert **keine** Sitzungszustände *(session states)* zwischen Anfragen
+- ***Transfer:*** Übertragung von Repräsentationen zwischen Client und Server über das Netzwerk
+
+::::
+
+
+## REST: Grundidee (3)
 
 :::: {.incremental style="font-size: 2rem"}
 
@@ -120,10 +135,12 @@ Vgl. Lernkarte AP2 2025 Nr. 116: ohne HTTP, nur CRUD
 
 - Ein Client erhält eine Repräsentation einer Ressource
 - Der Client verändert die Ressource gegebenenfalls ...
-- und sendet eine neue Repräsentation zurück an den Server
+- ... und sendet eine neue Repräsentation zurück an den Server
 - Ein Client arbeitet mit den Darstellungen von Objekten (z. B. JSON-Daten) und verändert damit den Zustand einer Anwendung über HTTP.
 - Warum passt REST so gut zu HTTP-Methoden?
 - HTTP-Methoden wie `GET, POST, PUT und DELETE` beschreiben, wie die Repräsentationen übertragen und verändert werden
+
+::::
 
 
 ## REST APIs: Grundlagen
