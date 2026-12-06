@@ -446,6 +446,63 @@ response = requests.get(
 ::::
 
 
+## URL vs. Query-Parameter
+
+:::: {.columns  style="font-size: 2rem"}
+::: {.column .incremental}
+
+### Feste URL
+
+- `GET /api/kunden/42`
+- "Gib mir den Kunden mit ID 42"
+- Welche konkrete Ressource?
+
+:::
+
+::: {.column .incremental}
+
+### Query Parameter
+
+- `GET /search?q=Dresden+Hauptbahnhof&format=jsonv2`
+- "Suche nach 'Dresden Hbf'"
+- Mit welchen Such- oder Filterkriterien?
+
+:::
+::::
+
+
+## HTTP-Methoden vs. REST-API-Abfrage
+
+:::: {.columns style="font-size: 1.8rem"}
+::: {.column .incremental}
+
+### HTTP-Methoden
+
+- `requests.get(  
+   "https://www.heise.de")`
+  + liefert eine statische HTML-Seite zurück
+- `requests.get(
+  "https://httpbin.org/get")`
+  + arbeitet wie ein "HTTP-Spiegel"
+  + "Zeige mir, was ich gerade gesendet habe"
+  + kann JSON zurückliefern
+  + aber es geht nicht um eine **Ressource**
+
+:::
+
+::: {.column .incremental}
+
+### API-Abfrage
+
+- Beispiel Nominatim:  
+  "Ich möchte Geodaten zu einer Ressource erhalten"
+- API modelliert fachliche Objekte: <br> Orte, Adressen, Koordinaten
+- Sie bietet dafür HTTP-Endpunkte an
+
+:::
+::::
+
+
 ## REST: Grundidee
 
 :::: {.incremental style="font-size: 2.2rem"}
