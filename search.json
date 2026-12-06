@@ -102,7 +102,7 @@
     "href": "05_HTTP_REST_SOAP.html#http-methoden-vs.-rest-api-abfrage",
     "title": "HTTP-Methoden, REST und SOAP",
     "section": "HTTP-Methoden vs. REST-API-Abfrage",
-    "text": "HTTP-Methoden vs. REST-API-Abfrage\n\n\nHTTP-Methoden\n\nrequests.get(    \"https://www.heise.de\")\n\nliefert eine statische HTML-Seite zurück\n\nrequests.get( \"https://httpbin.org/get\")\n\narbeitet wie ein “HTTP-Spiegel”\n“Zeige mir, was ich gerade gesendet habe”\nkann JSON zurückliefern\naber es geht nicht um eine Ressource\n\n\n\nAPI-Abfrage\n\nBeispiel Nominatim:\n“Ich möchte Geodaten zu einer Ressource erhalten”\nAPI modelliert fachliche Objekte:  Orte, Adressen, Koordinaten\nSie bietet dafür HTTP-Endpunkte an"
+    "text": "HTTP-Methoden vs. REST-API-Abfrage\n\n\nHTTP-Methoden\n\nrequests.get(    \"https://www.heise.de\")\n\nliefert eine HTML-Seite zurück\n\nrequests.get( \"https://httpbin.org/get\")\n\narbeitet wie ein “HTTP-Spiegel”\n“Zeige mir, was ich gerade gesendet habe”\nkann JSON zurückliefern\naber es geht nicht um eine Ressource\n\n\n\nAPI-Abfrage\n\nBeispiel Nominatim:\n“Ich möchte Geodaten zu einer Ressource erhalten”\nAPI modelliert fachliche Objekte:  Orte, Adressen, Koordinaten\nSie bietet dafür HTTP-Endpunkte an"
   },
   {
     "objectID": "05_HTTP_REST_SOAP.html#von-der-ortssuche-zur-karte",
