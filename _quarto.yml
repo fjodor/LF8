@@ -5,7 +5,7 @@ website:
   title: "LF8"
   sidebar:
     style: "docked"
-    search: true
+    search: false   # später auf true setzen
     contents:
       - href: index.qmd
         text: Home
