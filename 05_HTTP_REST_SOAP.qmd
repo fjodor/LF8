@@ -503,6 +503,95 @@ response = requests.get(
 ::::
 
 
+## Von der Ortssuche zur Karte
+
+:::: {.incremental style="font-size: 2rem"}
+
+1. **Ort suchen**, z. B. "Dresden Hbf"
+2. **Nominatim liefert Koordinaten**  
+   z. B. Breite = 51.04047, Länge = 13.73171
+3. **Folium erzeugt eine HTML-Seite**  
+   Die HTML-Datei enthält: Koordinaten, Zoom-Einstellung, <br> Anweisungen zum Laden einer Karte
+4. **Browser öffnet die HTML-Datei**  
+   Er baut daraus die sichtbare Karte auf.  
+   **Tile-Server** liefern die Kartenkacheln.
+
+::::
+
+
+## Rollen: Client, Server, HTML-Datei
+
+:::: {style="font-size: 1.8rem"}
+
+```text
+┌─────────────┐      Suchanfrage       ┌─────────────┐
+│   Python    │ ────────────────────►  │ Nominatim   │
+│  + Folium   │                        │ API-Server  │
+└──────┬──────┘                        └──────┬──────┘
+       │  erzeugt                             │ liefert
+       │  karte.html                          │ Koordinaten (JSON)
+       ▼                                      │
+┌─────────────┐                               │
+│ karte.html  │ ◄─────────────────────────────┘
+└──────┬──────┘
+       │ geöffnet durch
+       ▼
+┌─────────────┐      fordert Tiles an  ┌─────────────┐
+│   Browser   │ ───────────────────►   │ Tile-Server │
+│  (Client)   │                        │  OSM etc.   │
+└──────┬──────┘                        └──────┬──────┘
+       │ zeigt Karte                          │ liefert
+       ▼                                      │ PNG-Kacheln
+   ┌──────┐                                   │
+   │ Karte│ ◄─────────────────────────────────┘
+   └──────┘
+```
+
+::::
+
+
+## Rollen: Statischer vs. Dynamischer Server
+
+:::: {.columns style="font-size: 1.8rem"}
+::: {.column .incremental}
+
+### Client: Browser
+
+- fordert Daten an
+- führt HTML und JavaScript aus
+- baut die sichtbare Webseite auf
+- lädt Kartenkacheln nach
+
+
+### Statischer Webserver
+
+- Python HTTP Server
+- `python -m http.server`
+- liefert fertige Dateien aus
+- keine Berechnungen
+- sendet z. B. `karte.html, style.css` an den Browser
+
+:::
+
+::: {.column .incremental}
+
+### Dynamischer Webserver: Nominatim
+
+- verarbeitet Suchanfragen, z. B. `Dresden Hbf`
+- berechnet passende Koordinaten
+- liefert individuelle JSON-Antworten
+
+### Dynamischer Tile-Server
+
+- OpenStreetMap Tile Server
+- erhält Kartenausschnitt und Zoomstufe
+- erzeugt die benötigten Kartenkacheln
+- liefert Bilddateien (Tiles)
+
+:::
+::::
+
+
 ## REST: Grundidee
 
 :::: {.incremental style="font-size: 2.2rem"}
