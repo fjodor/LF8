@@ -1,14 +1,14 @@
 ---
-title: "REST und SOAP"
+title: "HTTP-Methoden, REST und SOAP"
 title-slide-attributes:
   data-background-color: "#D7E6F4"
-subtitle: " "
+subtitle: "Von HTTP-Methoden zu APIs"
 format:
   revealjs:
     theme: simple
 execute:
   echo: false
-  eval: true
+  eval: false
   freeze: auto
   warning: false
   message: false
@@ -57,7 +57,7 @@ Kurz:
 - SOAP wird in Enterprise-Umgebungen verwendet
 
 
-## Themenkreise {.hide}
+## Themenkreise
 
 | Nr. | Themenkreis | Schwerpunkt |
 |-----|-------------|-------------|
@@ -84,17 +84,69 @@ CRUD = [**C**reate - **R**ead - **U**pdate - **D**elete]{.fragment}
 
 | HTTP-Methode | CRUD-Operation | Beschreibung |
 |-------------|---------------|-------------|
-| GET | Read | Ressource abrufen |
-| POST | Create | Neue Ressource erstellen |
-| PUT | Update | Ressource vollständig ersetzen |
-| PATCH | Update (teilweise) | Ressource teilweise ändern |
-| DELETE | Delete | Ressource löschen |
+| `GET` | Read | Ressource abrufen |
+| `POST` | Create | Neue Ressource erstellen |
+| `PUT` | Update | Ressource vollständig ersetzen |
+| `PATCH` | Update (teilweise) | Ressource teilweise ändern |
+| `DELETE` | Delete | Ressource löschen |
 
 :::
 
 ::: notes
 Vgl. Lernkarte AP2 2025 Nr. 116: ohne HTTP, nur CRUD
 :::
+
+
+## Python: Vorbereitung
+
+:::: {style="font-size: 2rem"}
+
+- Repository von <https://github.com/fjodor/LF8_Python> klonen
+- Falls noch keine virtuelle Umgebung (venv) besteht:
+  + **Shell:** `python -m venv .venv`
+  + Virtuelle Umgebung als Interpreter auswählen: *File - Settings - Project Structure - Interpreter - Add Local Interpreter - Python im .venv-Ordner auswählen*
+- **Shell:** `pip install -r requirements.txt`
+- Kontrolle in der **Python-Konsole:** `pip list`
+  
+
+::::
+
+
+## Python: Code ausführen
+
+:::: {style="font-size: 2rem"}
+
+- **PyCharm:** Nur einzelne Zeilen / markierte Zeilen in Skripten ausführen:
+  + Windows und Linux: **Alt + Shift + E**
+  + macOS: ⌥ Option + ⇧ Shift + E
+  + oder Kontextmenü (rechte Maustaste im Skript) -> *Execute Line* bzw. *Selection in Console*
+  + optional: Settings (Windows, Linux) / Preferences (macOS), *Execute Selection in Console* suchen, Tastenkombination ermitteln / anpassen
+  + oder Zeilen manuell kopieren und in der interaktiven Python-Konsole ausführen
+
+::::
+
+
+## HTTP-Methoden mit Python
+
+:::: {style="font-size: 2.3rem"}
+
+```python
+# Pakete
+import requests
+import json
+
+# Webseite abfragen
+response = requests.get("https://www.heise.de")
+
+# HTTP Status-Code: Im Erfolgsfall 200
+print(response.status_code)
+
+# Content-Type = MIME-Typ = Media Type
+print(response.headers["Content-Type"])
+# text/html; charset=utf-8
+```
+
+::::
 
 
 ## REST: Grundidee
