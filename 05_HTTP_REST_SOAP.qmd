@@ -149,6 +149,59 @@ print(response.headers["Content-Type"])
 ::::
 
 
+## httpbin.org: GET
+
+:::: {style="font-size: 2rem"}
+
+<https://httpbin.org/>
+
+- gibt Anfragen zurück
+- ermöglicht einfaches Ausprobieren von HTTP-Methoden
+
+::: column
+
+```python
+# GET
+
+response = requests.get(
+  "https://httpbin.org/get"
+)
+
+print(response)
+# <Response [200]>
+
+print(response.headers["Content-Type"])
+# application/json
+
+print(response.text)
+```
+
+:::
+
+::: column
+
+```json
+
+{
+  "args": {},
+  "headers": {
+    "Accept": "*/*",
+    "Accept-Encoding": "gzip, deflate, zstd",
+    "Host": "httpbin.org",
+    "User-Agent": "python-requests/2.34.2"
+  },
+  "method": "GET",
+  "origin": "2003:c4:a714:a3:7564:d4cd:f64c:8caf",
+  "url": "https://httpbin.org/get"
+}
+
+```
+
+:::
+::::
+
+
+
 ## REST: Grundidee
 
 :::: {.incremental style="font-size: 2.2rem"}
