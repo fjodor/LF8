@@ -394,29 +394,56 @@ response = requests.get(
 
 ```json
 {
-        "place_id": 429963199,
-        "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
-        "osm_type": "way",
-        "osm_id": 22764481,
-        "lat": "51.0403927",
-        "lon": "13.7314670",
-        "category": "building",
-        "type": "train_station",
-        "place_rank": 30,
-        "importance": 0.45875346312934534,
-        "addresstype": "building",
-        "name": "Dresden Hauptbahnhof",
-        "display_name": "Dresden Hauptbahnhof, 4, Wiener Platz, Seevorstadt-Ost/Großer Garten, 
-                         Seevorstadt, Altstadt, Dresden, Sachsen, 01069, Deutschland",
-        "boundingbox": [
-            "51.0393212",
-            "51.0414622",
-            "13.7293748",
-            "13.7335592"
-        ]
-    }
+    "place_id": 429963199,
+    "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+    "osm_type": "way",
+    "osm_id": 22764481,
+    "lat": "51.0403927",
+    "lon": "13.7314670",
+    "category": "building",
+    "type": "train_station",
+    "place_rank": 30,
+    "importance": 0.45875346312934534,
+    "addresstype": "building",
+    "name": "Dresden Hauptbahnhof",
+    "display_name": "Dresden Hauptbahnhof, 4, Wiener Platz, Seevorstadt-Ost/Großer Garten, 
+                     Seevorstadt, Altstadt, Dresden, Sachsen, 01069, Deutschland",
+    "boundingbox": [
+        "51.0393212",
+        "51.0414622",
+        "13.7293748",
+        "13.7335592"
+    ]
+}
 ```
 :::::
+
+
+## OSM: Anfrage und Antwort
+
+:::: {style="font-size: 2rem"}
+
+### Anfrage
+
+`GET /search?q=Dresden+Hauptbahnhof&format=jsonv2`
+
+### Antwort (gekürzt)
+
+```json
+{
+  "lat": "51.0404713",
+  "lon": "13.7317066",
+  "display_name": "Dresden Hauptbahnhof, ..."
+}
+```
+::: incremental
+
+- Anfrage erfolgt über HTTP
+- Antwort wird als JSON geliefert
+- Die Daten können direkt in Python weiterverarbeitet werden
+
+:::
+::::
 
 
 ## REST: Grundidee
