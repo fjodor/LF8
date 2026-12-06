@@ -344,6 +344,81 @@ print(json.dumps(
 ::::
 
 
+## API abfragen: Open Street Map (OSM) <br> mit Nominatim
+
+:::: {.incremental style="font-size: 2.1rem"}
+
+### Was ist Nominatim?
+
+- Suchdienst von OpenStreetMap
+- Wandelt Ortsnamen in Koordinaten um
+- REST-API mit JSON-Antworten
+- Keine Registrierung notwendig
+- Gut geeignet, um API-Abfragen auszuprobieren
+
+::::
+
+
+## API abfragen: OSM, Nominatim
+
+::::: {style="font-size: 2rem"}
+
+### Beispiel
+
+```python
+import requests
+import json
+
+url = "https://nominatim.openstreetmap.org/search"
+
+params = {
+    "q": "Dresden Hauptbahnhof",
+    "format": "jsonv2"
+}
+
+headers = {"User-Agent": "LF8"}
+
+response = requests.get(
+    url,
+    params = params,
+    headers = headers)
+```
+:::::
+
+
+## API abfragen: OSM, Nominatim
+
+::::: {style="font-size: 2rem"}
+
+### Beispiel
+
+```json
+{
+        "place_id": 429963199,
+        "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+        "osm_type": "way",
+        "osm_id": 22764481,
+        "lat": "51.0403927",
+        "lon": "13.7314670",
+        "category": "building",
+        "type": "train_station",
+        "place_rank": 30,
+        "importance": 0.45875346312934534,
+        "addresstype": "building",
+        "name": "Dresden Hauptbahnhof",
+        "display_name": "Dresden Hauptbahnhof, 4, Wiener Platz, Seevorstadt-Ost/Großer Garten, 
+                         Seevorstadt, Altstadt, Dresden, Sachsen, 01069, Deutschland",
+        "boundingbox": [
+            "51.0393212",
+            "51.0414622",
+            "13.7293748",
+            "13.7335592"
+        ]
+    }
+```
+:::::
+
+
 ## REST: Grundidee
 
 :::: {.incremental style="font-size: 2.2rem"}
