@@ -1,77 +1,175 @@
 [
   {
-    "objectID": "05_REST-SOAP.html#ziele-1",
-    "href": "05_REST-SOAP.html#ziele-1",
+    "objectID": "05_HTTP_REST_SOAP.html#ziele-1",
+    "href": "05_HTTP_REST_SOAP.html#ziele-1",
     "title": "HTTP-Methoden, REST und SOAP",
     "section": "Ziele",
     "text": "Ziele\n\nHTTP-Methoden kennen und anwenden können:\nGET, POST, PUT, PATCH, DELETE\nREST-APIs abfragen und die Ergebnisse weiterverarbeiten können\nEigene REST-APIs erstellen\nSOAP kennen und von REST abgrenzen können"
   },
   {
-    "objectID": "05_REST-SOAP.html#http-methoden",
-    "href": "05_REST-SOAP.html#http-methoden",
+    "objectID": "05_HTTP_REST_SOAP.html#http-methoden",
+    "href": "05_HTTP_REST_SOAP.html#http-methoden",
     "title": "HTTP-Methoden, REST und SOAP",
     "section": "HTTP-Methoden",
     "text": "HTTP-Methoden\nCRUD = Create - Read - Update - Delete\n\n\n\n\nHTTP-Methode\nCRUD-Operation\nBeschreibung\n\n\n\n\nGET\nRead\nRessource abrufen\n\n\nPOST\nCreate\nNeue Ressource erstellen\n\n\nPUT\nUpdate\nRessource vollständig ersetzen\n\n\nPATCH\nUpdate (teilweise)\nRessource teilweise ändern\n\n\nDELETE\nDelete\nRessource löschen\n\n\n\n\n\nVgl. Lernkarte AP2 2025 Nr. 116: ohne HTTP, nur CRUD"
   },
   {
-    "objectID": "05_REST-SOAP.html#python-vorbereitung",
-    "href": "05_REST-SOAP.html#python-vorbereitung",
+    "objectID": "05_HTTP_REST_SOAP.html#python-vorbereitung",
+    "href": "05_HTTP_REST_SOAP.html#python-vorbereitung",
     "title": "HTTP-Methoden, REST und SOAP",
     "section": "Python: Vorbereitung",
     "text": "Python: Vorbereitung\n\n\nRepository von https://github.com/fjodor/LF8_Python klonen\nFalls noch keine virtuelle Umgebung (venv) besteht:\n\nShell: python -m venv .venv\nVirtuelle Umgebung als Interpreter auswählen: File - Settings - Project Structure - Interpreter - Add Local Interpreter - Python im .venv-Ordner auswählen\n\nShell: pip install -r requirements.txt\nKontrolle in der Python-Konsole: pip list"
   },
   {
-    "objectID": "05_REST-SOAP.html#python-code-ausführen",
-    "href": "05_REST-SOAP.html#python-code-ausführen",
+    "objectID": "05_HTTP_REST_SOAP.html#python-code-ausführen",
+    "href": "05_HTTP_REST_SOAP.html#python-code-ausführen",
     "title": "HTTP-Methoden, REST und SOAP",
     "section": "Python: Code ausführen",
-    "text": "Python: Code ausführen\n\n\nPyCharm: Nur einzelne Zeilen / markierte Zeilen in Skripten ausführen:\n\nWindows und Linux: Alt + Shift + E\nmacOS: ⌥ Option + ⇧ Shift + E\noder Kontextmenü (rechte Maustaste im Skript) -&gt; Execute Line bzw. Selection in Console\noptional: Settings (Windows, Linux) / Preferences (macOS), Execute Selection in Console suchen, Tastenkombination ermitteln / anpassen\noder Zeilen manuell kopieren und in der interaktiven Python-Konsole ausführen"
+    "text": "Python: Code ausführen\n\n\nPyCharm: Nur einzelne Zeilen / markierte Zeilen in Skripten ausführen:\n\nWindows und Linux: Alt + Shift + E\nmacOS: ⌥ Option + ⇧ Shift + E\noder Kontextmenü (rechte Maustaste im Skript) -&gt;  Execute Line bzw. Selection in Console\noptional: Settings (Windows, Linux) / Preferences (macOS),  Execute Selection in Console suchen, Tastenkombination ermitteln / anpassen\noder Zeilen manuell kopieren und in der interaktiven Python-Konsole ausführen"
   },
   {
-    "objectID": "05_REST-SOAP.html#rest-grundidee",
-    "href": "05_REST-SOAP.html#rest-grundidee",
+    "objectID": "05_HTTP_REST_SOAP.html#http-methoden-mit-python",
+    "href": "05_HTTP_REST_SOAP.html#http-methoden-mit-python",
+    "title": "HTTP-Methoden, REST und SOAP",
+    "section": "HTTP-Methoden mit Python",
+    "text": "HTTP-Methoden mit Python\n\n# Pakete\nimport requests\nimport json\n\n# Webseite abfragen\nresponse = requests.get(\"https://www.heise.de\")\n\n# HTTP Status-Code: Im Erfolgsfall 200\nprint(response.status_code)\n\n# Content-Type = MIME-Typ = Media Type\nprint(response.headers[\"Content-Type\"])\n# text/html; charset=utf-8"
+  },
+  {
+    "objectID": "05_HTTP_REST_SOAP.html#httpbin.org-get",
+    "href": "05_HTTP_REST_SOAP.html#httpbin.org-get",
+    "title": "HTTP-Methoden, REST und SOAP",
+    "section": "httpbin.org: GET",
+    "text": "httpbin.org: GET\n\nhttps://httpbin.org/\n\ngibt Anfragen zurück\nermöglicht einfaches Ausprobieren von HTTP-Methoden\n\n\n\n# GET\n\nresponse = requests.get(\n  \"https://httpbin.org/get\"\n)\n\nprint(response)\n# &lt;Response [200]&gt;\n\nprint(response.headers[\"Content-Type\"])\n# application/json\n\nprint(response.text)\n\n{\n  \"args\": {},\n  \"headers\": {\n    \"Accept\": \"*/*\",\n    \"Accept-Encoding\": \"gzip, deflate, zstd\",\n    \"Host\": \"httpbin.org\",\n    \"User-Agent\": \"python-requests/2.34.2\"\n  },\n  \"method\": \"GET\",\n  \"origin\": \"2003:c4:a714:a3:7564:d4cd:f64c:8caf\",\n  \"url\": \"https://httpbin.org/get\"\n}"
+  },
+  {
+    "objectID": "05_HTTP_REST_SOAP.html#httpbinorg-post",
+    "href": "05_HTTP_REST_SOAP.html#httpbinorg-post",
+    "title": "HTTP-Methoden, REST und SOAP",
+    "section": "httpbin:org: POST",
+    "text": "httpbin:org: POST\n\n\ndaten = {\n    \"name\": \"Max\",\n    \"alter\": 18\n}\n\nresponse = requests.post(\n    \"https://httpbin.org/post\",\n    json=daten\n)\n\nresponse.json()[\"json\"]\n# {'id': 1, 'name': 'Max Mustermann'}\n\n# Antwort lesbar formatieren\nprint(json.dumps(\n      response.json(),\n      indent = 4,\n      ensure_ascii = False))\n\n{\n    \"args\": {},\n    \"headers\": {\n        \"Accept\": \"*/*\",\n        \"Accept-Encoding\": \"gzip, deflate, zstd\",\n        \"Content-Length\": \"28\",\n        \"Content-Type\": \"application/json\",\n        \"Host\": \"httpbin.org\",\n        \"User-Agent\": \"python-requests/2.34.2\"\n    },\n    \"method\": \"POST\",\n    \"origin\": \"2003:c4:a714:a3:7564:d4cd:f64c:8caf\",\n    \"url\": \"https://httpbin.org/post\",\n    \"data\": \"{\\\"name\\\": \\\"Max\\\", \\\"alter\\\": 18}\",\n    \"files\": {},\n    \"form\": {},\n    \"json\": {\n        \"alter\": 18,\n        \"name\": \"Max\"\n    }\n}"
+  },
+  {
+    "objectID": "05_HTTP_REST_SOAP.html#httpbinorg-put",
+    "href": "05_HTTP_REST_SOAP.html#httpbinorg-put",
+    "title": "HTTP-Methoden, REST und SOAP",
+    "section": "httpbin:org: PUT",
+    "text": "httpbin:org: PUT\n\n\ndaten = {\n    \"id\": 1,\n    \"name\": \"Max Mustermann\"\n}\n\nresponse = requests.put(\n    \"https://httpbin.org/put\",\n    json=daten\n)\n\nresponse.json()[\"json\"]\n# {'id': 1, 'name': 'Max Mustermann'}\n\nprint(json.dumps(\n        response.json(),\n        indent = 4,\n        ensure_ascii = False))\n\n{\n    \"args\": {},\n    \"headers\": {\n        \"Accept\": \"*/*\",\n        \"Accept-Encoding\": \"gzip, deflate, zstd\",\n        \"Content-Length\": \"35\",\n        \"Content-Type\": \"application/json\",\n        \"Host\": \"httpbin.org\",\n        \"User-Agent\": \"python-requests/2.34.2\"\n    },\n    \"method\": \"PUT\",\n    \"origin\": \"2003:c4:a714:a3:7564:d4cd:f64c:8caf\",\n    \"url\": \"https://httpbin.org/put\",\n    \"data\": \"{\\\"id\\\": 1, \\\"name\\\": \\\"Max Mustermann\\\"}\",\n    \"files\": {},\n    \"form\": {},\n    \"json\": {\n        \"id\": 1,\n        \"name\": \"Max Mustermann\"\n    }\n}"
+  },
+  {
+    "objectID": "05_HTTP_REST_SOAP.html#http-post-vs.-put",
+    "href": "05_HTTP_REST_SOAP.html#http-post-vs.-put",
+    "title": "HTTP-Methoden, REST und SOAP",
+    "section": "HTTP: POST vs. PUT",
+    "text": "HTTP: POST vs. PUT\n\n\nPOST\n\nCRUD-Entsprechung: Create\n“Lege diese Ressource neu an”\nServer vergibt ggf. ID selbst\nmehrmalige Ausführung: jedes Mal zusätzliche Ressource\n\n\nPUT\n\nCRUD-Entsprechung: Update\nAnwender gibt ID vor\n“Lege Ressource genau in dieses Fach”\nmehrmalige Ausführung: führt immer zum selben Zustand  z. B. Benutzer Nr. 1 heißt Max Mustermann\nFachbegriff: idempotent; wörtlich etwa: “mit derselben Wirkung”"
+  },
+  {
+    "objectID": "05_HTTP_REST_SOAP.html#api-abfragen-open-street-map-osm-mit-nominatim",
+    "href": "05_HTTP_REST_SOAP.html#api-abfragen-open-street-map-osm-mit-nominatim",
+    "title": "HTTP-Methoden, REST und SOAP",
+    "section": "API abfragen: Open Street Map (OSM)  mit Nominatim",
+    "text": "API abfragen: Open Street Map (OSM)  mit Nominatim\n\nWas ist Nominatim?\n\nSuchdienst von OpenStreetMap\nWandelt Ortsnamen in Koordinaten um\nREST-API mit JSON-Antworten\nKeine Registrierung notwendig\nGut geeignet, um API-Abfragen auszuprobieren"
+  },
+  {
+    "objectID": "05_HTTP_REST_SOAP.html#api-abfragen-osm-nominatim",
+    "href": "05_HTTP_REST_SOAP.html#api-abfragen-osm-nominatim",
+    "title": "HTTP-Methoden, REST und SOAP",
+    "section": "API abfragen: OSM, Nominatim",
+    "text": "API abfragen: OSM, Nominatim\nBeispiel\n\nimport requests\nimport json\n\nurl = \"https://nominatim.openstreetmap.org/search\"\n\nparams = {\n    \"q\": \"Dresden Hauptbahnhof\",\n    \"format\": \"jsonv2\"\n}\n\nheaders = {\"User-Agent\": \"LF8\"}\n\nresponse = requests.get(\n    url,\n    params = params,\n    headers = headers)"
+  },
+  {
+    "objectID": "05_HTTP_REST_SOAP.html#api-abfragen-osm-nominatim-2",
+    "href": "05_HTTP_REST_SOAP.html#api-abfragen-osm-nominatim-2",
+    "title": "HTTP-Methoden, REST und SOAP",
+    "section": "API abfragen: OSM, Nominatim (2)",
+    "text": "API abfragen: OSM, Nominatim (2)\nBeispiel\n\n{\n    \"place_id\": 429963199,\n    \"licence\": \"Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright\",\n    \"osm_type\": \"way\",\n    \"osm_id\": 22764481,\n    \"lat\": \"51.0403927\",\n    \"lon\": \"13.7314670\",\n    \"category\": \"building\",\n    \"type\": \"train_station\",\n    \"place_rank\": 30,\n    \"importance\": 0.45875346312934534,\n    \"addresstype\": \"building\",\n    \"name\": \"Dresden Hauptbahnhof\",\n    \"display_name\": \"Dresden Hauptbahnhof, 4, Wiener Platz, Seevorstadt-Ost/Großer Garten, \n                     Seevorstadt, Altstadt, Dresden, Sachsen, 01069, Deutschland\",\n    \"boundingbox\": [\n        \"51.0393212\",\n        \"51.0414622\",\n        \"13.7293748\",\n        \"13.7335592\"\n    ]\n}"
+  },
+  {
+    "objectID": "05_HTTP_REST_SOAP.html#osm-anfrage-und-antwort",
+    "href": "05_HTTP_REST_SOAP.html#osm-anfrage-und-antwort",
+    "title": "HTTP-Methoden, REST und SOAP",
+    "section": "OSM: Anfrage und Antwort",
+    "text": "OSM: Anfrage und Antwort\n\nAnfrage\nGET /search?q=Dresden+Hauptbahnhof&format=jsonv2\nAntwort (gekürzt)\n{\n  \"lat\": \"51.0404713\",\n  \"lon\": \"13.7317066\",\n  \"display_name\": \"Dresden Hauptbahnhof, ...\"\n}\n\nAnfrage erfolgt über HTTP\nAntwort wird als JSON geliefert\nDie Daten können direkt in Python weiterverarbeitet werden"
+  },
+  {
+    "objectID": "05_HTTP_REST_SOAP.html#url-vs.-query-parameter",
+    "href": "05_HTTP_REST_SOAP.html#url-vs.-query-parameter",
+    "title": "HTTP-Methoden, REST und SOAP",
+    "section": "URL vs. Query-Parameter",
+    "text": "URL vs. Query-Parameter\n\n\nFeste URL\n\nGET /api/kunden/42\n“Gib mir den Kunden mit ID 42”\nWelche konkrete Ressource?\n\n\nQuery Parameter\n\nGET /search?q=Dresden+Hauptbahnhof&format=jsonv2\n“Suche nach ‘Dresden Hbf’”\nMit welchen Such- oder Filterkriterien?"
+  },
+  {
+    "objectID": "05_HTTP_REST_SOAP.html#http-methoden-vs.-rest-api-abfrage",
+    "href": "05_HTTP_REST_SOAP.html#http-methoden-vs.-rest-api-abfrage",
+    "title": "HTTP-Methoden, REST und SOAP",
+    "section": "HTTP-Methoden vs. REST-API-Abfrage",
+    "text": "HTTP-Methoden vs. REST-API-Abfrage\n\n\nHTTP-Methoden\n\nrequests.get(    \"https://www.heise.de\")\n\nliefert eine statische HTML-Seite zurück\n\nrequests.get( \"https://httpbin.org/get\")\n\narbeitet wie ein “HTTP-Spiegel”\n“Zeige mir, was ich gerade gesendet habe”\nkann JSON zurückliefern\naber es geht nicht um eine Ressource\n\n\n\nAPI-Abfrage\n\nBeispiel Nominatim:\n“Ich möchte Geodaten zu einer Ressource erhalten”\nAPI modelliert fachliche Objekte:  Orte, Adressen, Koordinaten\nSie bietet dafür HTTP-Endpunkte an"
+  },
+  {
+    "objectID": "05_HTTP_REST_SOAP.html#von-der-ortssuche-zur-karte",
+    "href": "05_HTTP_REST_SOAP.html#von-der-ortssuche-zur-karte",
+    "title": "HTTP-Methoden, REST und SOAP",
+    "section": "Von der Ortssuche zur Karte",
+    "text": "Von der Ortssuche zur Karte\n\n\nOrt suchen, z. B. “Dresden Hbf”\nNominatim liefert Koordinaten\n\nB. Breite = 51.04047, Länge = 13.73171\n\nFolium erzeugt eine HTML-Seite\nDie HTML-Datei enthält: Koordinaten, Zoom-Einstellung,  Anweisungen zum Laden einer Karte\nBrowser öffnet die HTML-Datei\nEr baut daraus die sichtbare Karte auf.\nTile-Server liefern die Kartenkacheln."
+  },
+  {
+    "objectID": "05_HTTP_REST_SOAP.html#rollen-client-server-html-datei",
+    "href": "05_HTTP_REST_SOAP.html#rollen-client-server-html-datei",
+    "title": "HTTP-Methoden, REST und SOAP",
+    "section": "Rollen: Client, Server, HTML-Datei",
+    "text": "Rollen: Client, Server, HTML-Datei\n\n┌─────────────┐      Suchanfrage       ┌─────────────┐\n│   Python    │ ────────────────────►  │ Nominatim   │\n│  + Folium   │                        │ API-Server  │\n└──────┬──────┘                        └──────┬──────┘\n       │  erzeugt                             │ liefert\n       │  karte.html                          │ Koordinaten (JSON)\n       ▼                                      │\n┌─────────────┐                               │\n│ karte.html  │ ◄─────────────────────────────┘\n└──────┬──────┘\n       │ geöffnet durch\n       ▼\n┌─────────────┐      fordert Tiles an  ┌─────────────┐\n│   Browser   │ ───────────────────►   │ Tile-Server │\n│  (Client)   │                        │  OSM etc.   │\n└──────┬──────┘                        └──────┬──────┘\n       │ zeigt Karte                          │ liefert\n       ▼                                      │ PNG-Kacheln\n   ┌──────┐                                   │\n   │ Karte│ ◄─────────────────────────────────┘\n   └──────┘"
+  },
+  {
+    "objectID": "05_HTTP_REST_SOAP.html#rollen-statischer-vs.-dynamischer-server",
+    "href": "05_HTTP_REST_SOAP.html#rollen-statischer-vs.-dynamischer-server",
+    "title": "HTTP-Methoden, REST und SOAP",
+    "section": "Rollen: Statischer vs. Dynamischer Server",
+    "text": "Rollen: Statischer vs. Dynamischer Server\n\n\nClient: Browser\n\nfordert Daten an\nführt HTML und JavaScript aus\nbaut die sichtbare Webseite auf\nlädt Kartenkacheln nach\n\nStatischer Webserver\n\nPython HTTP Server\npython -m http.server\nliefert fertige Dateien aus\nkeine Berechnungen\nsendet z. B. karte.html, style.css an den Browser\n\n\nDynamischer Webserver: Nominatim\n\nverarbeitet Suchanfragen, z. B. Dresden Hbf\nberechnet passende Koordinaten\nliefert individuelle JSON-Antworten\n\nDynamischer Tile-Server\n\nOpenStreetMap Tile Server\nerhält Kartenausschnitt und Zoomstufe\nerzeugt die benötigten Kartenkacheln\nliefert Bilddateien (Tiles)"
+  },
+  {
+    "objectID": "05_HTTP_REST_SOAP.html#rest-grundidee",
+    "href": "05_HTTP_REST_SOAP.html#rest-grundidee",
     "title": "HTTP-Methoden, REST und SOAP",
     "section": "REST: Grundidee",
     "text": "REST: Grundidee\n\n\nREST ist ein Architekturstil für verteilte Systeme, der auf dem HTTP-Protokoll basiert\nRessourcen werden über URLs identifiziert und mit HTTP-Methoden manipuliert.\nREST = Representational State Transfer"
   },
   {
-    "objectID": "05_REST-SOAP.html#rest-grundidee-2",
-    "href": "05_REST-SOAP.html#rest-grundidee-2",
+    "objectID": "05_HTTP_REST_SOAP.html#rest-grundidee-2",
+    "href": "05_HTTP_REST_SOAP.html#rest-grundidee-2",
     "title": "HTTP-Methoden, REST und SOAP",
     "section": "REST: Grundidee (2)",
     "text": "REST: Grundidee (2)\n\nREST = Representational State Transfer\n\nRepresentation: Darstellung einer Ressource in einem bestimmten Format\n\nServer hält Datensatz\nClient erhält eine Repräsentation: Darstellung z. B. in JSON\n\nState: Zustand\n\njede Anfrage enthält alle Informationen, die zur Bearbeitung nötig sind\nServer speichert keine Sitzungszustände (session states) zwischen Anfragen\n\nTransfer: Übertragung von Repräsentationen zwischen Client und Server über das Netzwerk"
   },
   {
-    "objectID": "05_REST-SOAP.html#rest-grundidee-3",
-    "href": "05_REST-SOAP.html#rest-grundidee-3",
+    "objectID": "05_HTTP_REST_SOAP.html#rest-grundidee-3",
+    "href": "05_HTTP_REST_SOAP.html#rest-grundidee-3",
     "title": "HTTP-Methoden, REST und SOAP",
     "section": "REST: Grundidee (3)",
     "text": "REST: Grundidee (3)\n\nRepresentational State Transfer bedeutet:\n\nDer Zustand einer Anwendung wird dadurch verändert, dass Client und Server Repräsentationen von Ressourcen austauschen.\n\n\nEin Client erhält eine Repräsentation einer Ressource\nDer Client verändert die Ressource gegebenenfalls …\n… und sendet eine neue Repräsentation zurück an den Server\nEin Client arbeitet mit den Darstellungen von Objekten (z. B. JSON-Daten) und verändert damit den Zustand einer Anwendung über HTTP.\nWarum passt REST so gut zu HTTP-Methoden?\nHTTP-Methoden wie GET, POST, PUT und DELETE beschreiben, wie die Repräsentationen übertragen und verändert werden"
   },
   {
-    "objectID": "05_REST-SOAP.html#rest-apis-grundlagen",
-    "href": "05_REST-SOAP.html#rest-apis-grundlagen",
+    "objectID": "05_HTTP_REST_SOAP.html#rest-apis-grundlagen",
+    "href": "05_HTTP_REST_SOAP.html#rest-apis-grundlagen",
     "title": "HTTP-Methoden, REST und SOAP",
     "section": "REST APIs: Grundlagen",
     "text": "REST APIs: Grundlagen\n\nGrundlagen siehe LF7: REST\n\nREST = Representational State Transfer\n\nAPI = Application Programming Interface\n\nREST-API: Set von Regeln und Konventionen für den Aufbau von Webdiensten\nNutzt Standard-HTTP-Methoden (wie GET, POST, PUT, DELETE) zur Interaktion mit Ressourcen, die durch eindeutige URLs identifiziert werden\nZustandslos: jede Anfrage enthält alle Informationen, die benötigt werden, um sie zu bearbeiten, ohne sich auf frühere Anfragen zu beziehen\n\n\n\nLernkarte AP2 2025 Nr. 163"
   },
   {
-    "objectID": "05_REST-SOAP.html#rest-apis-6-prinzipien",
-    "href": "05_REST-SOAP.html#rest-apis-6-prinzipien",
+    "objectID": "05_HTTP_REST_SOAP.html#rest-apis-6-prinzipien",
+    "href": "05_HTTP_REST_SOAP.html#rest-apis-6-prinzipien",
     "title": "HTTP-Methoden, REST und SOAP",
     "section": "REST APIs: 6 Prinzipien",
     "text": "REST APIs: 6 Prinzipien\n\n\n\n\n\n\n\n\nPrinzip\nBedeutung\n\n\n\n\nClient-Server\nKlare Trennung von Client und Server\n\n\nStateless (Zustandslos)\nJede Anfrage enthält alle nötige Information, Server speichert keinen Client-Zustand\n\n\nCacheable\nAntworten können zwischengespeichert werden, um Leistung zu verbessern\n\n\nUniform Interface\nEinheitliche Schnittstelle (URLs, HTTP-Methoden)\n\n\nLayered System\nMehrschichtige Architektur möglich (z.B. Load Balancer dazwischen); gewährleistet Flexibilität\n\n\nCode on Demand (optional)\nServer kann ausführbaren Code an Client senden\n\n\n\n\n\nLernkarte AP2 2025 Nr. 164"
   },
   {
-    "objectID": "05_REST-SOAP.html#rest-http-methoden",
-    "href": "05_REST-SOAP.html#rest-http-methoden",
+    "objectID": "05_HTTP_REST_SOAP.html#rest-http-methoden",
+    "href": "05_HTTP_REST_SOAP.html#rest-http-methoden",
     "title": "HTTP-Methoden, REST und SOAP",
     "section": "REST: HTTP-Methoden",
-    "text": "REST: HTTP-Methoden\nCRUD = Create - Read - Update - Delete\n\n\n\n\n\n\n\n\n\n\nHTTP-Methode\nCRUD-Operation\nBeschreibung\nREST-Beispiel\n\n\n\n\nGET\nRead\nRessource abrufen\nGET /api/kunden/42\n\n\nPOST\nCreate\nNeue Ressource erstellen\nPOST /api/kunden\n\n\nPUT\nUpdate\nRessource vollständig ersetzen\nPUT /api/kunden/42\n\n\nPATCH\nUpdate (teilweise)\nRessource teilweise ändern\nPATCH /api/kunden/42\n\n\nDELETE\nDelete\nRessource löschen\nDELETE /api/kunden/42\n\n\n\n\n\nVgl. Lernkarte AP2 2025 Nr. 116: ohne HTML, nur CRUD"
+    "text": "REST: HTTP-Methoden\nCRUD = Create - Read - Update - Delete\n\n\n\n\n\n\n\n\n\n\nHTTP-Methode\nCRUD-Operation\nBeschreibung\nREST-Beispiel\n\n\n\n\nGET\nRead\nRessource abrufen\nGET /api/kunden/42\n\n\nPOST\nCreate\nNeue Ressource erstellen\nPOST /api/kunden\n\n\nPUT\nUpdate\nRessource vollständig ersetzen\nPUT /api/kunden/42\n\n\nPATCH\nUpdate (teilweise)\nRessource teilweise ändern\nPATCH /api/kunden/42\n\n\nDELETE\nDelete\nRessource löschen\nDELETE /api/kunden/42\n\n\n\n\n\nVgl. Lernkarte AP2 2025 Nr. 116: ohne HTML, nur CRUD\ndt. krud, krude: roh, unverarbeitet, grob; unausgereift, primitiv, wenig verfeinert"
   },
   {
-    "objectID": "05_REST-SOAP.html#section",
-    "href": "05_REST-SOAP.html#section",
+    "objectID": "05_HTTP_REST_SOAP.html#section",
+    "href": "05_HTTP_REST_SOAP.html#section",
     "title": "HTTP-Methoden, REST und SOAP",
     "section": "",
     "text": "©torange.biz CC-BY 4.0\n\n\nViel Erfolg!"
