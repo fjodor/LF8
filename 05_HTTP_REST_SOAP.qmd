@@ -480,7 +480,7 @@ response = requests.get(
 
 - `requests.get(  
    "https://www.heise.de")`
-  + liefert eine statische HTML-Seite zurück
+  + liefert eine HTML-Seite zurück
 - `requests.get(
   "https://httpbin.org/get")`
   + arbeitet wie ein "HTTP-Spiegel"
