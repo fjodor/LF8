@@ -1,45 +1,80 @@
 [
   {
-    "objectID": "05_REST-SOAP.html#ziele",
-    "href": "05_REST-SOAP.html#ziele",
-    "title": "REST und SOAP",
+    "objectID": "05_REST-SOAP.html#ziele-1",
+    "href": "05_REST-SOAP.html#ziele-1",
+    "title": "HTTP-Methoden, REST und SOAP",
     "section": "Ziele",
-    "text": "Ziele\n\nGrundprinzipien von REST und SOAP kennen\nUnterschiede erklären und begründen koennen, wann welcher Ansatz geeignet ist\n\nKurz:\n\nREST ist der aktuelle Standard fuer Web-APIs\nSOAP wird in Enterprise-Umgebungen verwendet"
+    "text": "Ziele\n\nHTTP-Methoden kennen und anwenden können:\nGET, POST, PUT, PATCH, DELETE\nREST-APIs abfragen und die Ergebnisse weiterverarbeiten können\nEigene REST-APIs erstellen\nSOAP kennen und von REST abgrenzen können"
   },
   {
-    "objectID": "05_REST-SOAP.html#themenkreise",
-    "href": "05_REST-SOAP.html#themenkreise",
-    "title": "REST und SOAP",
-    "section": "Themenkreise",
-    "text": "Themenkreise\n\n\n\n\n\n\n\n\nNr.\nThemenkreis\nSchwerpunkt\n\n\n\n\n1\nREST\nRessourcenorientierte Webservices, HTTP-Methoden, Statelessness\n\n\n2\nSOAP\nXML-basierte Webservices, WSDL, Envelope-Struktur"
+    "objectID": "05_REST-SOAP.html#http-methoden",
+    "href": "05_REST-SOAP.html#http-methoden",
+    "title": "HTTP-Methoden, REST und SOAP",
+    "section": "HTTP-Methoden",
+    "text": "HTTP-Methoden\nCRUD = Create - Read - Update - Delete\n\n\n\n\nHTTP-Methode\nCRUD-Operation\nBeschreibung\n\n\n\n\nGET\nRead\nRessource abrufen\n\n\nPOST\nCreate\nNeue Ressource erstellen\n\n\nPUT\nUpdate\nRessource vollständig ersetzen\n\n\nPATCH\nUpdate (teilweise)\nRessource teilweise ändern\n\n\nDELETE\nDelete\nRessource löschen\n\n\n\n\n\nVgl. Lernkarte AP2 2025 Nr. 116: ohne HTTP, nur CRUD"
   },
   {
-    "objectID": "05_REST-SOAP.html#rest-definition",
-    "href": "05_REST-SOAP.html#rest-definition",
-    "title": "REST und SOAP",
-    "section": "REST: Definition",
-    "text": "REST: Definition\n\nREST ist ein Architekturstil für verteilte Systeme, der auf dem HTTP-Protokoll basiert\nRessourcen werden über URLs identifiziert und mit HTTP-Methoden manipuliert."
+    "objectID": "05_REST-SOAP.html#python-vorbereitung",
+    "href": "05_REST-SOAP.html#python-vorbereitung",
+    "title": "HTTP-Methoden, REST und SOAP",
+    "section": "Python: Vorbereitung",
+    "text": "Python: Vorbereitung\n\n\nRepository von https://github.com/fjodor/LF8_Python klonen\nFalls noch keine virtuelle Umgebung (venv) besteht:\n\nShell: python -m venv .venv\nVirtuelle Umgebung als Interpreter auswählen: File - Settings - Project Structure - Interpreter - Add Local Interpreter - Python im .venv-Ordner auswählen\n\nShell: pip install -r requirements.txt\nKontrolle in der Python-Konsole: pip list"
   },
   {
-    "objectID": "05_REST-SOAP.html#rest-6-prinzipien",
-    "href": "05_REST-SOAP.html#rest-6-prinzipien",
-    "title": "REST und SOAP",
-    "section": "REST: 6 Prinzipien",
-    "text": "REST: 6 Prinzipien\n\n\n\n\n\n\n\n\nPrinzip\nBedeutung\n\n\n\n\nClient-Server\nKlare Trennung von Client und Server\n\n\nStateless (Zustandslos)\nJede Anfrage enthält alle nötige Information, Server speichert keinen Client-Zustand\n\n\nCacheable\nAntworten können zwischengespeichert werden\n\n\nUniform Interface\nEinheitliche Schnittstelle (URLs, HTTP-Methoden)\n\n\nLayered System\nMehrschichtige Architektur möglich (z.B. Load Balancer dazwischen)\n\n\nCode on Demand (optional)\nServer kann ausführbaren Code an Client senden"
+    "objectID": "05_REST-SOAP.html#python-code-ausführen",
+    "href": "05_REST-SOAP.html#python-code-ausführen",
+    "title": "HTTP-Methoden, REST und SOAP",
+    "section": "Python: Code ausführen",
+    "text": "Python: Code ausführen\n\n\nPyCharm: Nur einzelne Zeilen / markierte Zeilen in Skripten ausführen:\n\nWindows und Linux: Alt + Shift + E\nmacOS: ⌥ Option + ⇧ Shift + E\noder Kontextmenü (rechte Maustaste im Skript) -&gt; Execute Line bzw. Selection in Console\noptional: Settings (Windows, Linux) / Preferences (macOS), Execute Selection in Console suchen, Tastenkombination ermitteln / anpassen\noder Zeilen manuell kopieren und in der interaktiven Python-Konsole ausführen"
+  },
+  {
+    "objectID": "05_REST-SOAP.html#rest-grundidee",
+    "href": "05_REST-SOAP.html#rest-grundidee",
+    "title": "HTTP-Methoden, REST und SOAP",
+    "section": "REST: Grundidee",
+    "text": "REST: Grundidee\n\n\nREST ist ein Architekturstil für verteilte Systeme, der auf dem HTTP-Protokoll basiert\nRessourcen werden über URLs identifiziert und mit HTTP-Methoden manipuliert.\nREST = Representational State Transfer"
+  },
+  {
+    "objectID": "05_REST-SOAP.html#rest-grundidee-2",
+    "href": "05_REST-SOAP.html#rest-grundidee-2",
+    "title": "HTTP-Methoden, REST und SOAP",
+    "section": "REST: Grundidee (2)",
+    "text": "REST: Grundidee (2)\n\nREST = Representational State Transfer\n\nRepresentation: Darstellung einer Ressource in einem bestimmten Format\n\nServer hält Datensatz\nClient erhält eine Repräsentation: Darstellung z. B. in JSON\n\nState: Zustand\n\njede Anfrage enthält alle Informationen, die zur Bearbeitung nötig sind\nServer speichert keine Sitzungszustände (session states) zwischen Anfragen\n\nTransfer: Übertragung von Repräsentationen zwischen Client und Server über das Netzwerk"
+  },
+  {
+    "objectID": "05_REST-SOAP.html#rest-grundidee-3",
+    "href": "05_REST-SOAP.html#rest-grundidee-3",
+    "title": "HTTP-Methoden, REST und SOAP",
+    "section": "REST: Grundidee (3)",
+    "text": "REST: Grundidee (3)\n\nRepresentational State Transfer bedeutet:\n\nDer Zustand einer Anwendung wird dadurch verändert, dass Client und Server Repräsentationen von Ressourcen austauschen.\n\n\nEin Client erhält eine Repräsentation einer Ressource\nDer Client verändert die Ressource gegebenenfalls …\n… und sendet eine neue Repräsentation zurück an den Server\nEin Client arbeitet mit den Darstellungen von Objekten (z. B. JSON-Daten) und verändert damit den Zustand einer Anwendung über HTTP.\nWarum passt REST so gut zu HTTP-Methoden?\nHTTP-Methoden wie GET, POST, PUT und DELETE beschreiben, wie die Repräsentationen übertragen und verändert werden"
+  },
+  {
+    "objectID": "05_REST-SOAP.html#rest-apis-grundlagen",
+    "href": "05_REST-SOAP.html#rest-apis-grundlagen",
+    "title": "HTTP-Methoden, REST und SOAP",
+    "section": "REST APIs: Grundlagen",
+    "text": "REST APIs: Grundlagen\n\nGrundlagen siehe LF7: REST\n\nREST = Representational State Transfer\n\nAPI = Application Programming Interface\n\nREST-API: Set von Regeln und Konventionen für den Aufbau von Webdiensten\nNutzt Standard-HTTP-Methoden (wie GET, POST, PUT, DELETE) zur Interaktion mit Ressourcen, die durch eindeutige URLs identifiziert werden\nZustandslos: jede Anfrage enthält alle Informationen, die benötigt werden, um sie zu bearbeiten, ohne sich auf frühere Anfragen zu beziehen\n\n\n\nLernkarte AP2 2025 Nr. 163"
+  },
+  {
+    "objectID": "05_REST-SOAP.html#rest-apis-6-prinzipien",
+    "href": "05_REST-SOAP.html#rest-apis-6-prinzipien",
+    "title": "HTTP-Methoden, REST und SOAP",
+    "section": "REST APIs: 6 Prinzipien",
+    "text": "REST APIs: 6 Prinzipien\n\n\n\n\n\n\n\n\nPrinzip\nBedeutung\n\n\n\n\nClient-Server\nKlare Trennung von Client und Server\n\n\nStateless (Zustandslos)\nJede Anfrage enthält alle nötige Information, Server speichert keinen Client-Zustand\n\n\nCacheable\nAntworten können zwischengespeichert werden, um Leistung zu verbessern\n\n\nUniform Interface\nEinheitliche Schnittstelle (URLs, HTTP-Methoden)\n\n\nLayered System\nMehrschichtige Architektur möglich (z.B. Load Balancer dazwischen); gewährleistet Flexibilität\n\n\nCode on Demand (optional)\nServer kann ausführbaren Code an Client senden\n\n\n\n\n\nLernkarte AP2 2025 Nr. 164"
   },
   {
     "objectID": "05_REST-SOAP.html#rest-http-methoden",
     "href": "05_REST-SOAP.html#rest-http-methoden",
-    "title": "REST und SOAP",
+    "title": "HTTP-Methoden, REST und SOAP",
     "section": "REST: HTTP-Methoden",
-    "text": "REST: HTTP-Methoden\nCRUD = Create - Read - Update - Delete\n\n\n\n\n\n\n\n\n\n\nHTTP-Methode\nCRUD-Operation\nBeschreibung\nBeispiel\n\n\n\n\nGET\nRead\nRessource abrufen\nGET /api/kunden/42\n\n\nPOST\nCreate\nNeue Ressource erstellen\nPOST /api/kunden\n\n\nPUT\nUpdate\nRessource vollständig ersetzen\nPUT /api/kunden/42\n\n\nPATCH\nUpdate (teilweise)\nRessource teilweise ändern\nPATCH /api/kunden/42\n\n\nDELETE\nDelete\nRessource löschen\nDELETE /api/kunden/42"
+    "text": "REST: HTTP-Methoden\nCRUD = Create - Read - Update - Delete\n\n\n\n\n\n\n\n\n\n\nHTTP-Methode\nCRUD-Operation\nBeschreibung\nREST-Beispiel\n\n\n\n\nGET\nRead\nRessource abrufen\nGET /api/kunden/42\n\n\nPOST\nCreate\nNeue Ressource erstellen\nPOST /api/kunden\n\n\nPUT\nUpdate\nRessource vollständig ersetzen\nPUT /api/kunden/42\n\n\nPATCH\nUpdate (teilweise)\nRessource teilweise ändern\nPATCH /api/kunden/42\n\n\nDELETE\nDelete\nRessource löschen\nDELETE /api/kunden/42\n\n\n\n\n\nVgl. Lernkarte AP2 2025 Nr. 116: ohne HTML, nur CRUD"
   },
   {
-    "objectID": "05_REST-SOAP.html#vielen-dank",
-    "href": "05_REST-SOAP.html#vielen-dank",
-    "title": "REST und SOAP",
-    "section": "Vielen Dank!",
-    "text": "Vielen Dank!\n\n\nViel Erfolg!"
+    "objectID": "05_REST-SOAP.html#section",
+    "href": "05_REST-SOAP.html#section",
+    "title": "HTTP-Methoden, REST und SOAP",
+    "section": "",
+    "text": "©torange.biz CC-BY 4.0\n\n\nViel Erfolg!"
   },
   {
     "objectID": "03_OOP_Klassendiagramm.html#oop-blick-in-die-geschichte",
@@ -372,6 +407,16 @@
     ]
   },
   {
+    "objectID": "01_Willkommen_Struktur.html#unterrichtsmaterial",
+    "href": "01_Willkommen_Struktur.html#unterrichtsmaterial",
+    "title": "Willkommen in LF8!",
+    "section": "Unterrichtsmaterial",
+    "text": "Unterrichtsmaterial\nNeben diesen Präsentationen gibt es noch:\n\nHedgedoc für gemeinsame Notizen zum Unterricht\nhttps://hedgedoc.c3d2.de/LF8a\nGitHub-Repo mit Python-Skripten\nhttps://github.com/fjodor/LF8_Python",
+    "crumbs": [
+      "01 Willkommen zu LF8 - Themen und Zeitplan"
+    ]
+  },
+  {
     "objectID": "01_Willkommen_Struktur.html#section",
     "href": "01_Willkommen_Struktur.html#section",
     "title": "Willkommen in LF8!",
@@ -566,7 +611,7 @@
     "href": "02_Algorithmen.html#section",
     "title": "Python und Algorithmen",
     "section": "",
-    "text": "Viel Erfolg mit allen Algorithmen!",
+    "text": "©torange.biz CC-BY 4.0\n\n\nViel Erfolg!",
     "crumbs": [
       "02 Algorithmen"
     ]
@@ -816,7 +861,7 @@
     "href": "04_Dateiformate.html#section",
     "title": "Dateiformate",
     "section": "",
-    "text": "Viel Erfolg!",
+    "text": "©torange.biz CC-BY 4.0\n\n\nViel Erfolg!",
     "crumbs": [
       "04 Dateiformate (CSV, JSON, XML)"
     ]
