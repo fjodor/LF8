@@ -79,6 +79,16 @@ ca. 10 Minuten; Teamarbeit zu zweit möglich: dann tragen beide je einen Teil vo
   + UI bauen, um Daten einzugeben oder gar nach Optionen zu simulieren 
 
 
+## Unterrichtsmaterial
+
+Neben diesen Präsentationen gibt es noch:
+
+- Hedgedoc für gemeinsame Notizen zum Unterricht  
+  <https://hedgedoc.c3d2.de/LF8a>
+- GitHub-Repo mit Python-Skripten  
+  <https://github.com/fjodor/LF8_Python>
+
+
 ## <!-- -->
 
 ![](libs/_Images/coffee.jpg){fig-align="center" width="50%"}
