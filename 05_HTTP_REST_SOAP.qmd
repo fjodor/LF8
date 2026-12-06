@@ -118,9 +118,9 @@ Vgl. Lernkarte AP2 2025 Nr. 116: ohne HTTP, nur CRUD
 
 - **PyCharm:** Nur einzelne Zeilen / markierte Zeilen in Skripten ausführen:
   + Windows und Linux: **Alt + Shift + E**
-  + macOS: ⌥ Option + ⇧ Shift + E
-  + oder Kontextmenü (rechte Maustaste im Skript) -> *Execute Line* bzw. *Selection in Console*
-  + optional: Settings (Windows, Linux) / Preferences (macOS), *Execute Selection in Console* suchen, Tastenkombination ermitteln / anpassen
+  + macOS: **⌥ Option + ⇧ Shift + E**
+  + oder Kontextmenü (rechte Maustaste im Skript) -> <br> *Execute Line* bzw. *Selection in Console*
+  + optional: Settings (Windows, Linux) / Preferences (macOS), <br> *Execute Selection in Console* suchen, Tastenkombination ermitteln / anpassen
   + oder Zeilen manuell kopieren und in der interaktiven Python-Konsole ausführen
 
 ::::
@@ -151,13 +151,14 @@ print(response.headers["Content-Type"])
 
 ## httpbin.org: GET
 
-:::: {style="font-size: 2rem"}
+::::: {style="font-size: 2rem"}
 
 <https://httpbin.org/>
 
 - gibt Anfragen zurück
 - ermöglicht einfaches Ausprobieren von HTTP-Methoden
 
+:::: columns
 ::: column
 
 ```python
@@ -181,7 +182,6 @@ print(response.text)
 ::: column
 
 ```json
-
 {
   "args": {},
   "headers": {
@@ -199,7 +199,149 @@ print(response.text)
 
 :::
 ::::
+:::::
 
+
+## httpbin:org: POST
+
+:::: {.columns style="font-size: 2rem"}
+::: {.column width="42%"}
+
+```python
+daten = {
+    "name": "Max",
+    "alter": 18
+}
+
+response = requests.post(
+    "https://httpbin.org/post",
+    json=daten
+)
+
+response.json()["json"]
+# {'id': 1, 'name': 'Max Mustermann'}
+
+# Antwort lesbar formatieren
+print(json.dumps(
+      response.json(),
+      indent = 4,
+      ensure_ascii = False))
+```
+
+:::
+
+::: {.column width="58%"}
+
+```json
+{
+    "args": {},
+    "headers": {
+        "Accept": "*/*",
+        "Accept-Encoding": "gzip, deflate, zstd",
+        "Content-Length": "28",
+        "Content-Type": "application/json",
+        "Host": "httpbin.org",
+        "User-Agent": "python-requests/2.34.2"
+    },
+    "method": "POST",
+    "origin": "2003:c4:a714:a3:7564:d4cd:f64c:8caf",
+    "url": "https://httpbin.org/post",
+    "data": "{\"name\": \"Max\", \"alter\": 18}",
+    "files": {},
+    "form": {},
+    "json": {
+        "alter": 18,
+        "name": "Max"
+    }
+}
+```
+
+:::
+::::
+
+
+## httpbin:org: PUT
+
+:::: {.columns style="font-size: 2rem"}
+::: {.column width="42%"}
+
+```python
+daten = {
+    "id": 1,
+    "name": "Max Mustermann"
+}
+
+response = requests.put(
+    "https://httpbin.org/put",
+    json=daten
+)
+
+response.json()["json"]
+# {'id': 1, 'name': 'Max Mustermann'}
+
+print(json.dumps(
+        response.json(),
+        indent = 4,
+        ensure_ascii = False))
+```
+:::
+
+::: {.column width="58%"}
+
+```json
+{
+    "args": {},
+    "headers": {
+        "Accept": "*/*",
+        "Accept-Encoding": "gzip, deflate, zstd",
+        "Content-Length": "35",
+        "Content-Type": "application/json",
+        "Host": "httpbin.org",
+        "User-Agent": "python-requests/2.34.2"
+    },
+    "method": "PUT",
+    "origin": "2003:c4:a714:a3:7564:d4cd:f64c:8caf",
+    "url": "https://httpbin.org/put",
+    "data": "{\"id\": 1, \"name\": \"Max Mustermann\"}",
+    "files": {},
+    "form": {},
+    "json": {
+        "id": 1,
+        "name": "Max Mustermann"
+    }
+}
+```
+
+:::
+::::
+
+
+## HTTP: POST vs. PUT
+
+:::: {.columns style="font-size: 2rem"}
+::: {.column .incremental}
+
+### POST
+
+- CRUD-Entsprechung: `Create`
+- "Lege diese Ressource neu an"
+- Server vergibt ggf. ID selbst
+- mehrmalige Ausführung: jedes Mal zusätzliche Ressource
+
+:::
+
+::: {.column .incremental}
+
+### PUT
+
+- CRUD-Entsprechung: `Update`
+- Anwender gibt ID vor
+- "Lege Ressource genau in dieses Fach"
+- mehrmalige Ausführung: führt immer zum selben Zustand <br> z. B. Benutzer Nr. 1 heißt Max Mustermann
+- Fachbegriff: **idempotent**; wörtlich etwa: "mit derselben Wirkung"
+
+:::
+::::
 
 
 ## REST: Grundidee
@@ -307,7 +449,8 @@ CRUD = **C**reate - **R**ead - **U**pdate - **D**elete
 :::
 
 ::: notes
-Vgl. Lernkarte AP2 2025 Nr. 116: ohne HTML, nur CRUD
+Vgl. Lernkarte AP2 2025 Nr. 116: ohne HTML, nur CRUD  
+dt. krud, krude: roh, unverarbeitet, grob; unausgereift, primitiv, wenig verfeinert
 :::
 
 
