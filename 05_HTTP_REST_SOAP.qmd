@@ -219,7 +219,7 @@ response = requests.post(
 )
 
 response.json()["json"]
-# {'id': 1, 'name': 'Max Mustermann'}
+# {'alter': 18, 'name': 'Max'}
 
 # Antwort lesbar formatieren
 print(json.dumps(
