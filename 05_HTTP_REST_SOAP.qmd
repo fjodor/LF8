@@ -44,28 +44,6 @@ callout-appearance: simple
 
 :::
 
-:::: {.content-hidden}
-
-## Ziele
-
-- Grundprinzipien von REST und SOAP kennen
-- Unterschiede erklären und begründen können, wann welcher Ansatz geeignet ist
-
-Kurz:
-
-- REST ist der aktuelle Standard für Web-APIs
-- SOAP wird in Enterprise-Umgebungen verwendet
-
-
-## Themenkreise
-
-| Nr. | Themenkreis | Schwerpunkt |
-|-----|-------------|-------------|
-| 1 | REST | Ressourcenorientierte Webservices, HTTP-Methoden, Statelessness |
-| 2 | SOAP | XML-basierte Webservices, WSDL, Envelope-Struktur |
-
-::::
-
 
 ## Ziele
 
@@ -99,15 +77,19 @@ Vgl. Lernkarte AP2 2025 Nr. 116: ohne HTTP, nur CRUD
 
 ## Python: Vorbereitung
 
-:::: {style="font-size: 2rem"}
+:::: {style="font-size: 1.7rem"}
 
+- Python-Anleitung von Herrn Lötzsch:  
+  <https://johannesloetzsch.github.io/python-tutorial/getting_started.html>
 - Repository von <https://github.com/fjodor/LF8_Python> klonen
+- In den aktuellen Unterordner wechseln: Terminal `cd Unterordner`
 - Falls noch keine virtuelle Umgebung (venv) besteht:
-  + **Shell:** `python -m venv .venv`
-  + Virtuelle Umgebung als Interpreter auswählen: *File - Settings - Project Structure - Interpreter - Add Local Interpreter - Python im .venv-Ordner auswählen*
-- **Shell:** `pip install -r requirements.txt`
-- Kontrolle in der **Python-Konsole:** `pip list`
-  
+  + Shell: `python -m venv .venv`
+  + Virtuelle Umgebung aktivieren: z. B. (Windows) `.venv/Scripts/activate`
+  + Oder in der IDE (PyCharm): virtuelle Umgebung als Interpreter auswählen: *File - Settings - Project Structure - Interpreter - Add Local Interpreter* - Python im .venv-Ordner auswählen
+  + Erfolgskontrolle: Im Terminal steht `(.venv)` vor Pfad und Eingabeprompt
+- Wenn es eine *requirements.txt* im Projektordner gibt: Module installieren, in der Shell: `pip install -r requirements.txt`
+- Kontrolle in der Python-Konsole: `pip list`
 
 ::::
 
@@ -121,7 +103,7 @@ Vgl. Lernkarte AP2 2025 Nr. 116: ohne HTTP, nur CRUD
   + macOS: **⌥ Option + ⇧ Shift + E**
   + oder Kontextmenü (rechte Maustaste im Skript) -> <br> *Execute Line* bzw. *Selection in Console*
   + optional: Settings (Windows, Linux) / Preferences (macOS), <br> *Execute Selection in Console* suchen, Tastenkombination ermitteln / anpassen
-  + oder Zeilen manuell kopieren und in der interaktiven Python-Konsole ausführen
+- oder Zeilen manuell kopieren und in der **interaktiven Python-Konsole** ausführen / **IPython** (erweiterte interaktive Umgebung für Python)
 
 ::::
 
@@ -503,6 +485,24 @@ response = requests.get(
 ::::
 
 
+## HTTP Statuscodes
+
+::: {style="font-size: 1.9rem"}
+
+| Code | Bedeutung | Typischer Einsatz |
+|------|-----------|------------------|
+| 200 | OK | Erfolgreiche `GET`-Anfrage |
+| 201 | Created | Ressource erfolgreich erstellt (`POST`) |
+| 204 | No Content | Erfolgreich, aber keine Rückgabe (`DELETE`) |
+| 400 | Bad Request | Fehlerhafte Anfrage (z.B. ungültige Daten) |
+| 401 | Unauthorized | Authentifizierung erforderlich |
+| 403 | Forbidden | Zugriff verweigert |
+| 404 | Not Found | Ressource existiert nicht |
+| 500 | Internal Server Error | Serverfehler |
+
+:::
+
+
 ## Von der Ortssuche zur Karte
 
 :::: {.incremental style="font-size: 2rem"}
@@ -700,6 +700,148 @@ CRUD = **C**reate - **R**ead - **U**pdate - **D**elete
 Vgl. Lernkarte AP2 2025 Nr. 116: ohne HTML, nur CRUD  
 dt. krud, krude: roh, unverarbeitet, grob; unausgereift, primitiv, wenig verfeinert
 :::
+
+
+## SOAP (Simple Object Access Protocol)
+
+:::: {style="font-size: 1.8rem"}
+
+**Definition:** SOAP ist ein XML-basiertes Protokoll für den Austausch von Nachrichten zwischen Systemen. Es ist stark strukturiert und nutzt WSDL zur Schnittstellenbeschreibung.
+
+| Bestandteil | Funktion |
+|:------|:---------------|
+| SOAP Envelope | Umschliesst die gesamte Nachricht |
+| SOAP Header | Optionale Metadaten <br> (Authentifizierung, Transaktions-ID) |
+| SOAP Body | Eigentliche Nutzdaten (Request/Response) |
+| WSDL | Web Services Description Language – beschreibt die verfügbaren Methoden |
+
+::::
+
+
+## SOAP-Nachricht (Beispiel)
+
+<br>
+
+```xml
+<?xml version="1.0" encoding="UTF-8"?>
+<soap:Envelope xmlns:soap="http://schemas.xmlsoap.org/soap/envelope/">
+  <soap:Header>
+    <auth:Token xmlns:auth="http://beispiel.de/auth">
+      abc123token
+    </auth:Token>
+  </soap:Header>
+  <soap:Body>
+    <getKunde xmlns="http://beispiel.de/kunden">
+      <kundenId>42</kundenId>
+    </getKunde>
+  </soap:Body>
+</soap:Envelope>
+```
+
+## SOAP-Antwort
+
+<br>
+
+```xml
+<?xml version="1.0" encoding="UTF-8"?>
+<soap:Envelope xmlns:soap="http://schemas.xmlsoap.org/soap/envelope/">
+  <soap:Body>
+    <getKundeResponse xmlns="http://beispiel.de/kunden">
+      <kunde>
+        <id>42</id>
+        <name>Firma Tech GmbH</name>
+        <email>info@tech.de</email>
+      </kunde>
+    </getKundeResponse>
+  </soap:Body>
+</soap:Envelope>
+```
+
+## WSDL (Web Services Description Language)
+
+- Beschreibt die verfügbaren Operationen des Webservices
+- Definiert Eingangs- und Ausgangsparameter
+- Wird vom Client genutzt, um automatisch passende Anfragen zu erzeugen
+- Vergleichbar mit einer API-Dokumentation, aber maschinenlesbar
+
+
+## REST vs. SOAP – Vergleich
+
+:::: {style="font-size: 1.5rem"}
+
+| Kriterium | REST | SOAP |
+|:-----|:---------|:---------|
+| Protokoll | HTTP | HTTP, SMTP, TCP (flexibel) |
+| Datenformat | JSON (typisch), XML, CSV | Nur XML |
+| Schnittstellen-beschreibung | OpenAPI / Swagger (optional) | WSDL (erforderlich) |
+| Zustandslosigkeit | Ja (Pflicht) | Möglich, aber nicht zwingend |
+| Sicherheit | HTTPS, OAuth, JWT | WS-Security (integriert) |
+| Komplexität | Gering | Hoch |
+| Performance | Schnell (kompaktes JSON) | Langsamer (großes XML) |
+| Fehlerbehandlung | HTTP-Statuscodes | SOAP-Fault-Element |
+| Eignung | Web-Apps, Mobile Apps, Microservices | Enterprise, Banken, Behörden |
+| Transaktions-sicherheit | Nicht eingebaut | Ja (WS-AtomicTransaction) |
+| Caching | Ja (HTTP-Cache) | Schwierig |
+
+::::
+
+
+## Wann REST, wann SOAP?
+
+:::: {style="font-size: 1.8rem"}
+
+| Szenario | Empfehlung | Begründung |
+|:------------|:------|:------------|
+| Mobile App kommuniziert mit Backend | REST | Leichtgewichtig, JSON, schnell |
+| Microservice-Architektur | REST | Einfache, entkoppelte Kommunikation |
+| Bankensystem mit Transaktionen | SOAP | Transaktionssicherheit, WS-Security |
+| Integration alter Enterprise-Systeme | SOAP | Viele Legacy-Systeme nutzen SOAP |
+| Öffentliche Web-API | REST | Standard, breite Tool-Unterstützung |
+| B2B mit strengen Schnittstellenverträgen | SOAP | WSDL als formaler Vertrag |
+
+::::
+
+
+## REST – URL-Design Best Practices
+
+:::: {style="font-size: 2rem"}
+
+Gut | Schlecht
+----|-----------
+`/api/kunden` | `/api/getKunden`
+`/api/kunden/42` | `/api/kunde?id=42`
+`/api/kunden/42/bestellungen` | `/api/getBestellungenFuerKunde/42`
+
+#### Regeln
+
+- Nomen (Substantive) verwenden, keine Verben
+- Plural: /kunden statt /kunde
+- Hierarchisch: /kunden/42/bestellungen
+- HTTP-Methode bestimmt die Aktion (GET, POST, PUT, DELETE)
+
+::::
+
+
+## Typische Prüfungsaspekte
+
+- REST-Prinzipien benennen (v.a. Statelessness)
+- HTTP-Methoden den CRUD-Operationen zuordnen
+- REST vs. SOAP Vergleichstabelle
+- SOAP-Envelope-Struktur erklären
+- HTTP-Statuscodes kennen und zuordnen
+- Szenario: REST oder SOAP empfehlen?
+
+
+## Häufige Fehler
+
+:::: {style="font-size: 2.1rem"}
+
+- REST wird als Protokoll bezeichnet → REST ist ein Architekturstil, kein Protokoll
+- Statelessness missverstanden: Der Server speichert keine Session-Daten, NICHT "es gibt keinen Zustand" → Der Zustand wird vom Client mit jeder Anfrage mitgesendet (z.B. Token)
+- SOAP wird als veraltet abgeschrieben → In Enterprise-Umgebungen immer noch verbreitet
+- REST-URL mit Verben: `/api/getKunden` → <br> sollte `/api/kunden` + GET-Methode sein
+
+::::
 
 
 ## <!-- -->
