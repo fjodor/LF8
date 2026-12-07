@@ -1,7 +1,7 @@
 [
   {
-    "objectID": "05_HTTP_REST_SOAP.html#ziele-1",
-    "href": "05_HTTP_REST_SOAP.html#ziele-1",
+    "objectID": "05_HTTP_REST_SOAP.html#ziele",
+    "href": "05_HTTP_REST_SOAP.html#ziele",
     "title": "HTTP-Methoden, REST und SOAP",
     "section": "Ziele",
     "text": "Ziele\n\nHTTP-Methoden kennen und anwenden können:\nGET, POST, PUT, PATCH, DELETE\nREST-APIs abfragen und die Ergebnisse weiterverarbeiten können\nEigene REST-APIs erstellen\nSOAP kennen und von REST abgrenzen können"
@@ -18,14 +18,14 @@
     "href": "05_HTTP_REST_SOAP.html#python-vorbereitung",
     "title": "HTTP-Methoden, REST und SOAP",
     "section": "Python: Vorbereitung",
-    "text": "Python: Vorbereitung\n\n\nRepository von https://github.com/fjodor/LF8_Python klonen\nFalls noch keine virtuelle Umgebung (venv) besteht:\n\nShell: python -m venv .venv\nVirtuelle Umgebung als Interpreter auswählen: File - Settings - Project Structure - Interpreter - Add Local Interpreter - Python im .venv-Ordner auswählen\n\nShell: pip install -r requirements.txt\nKontrolle in der Python-Konsole: pip list"
+    "text": "Python: Vorbereitung\n\n\nPython-Anleitung von Herrn Lötzsch:\nhttps://johannesloetzsch.github.io/python-tutorial/getting_started.html\nRepository von https://github.com/fjodor/LF8_Python klonen\nIn den aktuellen Unterordner wechseln: Terminal cd Unterordner\nFalls noch keine virtuelle Umgebung (venv) besteht:\n\nShell: python -m venv .venv\nVirtuelle Umgebung aktivieren: z. B. (Windows) .venv/Scripts/activate\nOder in der IDE (PyCharm): virtuelle Umgebung als Interpreter auswählen: File - Settings - Project Structure - Interpreter - Add Local Interpreter - Python im .venv-Ordner auswählen\nErfolgskontrolle: Im Terminal steht (.venv) vor Pfad und Eingabeprompt\n\nWenn es eine requirements.txt im Projektordner gibt: Module installieren, in der Shell: pip install -r requirements.txt\nKontrolle in der Python-Konsole: pip list"
   },
   {
     "objectID": "05_HTTP_REST_SOAP.html#python-code-ausführen",
     "href": "05_HTTP_REST_SOAP.html#python-code-ausführen",
     "title": "HTTP-Methoden, REST und SOAP",
     "section": "Python: Code ausführen",
-    "text": "Python: Code ausführen\n\n\nPyCharm: Nur einzelne Zeilen / markierte Zeilen in Skripten ausführen:\n\nWindows und Linux: Alt + Shift + E\nmacOS: ⌥ Option + ⇧ Shift + E\noder Kontextmenü (rechte Maustaste im Skript) -&gt;  Execute Line bzw. Selection in Console\noptional: Settings (Windows, Linux) / Preferences (macOS),  Execute Selection in Console suchen, Tastenkombination ermitteln / anpassen\noder Zeilen manuell kopieren und in der interaktiven Python-Konsole ausführen"
+    "text": "Python: Code ausführen\n\n\nPyCharm: Nur einzelne Zeilen / markierte Zeilen in Skripten ausführen:\n\nWindows und Linux: Alt + Shift + E\nmacOS: ⌥ Option + ⇧ Shift + E\noder Kontextmenü (rechte Maustaste im Skript) -&gt;  Execute Line bzw. Selection in Console\noptional: Settings (Windows, Linux) / Preferences (macOS),  Execute Selection in Console suchen, Tastenkombination ermitteln / anpassen\n\noder Zeilen manuell kopieren und in der interaktiven Python-Konsole ausführen / IPython (erweiterte interaktive Umgebung für Python)"
   },
   {
     "objectID": "05_HTTP_REST_SOAP.html#http-methoden-mit-python",
@@ -105,6 +105,13 @@
     "text": "HTTP-Methoden vs. REST-API-Abfrage\n\n\nHTTP-Methoden\n\nrequests.get(    \"https://www.heise.de\")\n\nliefert eine HTML-Seite zurück\n\nrequests.get( \"https://httpbin.org/get\")\n\narbeitet wie ein “HTTP-Spiegel”\n“Zeige mir, was ich gerade gesendet habe”\nkann JSON zurückliefern\naber es geht nicht um eine Ressource\n\n\n\nAPI-Abfrage\n\nBeispiel Nominatim:\n“Ich möchte Geodaten zu einer Ressource erhalten”\nAPI modelliert fachliche Objekte:  Orte, Adressen, Koordinaten\nSie bietet dafür HTTP-Endpunkte an"
   },
   {
+    "objectID": "05_HTTP_REST_SOAP.html#http-statuscodes",
+    "href": "05_HTTP_REST_SOAP.html#http-statuscodes",
+    "title": "HTTP-Methoden, REST und SOAP",
+    "section": "HTTP Statuscodes",
+    "text": "HTTP Statuscodes\n\n\n\n\nCode\nBedeutung\nTypischer Einsatz\n\n\n\n\n200\nOK\nErfolgreiche GET-Anfrage\n\n\n201\nCreated\nRessource erfolgreich erstellt (POST)\n\n\n204\nNo Content\nErfolgreich, aber keine Rückgabe (DELETE)\n\n\n400\nBad Request\nFehlerhafte Anfrage (z.B. ungültige Daten)\n\n\n401\nUnauthorized\nAuthentifizierung erforderlich\n\n\n403\nForbidden\nZugriff verweigert\n\n\n404\nNot Found\nRessource existiert nicht\n\n\n500\nInternal Server Error\nServerfehler"
+  },
+  {
     "objectID": "05_HTTP_REST_SOAP.html#von-der-ortssuche-zur-karte",
     "href": "05_HTTP_REST_SOAP.html#von-der-ortssuche-zur-karte",
     "title": "HTTP-Methoden, REST und SOAP",
@@ -166,6 +173,69 @@
     "title": "HTTP-Methoden, REST und SOAP",
     "section": "REST: HTTP-Methoden",
     "text": "REST: HTTP-Methoden\nCRUD = Create - Read - Update - Delete\n\n\n\n\n\n\n\n\n\n\nHTTP-Methode\nCRUD-Operation\nBeschreibung\nREST-Beispiel\n\n\n\n\nGET\nRead\nRessource abrufen\nGET /api/kunden/42\n\n\nPOST\nCreate\nNeue Ressource erstellen\nPOST /api/kunden\n\n\nPUT\nUpdate\nRessource vollständig ersetzen\nPUT /api/kunden/42\n\n\nPATCH\nUpdate (teilweise)\nRessource teilweise ändern\nPATCH /api/kunden/42\n\n\nDELETE\nDelete\nRessource löschen\nDELETE /api/kunden/42\n\n\n\n\n\nVgl. Lernkarte AP2 2025 Nr. 116: ohne HTML, nur CRUD\ndt. krud, krude: roh, unverarbeitet, grob; unausgereift, primitiv, wenig verfeinert"
+  },
+  {
+    "objectID": "05_HTTP_REST_SOAP.html#soap-simple-object-access-protocol",
+    "href": "05_HTTP_REST_SOAP.html#soap-simple-object-access-protocol",
+    "title": "HTTP-Methoden, REST und SOAP",
+    "section": "SOAP (Simple Object Access Protocol)",
+    "text": "SOAP (Simple Object Access Protocol)\n\nDefinition: SOAP ist ein XML-basiertes Protokoll für den Austausch von Nachrichten zwischen Systemen. Es ist stark strukturiert und nutzt WSDL zur Schnittstellenbeschreibung.\n\n\n\n\n\n\n\nBestandteil\nFunktion\n\n\n\n\nSOAP Envelope\nUmschliesst die gesamte Nachricht\n\n\nSOAP Header\nOptionale Metadaten  (Authentifizierung, Transaktions-ID)\n\n\nSOAP Body\nEigentliche Nutzdaten (Request/Response)\n\n\nWSDL\nWeb Services Description Language – beschreibt die verfügbaren Methoden"
+  },
+  {
+    "objectID": "05_HTTP_REST_SOAP.html#soap-nachricht-beispiel",
+    "href": "05_HTTP_REST_SOAP.html#soap-nachricht-beispiel",
+    "title": "HTTP-Methoden, REST und SOAP",
+    "section": "SOAP-Nachricht (Beispiel)",
+    "text": "SOAP-Nachricht (Beispiel)\n\n&lt;?xml version=\"1.0\" encoding=\"UTF-8\"?&gt;\n&lt;soap:Envelope xmlns:soap=\"http://schemas.xmlsoap.org/soap/envelope/\"&gt;\n  &lt;soap:Header&gt;\n    &lt;auth:Token xmlns:auth=\"http://beispiel.de/auth\"&gt;\n      abc123token\n    &lt;/auth:Token&gt;\n  &lt;/soap:Header&gt;\n  &lt;soap:Body&gt;\n    &lt;getKunde xmlns=\"http://beispiel.de/kunden\"&gt;\n      &lt;kundenId&gt;42&lt;/kundenId&gt;\n    &lt;/getKunde&gt;\n  &lt;/soap:Body&gt;\n&lt;/soap:Envelope&gt;"
+  },
+  {
+    "objectID": "05_HTTP_REST_SOAP.html#soap-antwort",
+    "href": "05_HTTP_REST_SOAP.html#soap-antwort",
+    "title": "HTTP-Methoden, REST und SOAP",
+    "section": "SOAP-Antwort",
+    "text": "SOAP-Antwort\n\n&lt;?xml version=\"1.0\" encoding=\"UTF-8\"?&gt;\n&lt;soap:Envelope xmlns:soap=\"http://schemas.xmlsoap.org/soap/envelope/\"&gt;\n  &lt;soap:Body&gt;\n    &lt;getKundeResponse xmlns=\"http://beispiel.de/kunden\"&gt;\n      &lt;kunde&gt;\n        &lt;id&gt;42&lt;/id&gt;\n        &lt;name&gt;Firma Tech GmbH&lt;/name&gt;\n        &lt;email&gt;info@tech.de&lt;/email&gt;\n      &lt;/kunde&gt;\n    &lt;/getKundeResponse&gt;\n  &lt;/soap:Body&gt;\n&lt;/soap:Envelope&gt;"
+  },
+  {
+    "objectID": "05_HTTP_REST_SOAP.html#wsdl-web-services-description-language",
+    "href": "05_HTTP_REST_SOAP.html#wsdl-web-services-description-language",
+    "title": "HTTP-Methoden, REST und SOAP",
+    "section": "WSDL (Web Services Description Language)",
+    "text": "WSDL (Web Services Description Language)\n\nBeschreibt die verfügbaren Operationen des Webservices\nDefiniert Eingangs- und Ausgangsparameter\nWird vom Client genutzt, um automatisch passende Anfragen zu erzeugen\nVergleichbar mit einer API-Dokumentation, aber maschinenlesbar"
+  },
+  {
+    "objectID": "05_HTTP_REST_SOAP.html#rest-vs.-soap-vergleich",
+    "href": "05_HTTP_REST_SOAP.html#rest-vs.-soap-vergleich",
+    "title": "HTTP-Methoden, REST und SOAP",
+    "section": "REST vs. SOAP – Vergleich",
+    "text": "REST vs. SOAP – Vergleich\n\n\n\n\n\n\n\n\n\nKriterium\nREST\nSOAP\n\n\n\n\nProtokoll\nHTTP\nHTTP, SMTP, TCP (flexibel)\n\n\nDatenformat\nJSON (typisch), XML, CSV\nNur XML\n\n\nSchnittstellen-beschreibung\nOpenAPI / Swagger (optional)\nWSDL (erforderlich)\n\n\nZustandslosigkeit\nJa (Pflicht)\nMöglich, aber nicht zwingend\n\n\nSicherheit\nHTTPS, OAuth, JWT\nWS-Security (integriert)\n\n\nKomplexität\nGering\nHoch\n\n\nPerformance\nSchnell (kompaktes JSON)\nLangsamer (großes XML)\n\n\nFehlerbehandlung\nHTTP-Statuscodes\nSOAP-Fault-Element\n\n\nEignung\nWeb-Apps, Mobile Apps, Microservices\nEnterprise, Banken, Behörden\n\n\nTransaktions-sicherheit\nNicht eingebaut\nJa (WS-AtomicTransaction)\n\n\nCaching\nJa (HTTP-Cache)\nSchwierig"
+  },
+  {
+    "objectID": "05_HTTP_REST_SOAP.html#wann-rest-wann-soap",
+    "href": "05_HTTP_REST_SOAP.html#wann-rest-wann-soap",
+    "title": "HTTP-Methoden, REST und SOAP",
+    "section": "Wann REST, wann SOAP?",
+    "text": "Wann REST, wann SOAP?\n\n\n\n\n\n\n\n\n\nSzenario\nEmpfehlung\nBegründung\n\n\n\n\nMobile App kommuniziert mit Backend\nREST\nLeichtgewichtig, JSON, schnell\n\n\nMicroservice-Architektur\nREST\nEinfache, entkoppelte Kommunikation\n\n\nBankensystem mit Transaktionen\nSOAP\nTransaktionssicherheit, WS-Security\n\n\nIntegration alter Enterprise-Systeme\nSOAP\nViele Legacy-Systeme nutzen SOAP\n\n\nÖffentliche Web-API\nREST\nStandard, breite Tool-Unterstützung\n\n\nB2B mit strengen Schnittstellenverträgen\nSOAP\nWSDL als formaler Vertrag"
+  },
+  {
+    "objectID": "05_HTTP_REST_SOAP.html#rest-url-design-best-practices",
+    "href": "05_HTTP_REST_SOAP.html#rest-url-design-best-practices",
+    "title": "HTTP-Methoden, REST und SOAP",
+    "section": "REST – URL-Design Best Practices",
+    "text": "REST – URL-Design Best Practices\n\n\n\n\nGut\nSchlecht\n\n\n\n\n/api/kunden\n/api/getKunden\n\n\n/api/kunden/42\n/api/kunde?id=42\n\n\n/api/kunden/42/bestellungen\n/api/getBestellungenFuerKunde/42\n\n\n\nRegeln\n\nNomen (Substantive) verwenden, keine Verben\nPlural: /kunden statt /kunde\nHierarchisch: /kunden/42/bestellungen\nHTTP-Methode bestimmt die Aktion (GET, POST, PUT, DELETE)"
+  },
+  {
+    "objectID": "05_HTTP_REST_SOAP.html#typische-prüfungsaspekte",
+    "href": "05_HTTP_REST_SOAP.html#typische-prüfungsaspekte",
+    "title": "HTTP-Methoden, REST und SOAP",
+    "section": "Typische Prüfungsaspekte",
+    "text": "Typische Prüfungsaspekte\n\nREST-Prinzipien benennen (v.a. Statelessness)\nHTTP-Methoden den CRUD-Operationen zuordnen\nREST vs. SOAP Vergleichstabelle\nSOAP-Envelope-Struktur erklären\nHTTP-Statuscodes kennen und zuordnen\nSzenario: REST oder SOAP empfehlen?"
+  },
+  {
+    "objectID": "05_HTTP_REST_SOAP.html#häufige-fehler",
+    "href": "05_HTTP_REST_SOAP.html#häufige-fehler",
+    "title": "HTTP-Methoden, REST und SOAP",
+    "section": "Häufige Fehler",
+    "text": "Häufige Fehler\n\n\nREST wird als Protokoll bezeichnet → REST ist ein Architekturstil, kein Protokoll\nStatelessness missverstanden: Der Server speichert keine Session-Daten, NICHT “es gibt keinen Zustand” → Der Zustand wird vom Client mit jeder Anfrage mitgesendet (z.B. Token)\nSOAP wird als veraltet abgeschrieben → In Enterprise-Umgebungen immer noch verbreitet\nREST-URL mit Verben: /api/getKunden →  sollte /api/kunden + GET-Methode sein"
   },
   {
     "objectID": "05_HTTP_REST_SOAP.html#section",
