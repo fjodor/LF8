@@ -84,7 +84,7 @@ ID,Name,Ort
 ### Warum unterschiedliche Separatoren?
 
 - Deutschsprachige Excel-Versionen verwenden oft das Semikolon (;)
-- In vielen Ländern ist das Komma (,) Dezimaltrennzeichen
+- In manchen Ländern ist das Komma (,) Dezimaltrennzeichen (10,5); in anderen der Punkt (10.5)
 - Das eigentliche Trennzeichen muss beim Import bekannt sein
 
 :::::
