@@ -17,6 +17,8 @@ website:
         text: 03 OOP Klassendiagramm
       - href: 04_Dateiformate.qmd
         text: 04 Dateiformate (CSV, JSON, XML)
+      - href: 05_HTTP_REST_SOAP.qmd
+        text: 05 HTTP-Methoden, REST APIs, SOAP
 
 format:
   revealjs:
