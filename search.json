@@ -14,7 +14,7 @@
     "href": "05_HTTP_REST_SOAP.html#http-methoden",
     "title": "HTTP-Methoden, REST und SOAP",
     "section": "HTTP-Methoden",
-    "text": "HTTP-Methoden\nCRUD = Create - Read - Update - Delete\n\n\n\n\nHTTP-Methode\nCRUD-Operation\nBeschreibung\n\n\n\n\nGET\nRead\nRessource abrufen\n\n\nPOST\nCreate\nNeue Ressource erstellen\n\n\nPUT\nUpdate\nRessource vollständig ersetzen\n\n\nPATCH\nUpdate (teilweise)\nRessource teilweise ändern\n\n\nDELETE\nDelete\nRessource löschen\n\n\n\n\n\nVgl. Lernkarte AP2 2025 Nr. 116: ohne HTTP, nur CRUD",
+    "text": "HTTP-Methoden\nCRUD = Create - Read - Update - Delete\n\n\n\n\nHTTP-Methode\nCRUD-Operation\nBeschreibung\n\n\n\n\nGET\nRead\nRessource abrufen\n\n\nPOST\nCreate\nNeue Ressource erstellen\n\n\nPUT\nUpdate\nRessource vollständig ersetzen\n\n\nPATCH\nUpdate (teilweise)\nRessource teilweise ändern\n\n\nDELETE\nDelete\nRessource löschen\n\n\n\n\n\nVgl. Lernkarte AP2 2025 Nr. 116: ohne HTTP, nur CRUD\ndt. krud, krude: roh, unverarbeitet, grob; unausgereift, primitiv, wenig verfeinert",
     "crumbs": [
       "05 HTTP-Methoden, REST APIs, SOAP"
     ]
@@ -254,7 +254,7 @@
     "href": "05_HTTP_REST_SOAP.html#soap-simple-object-access-protocol",
     "title": "HTTP-Methoden, REST und SOAP",
     "section": "SOAP (Simple Object Access Protocol)",
-    "text": "SOAP (Simple Object Access Protocol)\n\nDefinition: SOAP ist ein XML-basiertes Protokoll für den Austausch von Nachrichten zwischen Systemen. Es ist stark strukturiert und nutzt WSDL zur Schnittstellenbeschreibung.\n\n\n\n\n\n\n\nBestandteil\nFunktion\n\n\n\n\nSOAP Envelope\nUmschliesst die gesamte Nachricht\n\n\nSOAP Header\nOptionale Metadaten  (Authentifizierung, Transaktions-ID)\n\n\nSOAP Body\nEigentliche Nutzdaten (Request/Response)\n\n\nWSDL\nWeb Services Description Language – beschreibt die verfügbaren Methoden",
+    "text": "SOAP (Simple Object Access Protocol)\n\nDefinition: SOAP ist ein XML-basiertes Protokoll für den Austausch von Nachrichten zwischen Systemen. Es ist stark strukturiert und nutzt WSDL zur Schnittstellenbeschreibung.\n\n\n\n\n\n\n\nBestandteil\nFunktion\n\n\n\n\nSOAP Envelope\nUmschließt die gesamte Nachricht\n\n\nSOAP Header\nOptionale Metadaten  (Authentifizierung, Transaktions-ID)\n\n\nSOAP Body\nEigentliche Nutzdaten (Request/Response)\n\n\nWSDL\nWeb Services Description Language – beschreibt die verfügbaren Methoden",
     "crumbs": [
       "05 HTTP-Methoden, REST APIs, SOAP"
     ]
