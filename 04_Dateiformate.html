@@ -1111,7 +1111,7 @@ margin-right: 0; }
 <h3 id="warum-unterschiedliche-separatoren">Warum unterschiedliche Separatoren?</h3>
 <ul>
 <li class="fragment">Deutschsprachige Excel-Versionen verwenden oft das Semikolon (;)</li>
-<li class="fragment">In vielen Ländern ist das Komma (,) Dezimaltrennzeichen</li>
+<li class="fragment">In manchen Ländern ist das Komma (,) Dezimaltrennzeichen (10,5); in anderen der Punkt (10.5)</li>
 <li class="fragment">Das eigentliche Trennzeichen muss beim Import bekannt sein</li>
 </ul>
 </div>
@@ -3086,7 +3086,7 @@ window.QuartoSupport = function () {
         }
           var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
           var mailtoRegex = new RegExp(/^mailto:/);
-            var filterRegex = new RegExp("https:\/\/fjodor\.github\.io\/LF8\/");
+            var filterRegex = new RegExp("https:\/\/fjodor\.github\.io\/lf8\/");
           var isInternal = (href) => {
               return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
           }
