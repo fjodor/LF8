@@ -71,7 +71,8 @@ CRUD = [**C**reate - **R**ead - **U**pdate - **D**elete]{.fragment}
 :::
 
 ::: notes
-Vgl. Lernkarte AP2 2025 Nr. 116: ohne HTTP, nur CRUD
+Vgl. Lernkarte AP2 2025 Nr. 116: ohne HTTP, nur CRUD  
+dt. krud, krude: roh, unverarbeitet, grob; unausgereift, primitiv, wenig verfeinert
 :::
 
 
@@ -710,7 +711,7 @@ dt. krud, krude: roh, unverarbeitet, grob; unausgereift, primitiv, wenig verfein
 
 | Bestandteil | Funktion |
 |:------|:---------------|
-| SOAP Envelope | Umschliesst die gesamte Nachricht |
+| SOAP Envelope | Umschließt die gesamte Nachricht |
 | SOAP Header | Optionale Metadaten <br> (Authentifizierung, Transaktions-ID) |
 | SOAP Body | Eigentliche Nutzdaten (Request/Response) |
 | WSDL | Web Services Description Language – beschreibt die verfügbaren Methoden |
@@ -815,9 +816,9 @@ Gut | Schlecht
 #### Regeln
 
 - Nomen (Substantive) verwenden, keine Verben
-- Plural: /kunden statt /kunde
-- Hierarchisch: /kunden/42/bestellungen
-- HTTP-Methode bestimmt die Aktion (GET, POST, PUT, DELETE)
+- Plural: `/kunden` statt `/kunde`
+- Hierarchisch: `/kunden/42/bestellungen`
+- HTTP-Methode bestimmt die Aktion (`GET, POST, PUT, DELETE`)
 
 ::::
 
