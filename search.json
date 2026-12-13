@@ -7,6 +7,13 @@
     "text": "Relationale vs. Nicht-relationale DBs\n\nWas sind relationale Datenbanken? - Nennen Sie zwei Beispiele für nicht-relationale Datenbanktypen.\n\n\nRelationale Datenbanken\n\nDatenbanken, die auf dem relationalen Datenbankmodell basieren\nSpeichern Daten in Tabellen, die aus Zeilen und Spalten bestehen\nBeziehungen zwischen Tabellen werden durch Primärschlüssel-Fremdschlüssel-Beziehungen hergestellt\n\n\nNicht-relationale Datenbanktypen: Beispiele\n\nDokumentenorientierte Datenbanken\nSchlüssel-Wert-Datenbanken\nSpaltenorientierte Datenbanken\nGraphdatenbanken\nZeitreihendatenbanken\nObjektorientierte Datenbanken\n\n\n\n\nLernkarte AP2 2025 Nr. 98"
   },
   {
+    "objectID": "06_Datenbanken.html#nicht-relationale-db-typen",
+    "href": "06_Datenbanken.html#nicht-relationale-db-typen",
+    "title": "Datenbanken",
+    "section": "Nicht-relationale DB-Typen",
+    "text": "Nicht-relationale DB-Typen\n\n\n\n\n\n\n\n\n\nDatenbanktyp\nGrundidee\nTypische Stärke\n\n\n\n\nDokumenten-orientiert\nSpeichert Daten als Dokumente (z. B. JSON-Dokumente mit Feldern und Werten).\nFlexible Datenstrukturen ohne festes Schema.\n\n\nSchlüssel-Wert\nJeder Wert wird über einen eindeutigen Schlüssel gefunden.\nSehr schnelle Zugriffe auf einzelne Datensätze.\n\n\nGraph\nSpeichert Objekte und deren Beziehungen als Netzwerk aus Knoten und Kanten.\nAnalyse von Verbindungen und Beziehungen.\n\n\nZeitreihe\nSpeichert Messwerte oder Ereignisse zusammen mit einem Zeitstempel.\nVerarbeitung großer Mengen zeitabhängiger Daten.\n\n\nSpalten-orientiert\nSpeichert Daten spaltenweise statt zeilenweise.\nSchnelle Auswertungen großer Datenmengen.\n\n\nRelational\nSpeichert Daten in Tabellen mit Zeilen und Spalten sowie definierten Beziehungen.\nHohe Datenkonsistenz und strukturierte Abfragen."
+  },
+  {
     "objectID": "06_Datenbanken.html#relationale-vs.-nosql-datenbanken",
     "href": "06_Datenbanken.html#relationale-vs.-nosql-datenbanken",
     "title": "Datenbanken",
