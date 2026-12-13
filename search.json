@@ -1,5 +1,1005 @@
 [
   {
+    "objectID": "06_Datenbanken.html#relationale-vs.-nicht-relationale-dbs",
+    "href": "06_Datenbanken.html#relationale-vs.-nicht-relationale-dbs",
+    "title": "Datenbanken",
+    "section": "Relationale vs. Nicht-relationale DBs",
+    "text": "Relationale vs. Nicht-relationale DBs\n\nWas sind relationale Datenbanken? - Nennen Sie zwei Beispiele für nicht-relationale Datenbanktypen.\n\n\nRelationale Datenbanken\n\nDatenbanken, die auf dem relationalen Datenbankmodell basieren\nSpeichern Daten in Tabellen, die aus Zeilen und Spalten bestehen\nBeziehungen zwischen Tabellen werden durch Primärschlüssel-Fremdschlüssel-Beziehungen hergestellt\n\n\nNicht-relationale Datenbanktypen: Beispiele\n\nDokumentenorientierte Datenbanken\nSchlüssel-Wert-Datenbanken\nSpaltenorientierte Datenbanken\nGraphdatenbanken\nZeitreihendatenbanken\nObjektorientierte Datenbanken\n\n\n\n\nLernkarte AP2 2025 Nr. 98"
+  },
+  {
+    "objectID": "06_Datenbanken.html#relationale-vs.-nosql-datenbanken",
+    "href": "06_Datenbanken.html#relationale-vs.-nosql-datenbanken",
+    "title": "Datenbanken",
+    "section": "Relationale vs. NoSQL-Datenbanken",
+    "text": "Relationale vs. NoSQL-Datenbanken\n\n\n\n\n\n\n\n\n\nMerkmal\nRelational (SQL)\nNoSQL\n\n\n\n\nStruktur\nTabellen mit Spalten\nDokumente, Key-Value, Graphen\n\n\nSchema\nFestes Schema\nFlexibles / kein Schema\n\n\nSprache\nSQL\nAbhängig vom System\n\n\nKonsistenz\nACID (stark)\nBASE (eventual consistency)\n\n\nSkalierung\nVertikal (größerer Server)\nHorizontal (mehr Server)\n\n\nBeispiele\nMySQL, PostgreSQL, MariaDB\nMongoDB, Redis, Cassandra, Neo4j\n\n\nEinsatz\nStrukturierte Daten, Transaktionen\nBig Data, flexible Strukturen\n\n\n\nNoSQL-Beispiele: https://hedgedoc.c3d2.de/AE#Beispiele-NoSQL"
+  },
+  {
+    "objectID": "06_Datenbanken.html#odbc",
+    "href": "06_Datenbanken.html#odbc",
+    "title": "Datenbanken",
+    "section": "ODBC",
+    "text": "ODBC\n\nWofür steht die Abkürzung ODBC?\n\nODBC = Open Database Connectivity\nStandardisierte Schnittstelle für den Zugriff auf verschiedene Datenbankmanagementsysteme (DBMS)\nSie ermöglicht Anwendungen, SQL-Abfragen unabhängig vom verwendeten Datenbanktyp auszuführen\n\n\n\nLernkarte AP2 2025 Nr. 117"
+  },
+  {
+    "objectID": "06_Datenbanken.html#primärschlüssel-vs.-fremdschlüssel",
+    "href": "06_Datenbanken.html#primärschlüssel-vs.-fremdschlüssel",
+    "title": "Datenbanken",
+    "section": "Primärschlüssel vs. Fremdschlüssel",
+    "text": "Primärschlüssel vs. Fremdschlüssel\n\nErklären Sie in Bezug auf Datenbanken die Begriffe Primärschlüssel und Fremdschlüssel.\n\n\nPrimärschlüssel\n\nFeld oder Kombination von Feldern in einer Tabelle, das / die jede Zeile eindeutig identifiziert\nJeder Primärschlüssel ist eindeutig innerhalb der Tabelle und es darf keine Duplikate oder Nullwerte geben\n\n\nFremdschlüssel\n\nFeld oder Kombination von Feldern in einer Tabelle, das auf den Primärschlüssel einer anderen Tabelle verweist\nZweck: Integrität der Daten zu gewährleisten und Beziehungen zwischen Tabellen herzustellen\n\n\n\n\nLernkarte AP2 2025 Nr. 103"
+  },
+  {
+    "objectID": "06_Datenbanken.html#er-modell-kardinalitäten",
+    "href": "06_Datenbanken.html#er-modell-kardinalitäten",
+    "title": "Datenbanken",
+    "section": "ER-Modell: Kardinalitäten",
+    "text": "ER-Modell: Kardinalitäten\n\n\n\n\n\nNotation\nBedeutung\nBeispiel\n\n\n\n\n1:1\nGenau eine Zuordnung\nPerson → Personalausweis\n\n\n1:n\nEine Entität → mehrere\nAbteilung → Mitarbeiter\n\n\nn:m\nMehrere → mehrere\nStudent → Vorlesung\n\n\n\n\nn:m-Auflösung: Zwischentabelle mit Fremdschlüsseln beider Seiten"
+  },
+  {
+    "objectID": "06_Datenbanken.html#er-diagramm-schritte",
+    "href": "06_Datenbanken.html#er-diagramm-schritte",
+    "title": "Datenbanken",
+    "section": "ER-Diagramm: Schritte",
+    "text": "ER-Diagramm: Schritte\n\nWelche Schritte sind notwendig, um Datenstrukturen in einem ER-Diagramm zu modellieren?\n\nIdentifizieren der Entitäten: Das sind die Hauptobjekte oder Konzepte in der Datenbank.\nBestimmen der Attribute: Das sind die Eigenschaften oder Merkmale der Entitäten.\nIdentifizieren der Beziehungen: Das sind die Verbindungen und Interaktionen zwischen den Entitäten.\nBestimmen der Kardinalität: Das definiert, wie viele Instanzen einer Entität mit einer Instanz einer anderen Entität in Beziehung stehen können.\n\n\n\nLernkarte AP2 2025 Nr. 107"
+  },
+  {
+    "objectID": "06_Datenbanken.html#datenbanken-datentypen",
+    "href": "06_Datenbanken.html#datenbanken-datentypen",
+    "title": "Datenbanken",
+    "section": "Datenbanken: Datentypen",
+    "text": "Datenbanken: Datentypen\n\n\n\n\nDatentyp\nBeschreibung\nBeispiel\n\n\n\n\nINT / INTEGER\nGanzzahl\nAlter, Menge\n\n\nFLOAT / DOUBLE\nGleitkommazahl\nPreis (ungenau!)\n\n\nDECIMAL(p,s)\nFestkommazahl\nWährung: DECIMAL(10,2)\n\n\nVARCHAR(n)\nText variabler Länge\nName VARCHAR(100)\n\n\nCHAR(n)\nText fester Länge\nPLZ CHAR(5)\n\n\nTEXT\nLanger Text\nBeschreibung\n\n\nDATE\nDatum\nGeburtsdatum\n\n\nDATETIME / TIMESTAMP\nDatum + Uhrzeit\nErstellungszeitpunkt\n\n\nBOOLEAN\nWahrheitswert\nAktiv: TRUE/FALSE\n\n\nBLOB / BINARY\nBinärdaten, Binär-String\nBilder, Dateien\n\n\n\nRichtiger Datentyp: Datenintegrität, Speichereffizienz\n\n\nvgl. Lernkarte AP2 2025 Nr. 102"
+  },
+  {
+    "objectID": "06_Datenbanken.html#null",
+    "href": "06_Datenbanken.html#null",
+    "title": "Datenbanken",
+    "section": "NULL",
+    "text": "NULL\n\nWas bedeutet der Begriff NULL in Bezug auf Datenbanken und welche Rolle spielt es bei der Datenverarbeitung und -abfrage?\n\nNULL in DBS: Feld hat keinen Wert: NULL ≠ 0; NULL ≠ Leerzeichen!\nNULL repräsentiert fehlende oder unbekannte Daten\nBei fehlenden Daten kann NULL eingefügt werden\nIn Abfragen wird IS NULL oder IS NOT NULL verwendet, um NULL-Werte zu finden\nArithmetische Operationen mit NULL ergeben NULL\nAggregatfunktionen wie COUNT oder SUM ignorieren NULL-Werte\nOft werden NULL-Werte in Datenbankindizes nicht berücksichtigt\n\n\n\nLernkarte AP2 2025 Nr. 115"
+  },
+  {
+    "objectID": "06_Datenbanken.html#spalten-indizierung",
+    "href": "06_Datenbanken.html#spalten-indizierung",
+    "title": "Datenbanken",
+    "section": "Spalten-Indizierung",
+    "text": "Spalten-Indizierung\n\nWarum ist die Indizierung von Spalten in einer Datenbank wichtig und wie kann sie die Leistung von Abfragen verbessern?\n\nIndex bietet schnellen Zugriff auf Daten\nEnthält eine sortierte Liste von Werten einer bestimmten Spalte und Verweise auf Speicherorte der zugehörigen Daten\nWenn Abfrage indizierte Spalte verwendet -&gt; DB-System kann Index verwenden, um schnell zu den benötigten Daten zu navigieren, anstatt alle Zeilen durchsuchen zu müssen\nKann Leistung von Abfragen erheblich verbessern\nNachteil: gewisser Overhead: Speicherplatz sowie Verarbeitungszeit bei Schreibvorgängen, da Index immer aktualisiert werden muss\n\n\n\nLernkarte AP2 2025 Nr. 111"
+  },
+  {
+    "objectID": "06_Datenbanken.html#datenbank-anomalien",
+    "href": "06_Datenbanken.html#datenbank-anomalien",
+    "title": "Datenbanken",
+    "section": "Datenbank-Anomalien",
+    "text": "Datenbank-Anomalien\n\nDef.: Datenbankanomalien sind Probleme, die in einer Datenbank auftreten und zu Inkonsistenzen oder unerwünschten Effekten führen können.\n\n\n\n\n\n\n\n\n\nAnomalie\nBeschreibung\nBeispiel\n\n\n\n\nEinfüge-Anomalie\nDaten können nicht ohne Zusatzinfo eingefügt werden\nNeuer Kunde ohne Auftrag\n\n\nÄnderungs-Anomalie\nÄnderung an mehreren Stellen nötig\nKundenadresse in jeder Bestellung\n\n\nLösch-Anomalie\nBeim Löschen gehen andere Daten verloren\nLetzter Auftrag gelöscht → Kundendaten weg\n\n\n\n\nLösung:\n\nNormalisierung → Redundanzen eliminieren:\n\nAufteilung von Tabellen\nklare Definition von Beziehungen zwischen Tabellen\n\n\n\n\nvgl. Lernkarte AP2 2025 Nr. 105"
+  },
+  {
+    "objectID": "06_Datenbanken.html#normalisierung-warum",
+    "href": "06_Datenbanken.html#normalisierung-warum",
+    "title": "Datenbanken",
+    "section": "Normalisierung: Warum?",
+    "text": "Normalisierung: Warum?\nNormalisierung ist ein systematisches Verfahren zur Strukturierung relationaler Datenbanken, um Redundanzen zu vermeiden und Anomalien (Einfüge-, Änderungs- und Löschanomalien) zu verhindern."
+  },
+  {
+    "objectID": "06_Datenbanken.html#normalisierung-1.-normalform-1nf",
+    "href": "06_Datenbanken.html#normalisierung-1.-normalform-1nf",
+    "title": "Datenbanken",
+    "section": "Normalisierung: 1. Normalform (1NF)",
+    "text": "Normalisierung: 1. Normalform (1NF)\n\n\nJedes Attribut enthält nur atomare (unteilbare) Werte\nKeine Wiederholungsgruppen\n\nVerstoß: Telefon = “0123, 0456” → Aufteilen in separate Datensätze / Tabelle\n\n\nvgl. Lernkarte AP2 2025 Nr. 106 für alle drei NF"
+  },
+  {
+    "objectID": "06_Datenbanken.html#normalisierung-2.-normalform-2nf",
+    "href": "06_Datenbanken.html#normalisierung-2.-normalform-2nf",
+    "title": "Datenbanken",
+    "section": "Normalisierung: 2. Normalform (2NF)",
+    "text": "Normalisierung: 2. Normalform (2NF)\n\n\n1NF erfüllt\nJedes Nicht-Schlüssel-Attribut ist voll funktional abhängig vom gesamten Primärschlüssel\nRelevant bei zusammengesetzten Schlüsseln"
+  },
+  {
+    "objectID": "06_Datenbanken.html#normalisierung-funktionale-abhängigkeit",
+    "href": "06_Datenbanken.html#normalisierung-funktionale-abhängigkeit",
+    "title": "Datenbanken",
+    "section": "Normalisierung: Funktionale Abhängigkeit",
+    "text": "Normalisierung: Funktionale Abhängigkeit\n\nDefinition: Ein Attribut B ist funktional abhängig von Attribut A, wenn zu jedem Wert von A genau ein Wert von B gehört.\nSchreibweise: A → B (A bestimmt B)\nBeispiele:\n\nKundenNr → Name (zu jeder KundenNr gehört genau ein Name)\nBestellNr → Datum (zu jeder BestellNr gehört genau ein Datum)\nPLZ → Ort (zu jeder PLZ gehört genau ein Ort) - vereinfacht"
+  },
+  {
+    "objectID": "06_Datenbanken.html#normalisierung-3.-normalform-3nf",
+    "href": "06_Datenbanken.html#normalisierung-3.-normalform-3nf",
+    "title": "Datenbanken",
+    "section": "Normalisierung: 3. Normalform (3NF)",
+    "text": "Normalisierung: 3. Normalform (3NF)\n\n\n2NF erfüllt\nKeine transitiven Abhängigkeiten  Nicht-Schlüssel-Attribut hängt nicht von anderem Nicht-Schlüssel-Attribut ab\n\nBeispiel transitive Abhängigkeit:\n\n\nMitarbeiter → AbteilungsNr → AbteilungsName (transitiv!)\nLösung: AbteilungsName in eigene Tabelle “Abteilung”"
+  },
+  {
+    "objectID": "06_Datenbanken.html#normalisierung-transitive-abhängigkeit",
+    "href": "06_Datenbanken.html#normalisierung-transitive-abhängigkeit",
+    "title": "Datenbanken",
+    "section": "Normalisierung: Transitive Abhängigkeit",
+    "text": "Normalisierung: Transitive Abhängigkeit\n\nDefinition: B ist transitiv abhängig von A, wenn A → C und C → B gilt, wobei C kein Schlüsselattribut ist.\nSchreibweise: A → C → B\nBeispiel: KundenNr → PLZ → Ort\n\nKundenNr bestimmt PLZ\nPLZ bestimmt Ort\nAlso: Ort ist transitiv abhängig von KundenNr (über PLZ)"
+  },
+  {
+    "objectID": "06_Datenbanken.html#normalisierung-beispiel",
+    "href": "06_Datenbanken.html#normalisierung-beispiel",
+    "title": "Datenbanken",
+    "section": "Normalisierung: Beispiel",
+    "text": "Normalisierung: Beispiel\n\nAusgangspunkt\n\n\n\n\n\n\n\n\n\n\n\n\nBestellNr\nDatum\nKundenName\nKundenOrt\nArtikel\nPreis\n\n\n\n\n1001\n2024-01-15\nMüller GmbH\nBerlin\nServer, Switch\n5000, 500\n\n\n1002\n2024-01-20\nMüller GmbH\nBerlin\nKabel\n50\n\n\n\n\n\nProbleme\n\nMehrere Werte in einer Zelle (Artikel, Preis)\nRedundanz (KundenName / Ort)"
+  },
+  {
+    "objectID": "06_Datenbanken.html#beispiel-1nf",
+    "href": "06_Datenbanken.html#beispiel-1nf",
+    "title": "Datenbanken",
+    "section": "Beispiel: 1NF",
+    "text": "Beispiel: 1NF\n\n\nForderung: Jedes Attribut enthält nur atomare (unteilbare) Werte\n\n\n\n\n\n\nBestellNr\nDatum\nKundenName\nKundenOrt\nArtikel\nPreis\n\n\n\n\n1001\n2024-01-15\nMüller GmbH\nBerlin\nServer\n5000\n\n\n1001\n2024-01-15\nMüller GmbH\nBerlin\nSwitch\n500\n\n\n1002\n2024-01-20\nMüller GmbH\nBerlin\nKabel\n50"
+  },
+  {
+    "objectID": "06_Datenbanken.html#beispiel-2nf",
+    "href": "06_Datenbanken.html#beispiel-2nf",
+    "title": "Datenbanken",
+    "section": "Beispiel: 2NF",
+    "text": "Beispiel: 2NF\n\n\n\n\nBestellNr\nDatum\nKundenName\nKundenOrt\nArtikel\nPreis\n\n\n\n\n1001\n2024-01-15\nMüller GmbH\nBerlin\nServer\n5000\n\n\n1001\n2024-01-15\nMüller GmbH\nBerlin\nSwitch\n500\n\n\n1002\n2024-01-20\nMüller GmbH\nBerlin\nKabel\n50\n\n\n\n\n\nForderung: Jedes Nicht-Schlüssel-Attribut ist voll funktional abhängig vom gesamten Primärschlüssel\n\nWas ist der Primärschlüssel? {BestellNr, Artikel}\nWo ist 2NF verletzt? KundenName / KundenOrt hängen nur von BestellNr ab\nLösung? Abhängige Attribute in separate Tabelle auslagern\n\nBestellung: BestellNr, Datum, KundenName, KundenOrt\nBestellPosition: BestellNr, Artikel, Preis"
+  },
+  {
+    "objectID": "06_Datenbanken.html#beispiel-3nf",
+    "href": "06_Datenbanken.html#beispiel-3nf",
+    "title": "Datenbanken",
+    "section": "Beispiel: 3NF",
+    "text": "Beispiel: 3NF\n\n\n\n\n\nBestellNr\nDatum\nKundenName\nKOrt\n\n\n\n\n1001\n2024-01-15\nMüller GmbH\nBerlin\n\n\n\n\n\n\n\nBestellNr\nArtikel\nPreis\n\n\n\n\n1001\nServer\n5000\n\n\n1001\nSwitch\n500\n\n\n\n\n\nForderung: Keine transitiven Abhängigkeiten\n\nWo ist 3NF verletzt? KundenOrt hängt von KundenName ab (transitiv)\nLösung? Auslagerung in separate Tabelle\n\nKunde: KundenID, KundenName, KundenOrt\nBestellung: BestellNr, Datum, KundenID (FK)\nBestellPosition: BestellNr (FK), Artikel, Preis"
+  },
+  {
+    "objectID": "06_Datenbanken.html#normalisierung-häufige-fehler",
+    "href": "06_Datenbanken.html#normalisierung-häufige-fehler",
+    "title": "Datenbanken",
+    "section": "Normalisierung: Häufige Fehler",
+    "text": "Normalisierung: Häufige Fehler\n\n\n\n\n\n\n\n\nFehler\nKorrektur\n\n\n\n\n2NF bei einfachem PK prüfen\n2NF ist nur bei zusammengesetztem PK relevant (bei einfachem PK ist 2NF automatisch erfüllt)\n\n\n3NF-Verstoß nicht erkannt\nImmer prüfen: Hängt ein Nichtschlüssel-Attribut von einem anderen Nichtschlüssel-Attribut ab?\n\n\nNormalformen nicht in Reihenfolge geprüft\nImmer erst 1NF, dann 2NF, dann 3NF prüfen\n\n\nZwischentabelle vergessen\nBei n:m-Beziehungen immer eine Zwischentabelle anlegen\n\n\nOrt direkt in Kundentabelle gelassen\nPLZ → Ort ist transitive Abhängigkeit → auslagern (3NF)"
+  },
+  {
+    "objectID": "06_Datenbanken.html#datenbanken-acid",
+    "href": "06_Datenbanken.html#datenbanken-acid",
+    "title": "Datenbanken",
+    "section": "Datenbanken: ACID",
+    "text": "Datenbanken: ACID\n\n\nA: Atomicity = Atomität: Transaktion wird entweder vollständig oder gar nicht ausgeführt; falls Fehler: Rollback\nC: Consistency = Konsistenz: Datenbank führt nur Transaktionen aus, die alle vordefinierten Regeln, Gesetze und Integritätsbedingungen einhalten\nI: Isolation = Isolation: Gleichzeitig laufende Transaktionen behindern sich nicht gegenseitig; sie wirken so, als würden sie nacheinander ablaufen\nD: Durability = Dauerhaftigkeit: Sobald eine Transaktion erfolgreich abgeschlossen (committed) ist, bleiben die Änderungen dauerhaft gespeichert - selbst bei einem Stromausfall oder Systemabsturz\nBeispiel: Bei einer Überweisung werden beide Buchungen  (A: -100€; B: +100€) als eine Transaktion betrachtet.\n\nVertreter: PostgreSQL, Oracle, SQL Server, MySQL / InnoDB"
+  },
+  {
+    "objectID": "06_Datenbanken.html#datenbanken-base",
+    "href": "06_Datenbanken.html#datenbanken-base",
+    "title": "Datenbanken",
+    "section": "Datenbanken: BASE",
+    "text": "Datenbanken: BASE\n\n\nBASE: Basically available, soft state, and eventually consistent  = grundsätzlich verfügbar, weicher Zustand, und schließlich konsistent\nBenutzer können jederzeit gleichzeitig zugreifen; ein Benutzer muss nicht warten, bis andere ihre Transaktionen abgeschlossen haben\nsoft state: Daten können vorübergehend temporäre Zustände haben, die sich auch ohne externe Trigger / Eingaben ändern können\nBeispiel: Beitrag in sozialen Netzwerken wird von mehreren Benutzern gleichzeitig bearbeitet; Änderung nicht sofort für alle sichtbar; später wird Beitrag automatisch aktualisiert\neventually consistent: Datensatz erreicht Konsistenz, wenn alle gleichzeitigen Aktualisierungen abgeschlossen sind\n\nVertreter: Cassandra, Riak, DynamoDB"
+  },
+  {
+    "objectID": "06_Datenbanken.html#datenbanken-acid-vs.-base",
+    "href": "06_Datenbanken.html#datenbanken-acid-vs.-base",
+    "title": "Datenbanken",
+    "section": "Datenbanken: ACID vs. BASE",
+    "text": "Datenbanken: ACID vs. BASE\n\n\n\n\n\nACID\nBASE\n\n\n\n\nsofortige Konsistenz\nspätere Konsistenz\n\n\nstarke Transaktionen\nschwache Transaktionen\n\n\neher vertikale Skalierung\nstarke horizontale Skalierung\n\n\ntypische SQL-Systeme\ntypische NoSQL-Systeme\n\n\nKorrektheit priorisiert\nVerfügbarkeit priorisiert\n\n\n\n\n\n\nModerne Datenbanken sind häufig Mischformen!\nVerteilte Cloud-Datenbanken (z. B. von Amazon, Azure, Google Cloud) bieten oft konfigurierbare Konsistenzstufen\nSomit entscheidet der Anwender, wie weit er sich in Richtung ACID oder BASE bewegen möchte"
+  },
+  {
+    "objectID": "06_Datenbanken.html#cap-theorem-vs.-acid-und-base",
+    "href": "06_Datenbanken.html#cap-theorem-vs.-acid-und-base",
+    "title": "Datenbanken",
+    "section": "CAP-Theorem vs. ACID und BASE",
+    "text": "CAP-Theorem vs. ACID und BASE\n\nCAP-Theorem: Consistency, Availability, Partition Tolerance\nBei Netzwerkausfällen kann man nicht alle drei gleichzeitig garantieren.\n\n\nBASE\n\npriorisiert Availability und Partition Tolerance\nDatenbank bleibt hochverfügbar und verteilt\nbessere Skalierbarkeit\nKonsistenz wird notfalls erst später erreicht; eventual consistency\n\n\nACID\n\npriorisiert Consistency: Datenbank nach jeder Transaktion sofort konsistent"
+  },
+  {
+    "objectID": "06_Datenbanken.html#referenzielle-integrität",
+    "href": "06_Datenbanken.html#referenzielle-integrität",
+    "title": "Datenbanken",
+    "section": "Referenzielle Integrität",
+    "text": "Referenzielle Integrität\n\nWas ist referenzielle Integrität in Bezug auf Datenbanken?\n\nReferenzielle Integrität bezieht sich auf die Konsistenz von Beziehungen zwischen Tabellen\nSie soll sicherstellen, dass in einer Beziehung zwischen zwei Tabellen der Wert des Fremdschlüssels in der referenzierten Tabelle immer auf einen gültigen Wert verweist\nWenn eine Änderung oder Löschung in einer Tabelle vorgenommen wird:\n\nreferenzielle Integrität prüft, ob dies Auswirkungen auf andere Tabellen hat und\nob die Konsistenz der Beziehungen erhalten bleibt\n\n\n\n\nLernkarte AP2 2025 Nr. 104"
+  },
+  {
+    "objectID": "06_Datenbanken.html#sql-transaktion",
+    "href": "06_Datenbanken.html#sql-transaktion",
+    "title": "Datenbanken",
+    "section": "SQL: Transaktion",
+    "text": "SQL: Transaktion\n\nWas versteht man unter dem Begriff Transaktion im Kontext von SQL-Statements?\n\nTransaktion in SQL: Gruppe von miteinander verbundenen Anweisungen, die als eine einzelne Arbeitseinheit behandelt werden\nSie folgen dem ACID-Prinzip:\n\nAtomarität (Atomicity): Alles oder nichts. Alle Operationen der Transaktion werden erfolgreich ausgeführt oder gar keine.\nKonsistenz (Consistency): Die Transaktion bringt die Datenbank von einem konsistenten Zustand in einen anderen.\nIsolation: Jede Transaktion wird so behandelt, als ob sie isoliert von anderen läuft.\nDauerhaftigkeit (Durability): Nachdem eine Transaktion abgeschlossen ist, sind ihre Auswirkungen dauerhaft.\n\n\n\n\nLernkarten AP2 2025 Nr. 112"
+  },
+  {
+    "objectID": "06_Datenbanken.html#db-stored-procedure",
+    "href": "06_Datenbanken.html#db-stored-procedure",
+    "title": "Datenbanken",
+    "section": "DB: Stored Procedure",
+    "text": "DB: Stored Procedure\n\nWas ist eine Stored Procedure und welche Vorteile bietet sie in der Datenbankentwicklung?\n\nStored Procedure = vorbereitete SQL-Anweisung, die auf der DB gespeichert ist\nKann parametrisiert werden und mehrere SQL-Anweisungen enthalten, die komplexe Operationen ausführen\n\nVorteile:\n\nLeistung: effizienter bei wiederholten und komplexen Anfragen, da sie einmal kompiliert und direkt auf dem Server ausgeführt werden\nWiederverwendbarkeit: Sie können in verschiedenen Anwendungen wiederverwendet werden\nSicherheit: Sie begrenzen den direkten Zugriff auf die Datenbank\nTransaktionskontrolle: Sie erlauben es, mehrere Operationen als eine einzige Transaktion zu behandeln\n\n\n\nLernkarte AP2 2025 Nr. 109"
+  },
+  {
+    "objectID": "06_Datenbanken.html#db-trigger",
+    "href": "06_Datenbanken.html#db-trigger",
+    "title": "Datenbanken",
+    "section": "DB: Trigger",
+    "text": "DB: Trigger\n\nWie funktionieren Trigger in Datenbank-Umgebungen und wie können sie zur automatischen Ausführung von Aktionen verwendet werden?\n\nTrigger = Art von Stored Procedure, die automatisch in Reaktion auf bestimmte Ereignisse in einer spezifischen Tabelle oder Ansicht in der Datenbank ausgeführt wird\nEreignisse können Einfügen, Aktualisieren oder Löschen von Daten sein\nEin Trigger wird immer mit einer Tabelle verknüpft\nTrigger aktiviert sich, wenn eine angegebene Datenmanipulations-Operation (DML) ausgeführt wird\n\n\n\nLernkarte AP2 2025 Nr. 110"
+  },
+  {
+    "objectID": "06_Datenbanken.html#section",
+    "href": "06_Datenbanken.html#section",
+    "title": "Datenbanken",
+    "section": "",
+    "text": "©torange.biz CC-BY 4.0\n\n\nViel Erfolg!"
+  },
+  {
+    "objectID": "04_Dateiformate.html#ziele",
+    "href": "04_Dateiformate.html#ziele",
+    "title": "Dateiformate",
+    "section": "Ziele",
+    "text": "Ziele\n\nCSV, JSON, XML\n\nDateiformate erkennen und unterscheiden\nAnwendungsbereiche kennen\nGültige und fehlerhafte Notationen erkennen",
+    "crumbs": [
+      "04 Dateiformate (CSV, JSON, XML)"
+    ]
+  },
+  {
+    "objectID": "04_Dateiformate.html#csv-grundlagen",
+    "href": "04_Dateiformate.html#csv-grundlagen",
+    "title": "Dateiformate",
+    "section": "CSV: Grundlagen",
+    "text": "CSV: Grundlagen\n\n\nCSV = Comma-Separated Values\nTextbasiertes Format zur Speicherung tabellarischer Daten\nJede Zeile entspricht einem Datensatz\nWerte innerhalb einer Zeile werden durch ein Trennzeichen (Separator) getrennt\nVon fast allen Datenbank-, Tabellenkalkulations- und Statistikprogrammen unterstützt\n\n\nBeispiel\nID,Name,Ort\n1,Müller,Dresden\n2,Schmidt,Leipzig\n3,Meier,Chemnitz",
+    "crumbs": [
+      "04 Dateiformate (CSV, JSON, XML)"
+    ]
+  },
+  {
+    "objectID": "04_Dateiformate.html#csv-separatoren",
+    "href": "04_Dateiformate.html#csv-separatoren",
+    "title": "Dateiformate",
+    "section": "csv: Separatoren",
+    "text": "csv: Separatoren\n\n\n\n\nDeutschland / Europa häufig:\nID;Name;Ort\n1;Müller;Dresden\n\nInternational häufig:\nID,Name,Ort\n1,Müller,Dresden\n\n\nWarum unterschiedliche Separatoren?\n\nDeutschsprachige Excel-Versionen verwenden oft das Semikolon (;)\nIn manchen Ländern ist das Komma (,) Dezimaltrennzeichen (10,5); in anderen der Punkt (10.5)\nDas eigentliche Trennzeichen muss beim Import bekannt sein",
+    "crumbs": [
+      "04 Dateiformate (CSV, JSON, XML)"
+    ]
+  },
+  {
+    "objectID": "04_Dateiformate.html#csv-zeichencodierung",
+    "href": "04_Dateiformate.html#csv-zeichencodierung",
+    "title": "Dateiformate",
+    "section": "csv: Zeichencodierung",
+    "text": "csv: Zeichencodierung\n\n\nUTF-8\n\nheute Standard\nenthält fast alle Schriftzeichen der Welt\nhohe Kompatibilität\n\nVeraltete Codierungsstandards: ISO-8859-1; Windows-1252\nCodierung wie “Legende”: Welcher Buchstabe gehört zu welchem Zahlenwert?\nFalsche Codierung führt zu Problemen:\nMüller  →  MÃ¼ller",
+    "crumbs": [
+      "04 Dateiformate (CSV, JSON, XML)"
+    ]
+  },
+  {
+    "objectID": "04_Dateiformate.html#csv-einsatzbereiche",
+    "href": "04_Dateiformate.html#csv-einsatzbereiche",
+    "title": "Dateiformate",
+    "section": "csv: Einsatzbereiche",
+    "text": "csv: Einsatzbereiche\n\n\nDatenimport -und -export\nDatenaustausch zwischen Anwendungen\nBereitstellung offener Daten (Open Data)\n\nNachteile\n\nHoher Speicherbedarf im Vergleich zu anderen Dateiformaten zur Datenverarbeitung (z. B. in Python oder R)\nZeilenbasiert: Beim Laden großer Datenmengen kann man nicht nur bestimmte Spalten auswählen",
+    "crumbs": [
+      "04 Dateiformate (CSV, JSON, XML)"
+    ]
+  },
+  {
+    "objectID": "04_Dateiformate.html#csv-injection",
+    "href": "04_Dateiformate.html#csv-injection",
+    "title": "Dateiformate",
+    "section": "csv Injection",
+    "text": "csv Injection\n\n\n\n\n\n\n\n\n\nProblem: Tabellenkalkulationsprogramme können CSV-Inhalte als Formeln interpretieren.\n\n\n\n\n\nBeispiele: Ein Angreifer trägt folgenden Wert ein:\n\n=HYPERLINK(\"http://angreifer.de\")\n=cmd|' /C calc'!A0 (“führe folgenden Befehl aus, beende dann Eingabeaufforderung; starte Windows-Taschenrechner”)",
+    "crumbs": [
+      "04 Dateiformate (CSV, JSON, XML)"
+    ]
+  },
+  {
+    "objectID": "04_Dateiformate.html#csv-injection-schutz",
+    "href": "04_Dateiformate.html#csv-injection-schutz",
+    "title": "Dateiformate",
+    "section": "csv Injection: Schutz",
+    "text": "csv Injection: Schutz\n\n\nGefährliche Präfixe\n\n=\n+\n-\n@\n\n\nSchutzmaßnahmen\n\nPotenziell gefährliche Werte maskieren\nFührendes Apostroph ergänzen: '=SUM(A1:A10)\nCSV-Dateien aus unbekannten Quellen mit Vorsichert öffnen\nImportfunktionen nutzen statt Direktöffnen",
+    "crumbs": [
+      "04 Dateiformate (CSV, JSON, XML)"
+    ]
+  },
+  {
+    "objectID": "04_Dateiformate.html#json-datentypen",
+    "href": "04_Dateiformate.html#json-datentypen",
+    "title": "Dateiformate",
+    "section": "JSON: Datentypen",
+    "text": "JSON: Datentypen\n\n6 Datentypen in JSON:\n\n\n\nDatentyp\nBeispiel\n\n\n\n\nString\n\"Hallo Welt\"\n\n\nNumber\n42 oder 3.14\n\n\nBoolean\ntrue oder false\n\n\nNull\nnull\n\n\nObject\n{\"key\": \"value\" }\n\n\nArray\n[1, 2, 3]\n\n\n\nDetails siehe RFC 8259\n\n\nQuelle: https://itgrundlagen.com/14-interaktive-tools/03-entwickler-tools/json-formatter-validator.html",
+    "crumbs": [
+      "04 Dateiformate (CSV, JSON, XML)"
+    ]
+  },
+  {
+    "objectID": "04_Dateiformate.html#json-anwendung",
+    "href": "04_Dateiformate.html#json-anwendung",
+    "title": "Dateiformate",
+    "section": "JSON: Anwendung",
+    "text": "JSON: Anwendung\n\n\nREST-APIs: Standardformat für Datenaustausch im Web\nKonfigurationsdateien: package.json, tsconfig.json\nNoSQL-Datenbanken: MongoDB, CouchDB speichern JSON\nLogs: Strukturierte Log-Ausgabe\nFrontend-Backend-Kommunikation: Fetch, AJAX, WebSockets\nJWT Tokens: Payload ist Base64-codiertes JSON\n\n\n\nQuelle: https://itgrundlagen.com/14-interaktive-tools/03-entwickler-tools/json-formatter-validator.html",
+    "crumbs": [
+      "04 Dateiformate (CSV, JSON, XML)"
+    ]
+  },
+  {
+    "objectID": "04_Dateiformate.html#json-einfaches-beispiel",
+    "href": "04_Dateiformate.html#json-einfaches-beispiel",
+    "title": "Dateiformate",
+    "section": "JSON: Einfaches Beispiel",
+    "text": "JSON: Einfaches Beispiel\n{\n  \"vorname\": \"Max\",\n  \"nachname\": \"Mustermann\",\n  \"alter\": 30,\n  \"aktiv\": true,\n  \"stadt\": \"Berlin\"\n}",
+    "crumbs": [
+      "04 Dateiformate (CSV, JSON, XML)"
+    ]
+  },
+  {
+    "objectID": "04_Dateiformate.html#json-verschachtelung",
+    "href": "04_Dateiformate.html#json-verschachtelung",
+    "title": "Dateiformate",
+    "section": "JSON: Verschachtelung",
+    "text": "JSON: Verschachtelung\n{\n  \"mitarbeiterId\": \"E123\",\n  \"name\": \"Anna Schmidt\",\n  \"position\": \"Softwareentwicklerin\",\n  \"adresse\": {\n    \"strasse\": \"Hauptstraße 42\",\n    \"plz\": \"10115\",\n    \"stadt\": \"Berlin\"\n  },\n  \"kontakt\": {\n    \"email\": \"anna.schmidt@example.com\",\n    \"telefon\": \"+49 30 123456\"\n  }\n}",
+    "crumbs": [
+      "04 Dateiformate (CSV, JSON, XML)"
+    ]
+  },
+  {
+    "objectID": "04_Dateiformate.html#json-mit-arrays",
+    "href": "04_Dateiformate.html#json-mit-arrays",
+    "title": "Dateiformate",
+    "section": "JSON mit Arrays",
+    "text": "JSON mit Arrays\n\n{\n  \"name\": \"Maria\",\n  \"hobbys\": [\n    \"lesen\",\n    \"fotografieren\",\n    \"wandern\"\n  ],\n  \"bestellungen\": [\n    {\n      \"bestellungsId\": 101,\n      \"betrag\": 45.99,\n      \"bezahlt\": true\n    },\n    {\n      \"bestellungsId\": 102,\n      \"betrag\": 12.50,\n      \"bezahlt\": false\n    }\n  ]\n}",
+    "crumbs": [
+      "04 Dateiformate (CSV, JSON, XML)"
+    ]
+  },
+  {
+    "objectID": "04_Dateiformate.html#json-vs.-javascript-objekt",
+    "href": "04_Dateiformate.html#json-vs.-javascript-objekt",
+    "title": "Dateiformate",
+    "section": "JSON vs. JavaScript-Objekt",
+    "text": "JSON vs. JavaScript-Objekt\n\n\n\n\n\n\n\n\n\nKriterium\nJSON\nJavaScript-Objekt (JS)\n\n\n\n\nKeys: doppelte Anführungszeichen\nerforderlich\nnicht erforderlich\n\n\nTrailing Comma\nverboten\nerlaubt\n\n\nKommentare\nverboten\nerlaubt\n\n\nWerte\nnur 6 Typen\nauch undefined, NaN, Funktionen\n\n\nPrototyp\nkeiner\nEigenschaften und Methoden können von Prototyp geerbt werden\n\n\n\n\n\nQuelle: https://itgrundlagen.com/14-interaktive-tools/03-entwickler-tools/json-formatter-validator.html",
+    "crumbs": [
+      "04 Dateiformate (CSV, JSON, XML)"
+    ]
+  },
+  {
+    "objectID": "04_Dateiformate.html#json-häufige-fehler",
+    "href": "04_Dateiformate.html#json-häufige-fehler",
+    "title": "Dateiformate",
+    "section": "JSON: Häufige Fehler",
+    "text": "JSON: Häufige Fehler\n\n\n\n\nFehler\nBeispiel\n\n\n\n\nTrailing Comma\n{\"a\":1,}\n\n\nSingle Quotes\n{'a':'b'}\n\n\nUnquoted Keys\n{a:1}\n\n\nKommentare\n// comment\n\n\nUndefined\nundefined\n\n\nNaN / Infinity\nNaN\n\n\n\n\n\nQuelle: https://itgrundlagen.com/14-interaktive-tools/03-entwickler-tools/json-formatter-validator.html",
+    "crumbs": [
+      "04 Dateiformate (CSV, JSON, XML)"
+    ]
+  },
+  {
+    "objectID": "04_Dateiformate.html#json-verschachtelung-1",
+    "href": "04_Dateiformate.html#json-verschachtelung-1",
+    "title": "Dateiformate",
+    "section": "JSON: Verschachtelung",
+    "text": "JSON: Verschachtelung\n\nJSON kann beliebig verschachtelt werden:\n\n\n\nVerschachtelungs-Typ\nBeispiel\n\n\n\n\nObjekte in Objekten\n{\"user\": {\"name\": \"Max\"}}\n\n\nArrays in Objekten\n{\"tags\": [\"a\", \"b\"]}\n\n\nArrays von Objekten\n[{\"id\": 1}, {\"id\": 2}]\n\n\nBeliebig tief\ntheoretisch unbegrenzt\n\n\n\n\n\nQuelle: https://itgrundlagen.com/14-interaktive-tools/03-entwickler-tools/json-formatter-validator.html",
+    "crumbs": [
+      "04 Dateiformate (CSV, JSON, XML)"
+    ]
+  },
+  {
+    "objectID": "04_Dateiformate.html#json-best-practices",
+    "href": "04_Dateiformate.html#json-best-practices",
+    "title": "Dateiformate",
+    "section": "JSON: Best Practices",
+    "text": "JSON: Best Practices\n\nSo schreibst Du gutes JSON:\n\nDoppelte Anführungszeichen für Strings und Keys\n2 oder 4 Spaces für Einrückung\nKeine Kommentare (nicht erlaubt in JSON)\nUTF-8 als Standard-Encoding\nKonsistente Benennung: camelCase oder snake_case\nkeine trailing commas\n\n\n\nQuelle: https://itgrundlagen.com/14-interaktive-tools/03-entwickler-tools/json-formatter-validator.html",
+    "crumbs": [
+      "04 Dateiformate (CSV, JSON, XML)"
+    ]
+  },
+  {
+    "objectID": "04_Dateiformate.html#xml-grundbausteine",
+    "href": "04_Dateiformate.html#xml-grundbausteine",
+    "title": "Dateiformate",
+    "section": "XML: Grundbausteine",
+    "text": "XML: Grundbausteine\n\n\n\n\nBaustein\nBeispiel\n\n\n\n\nProzessanweisung\n&lt;?xml version=\"1.0\"?&gt;\n\n\nElemente\n&lt;name&gt;Wert&lt;/name&gt;\n\n\nAttribute\n&lt;item id=\"1\"&gt;\n\n\nText\nInhalt zwischen Tags\n\n\nKommentare\n&lt;!-- ... --&gt;\n\n\nCDATA\n&lt;![CDATA[...]]&gt;\n\n\n\n\nCDATA = Character Data, speichert Text ungefiltert,  d. h. ohne dass XML-Sonderzeichen interpretiert werden\n\n\n\nQuelle: https://itgrundlagen.com/14-interaktive-tools/03-entwickler-tools/xml-formatter-validator.html",
+    "crumbs": [
+      "04 Dateiformate (CSV, JSON, XML)"
+    ]
+  },
+  {
+    "objectID": "04_Dateiformate.html#xml-dtd",
+    "href": "04_Dateiformate.html#xml-dtd",
+    "title": "Dateiformate",
+    "section": "XML: DTD",
+    "text": "XML: DTD\n\nWozu dient die DTD (Dokumenttyp-Definition) bei der Verwendung von XML-Dateien?\n\nDokumenttyp-Definition (DTD): Möglichkeit, Struktur und Inhalt von XML-Dokumenten zu definieren\nLegt Regeln und Beschränkungen für Elemente, Attribute und deren Beziehungen in einem XML-Dokument fest\nStellt eine formale Beschreibung bereit, die es ermöglicht, die Gültigkeit und Konformität eines XML-Dokuments zu überprüfen\n\n\n\nLernkarte AP2 2025 Nr. 124",
+    "crumbs": [
+      "04 Dateiformate (CSV, JSON, XML)"
+    ]
+  },
+  {
+    "objectID": "04_Dateiformate.html#xml-well-formed-vs.-valid",
+    "href": "04_Dateiformate.html#xml-well-formed-vs.-valid",
+    "title": "Dateiformate",
+    "section": "XML: well-formed vs. valid",
+    "text": "XML: well-formed vs. valid\n\nWas sind die Unterschiede zwischen einer well-formed und einer valid XML-Datei?\n\n\nWell-formed\n\nEine well-formed XML-Datei erfüllt die syntaktischen Regeln des XML-Formats\nfolgt den XML-Konventionen: korrektes Verschachteln von Elementen, Verwendung von Tags und Attributen gemäß XML-Spezifikation\nkann von einem XML-Parser gelesen werden, ohne dass Syntaxfehler auftreten\n\n\nValid\n\nEine valid XML-Datei erfüllt nicht nur die syntaktischen Anforderungen, sondern entspricht auch den Regeln und Einschränkungen einer definierten Dokumenttyp-Definition (DTD) oder eines XML-Schemas\nwird auf Konformität mit den in der DTD oder im XML-Schema festgelegten Regeln überprüft\n\n\n\n\nLernkarte AP2 2025 Nr. 125",
+    "crumbs": [
+      "04 Dateiformate (CSV, JSON, XML)"
+    ]
+  },
+  {
+    "objectID": "04_Dateiformate.html#xml-vs.-csv",
+    "href": "04_Dateiformate.html#xml-vs.-csv",
+    "title": "Dateiformate",
+    "section": "XML vs. CSV",
+    "text": "XML vs. CSV\n\nCSV (Comma-Separated Values) und XML (eXtensible Markup Language) sind verschiedene Dateiformate, die zur Speicherung und Übertragung von strukturierten Daten verwendet werden.\n\n\nCSV\n\nTextbasiertes Format, bei dem Daten in Tabellenform organisiert sind\nJede Zeile repräsentiert einen Datensatz\ndie einzelnen Werte innerhalb einer Zeile sind durch Trennzeichen getrennt\nCSV enthält normalerweise keine Strukturinformationen oder Hierarchie\n\n\nXML\n\nMarkup-Sprache, die eine hierarchische Struktur verwendet\nDaten werden in Tags eingebettet und können hierarchisch verschachtelt werden, um komplexe Hierarchien darzustellen\n\n\n\n\nLernkarte AP2 2025 Nr. 123",
+    "crumbs": [
+      "04 Dateiformate (CSV, JSON, XML)"
+    ]
+  },
+  {
+    "objectID": "04_Dateiformate.html#xml-häufige-fehler",
+    "href": "04_Dateiformate.html#xml-häufige-fehler",
+    "title": "Dateiformate",
+    "section": "XML: Häufige Fehler",
+    "text": "XML: Häufige Fehler\n\n\n\n\n\n\n\n\nFehler\nBeispiel\n\n\n\n\nUnclosed Tags\n&lt;name&gt;Max\n\n\nWrong Nesting\n&lt;a&gt;&lt;b&gt;&lt;/a&gt;&lt;/b&gt;\n\n\nCase Sensitivity\n&lt;Name&gt;&lt;/name&gt;\n\n\nSpecial Chars\n& unescaped\n\n\nMultiple Roots\nZwei Root-Elemente  Beispiel: &lt;kunde&gt; ... &lt;/kunde&gt;  &lt;bestellung&gt; ... &lt;/bestellung&gt;\n\n\nUnquoted Attrs\n&lt;item id=1&gt;\n\n\n\n\n\nQuelle: https://itgrundlagen.com/14-interaktive-tools/03-entwickler-tools/xml-formatter-validator.html",
+    "crumbs": [
+      "04 Dateiformate (CSV, JSON, XML)"
+    ]
+  },
+  {
+    "objectID": "04_Dateiformate.html#xml-vs.-json",
+    "href": "04_Dateiformate.html#xml-vs.-json",
+    "title": "Dateiformate",
+    "section": "XML vs. JSON",
+    "text": "XML vs. JSON\n\n\nXML\n\nXML bevorzugen bei: SOAP, Dokumenten-Formaten, XSLT, Namespaces, Attributen, Schemas (XSD)\nXML-Vorteile: Attribute, Kommentare, Mixed Content, Namespaces, XPath / XSLT\noft besser für Enterprise / SOAP\n\n\nJSON\n\nJSON bevorzugen bei: REST-APIs, Konfigurationen, moderne Web-Apps, NoSQL-Datenbanken\nJSON-Vorteile: kompakter, schneller zu parsen, native Datentypen\noft besser geeignet für neue Projekte\n\n\n\nQuelle: https://itgrundlagen.com/14-interaktive-tools/03-entwickler-tools/xml-formatter-validator.html",
+    "crumbs": [
+      "04 Dateiformate (CSV, JSON, XML)"
+    ]
+  },
+  {
+    "objectID": "04_Dateiformate.html#xml-xsd-xpath-xslt",
+    "href": "04_Dateiformate.html#xml-xsd-xpath-xslt",
+    "title": "Dateiformate",
+    "section": "XML: XSD, XPath, XSLT",
+    "text": "XML: XSD, XPath, XSLT\n\n\nXSD: XML Schema Definition, moderner Nachfolger von  DTD - Document Type Definition\n\nbeschreibt und validiert XML-Dateien\nkann im Gegensatz zu DTD Datentypen und Wertebereiche prüfen\nBeispiel: Mit XSD kann man festlegen, dass alter eine Ganzzahl zwischen 0 und 150 sein muss\nDTD kann nur festlegen, dass das Element alter vorhanden ist und Text enthält\n\nXPath: findet Elemente in XML\nXSLT: transformiert XML in andere Formate",
+    "crumbs": [
+      "04 Dateiformate (CSV, JSON, XML)"
+    ]
+  },
+  {
+    "objectID": "04_Dateiformate.html#xsd-beispiel",
+    "href": "04_Dateiformate.html#xsd-beispiel",
+    "title": "Dateiformate",
+    "section": "XSD: Beispiel",
+    "text": "XSD: Beispiel\n\n\nXSD-Schema\n&lt;?xml version=\"1.0\"?&gt;\n&lt;xs:schema xmlns:xs=\"http://www.w3.org/2001/XMLSchema\"&gt;\n &lt;xs:element name=\"note\"&gt;\n  &lt;xs:complexType&gt;\n   &lt;xs:sequence&gt;\n    &lt;xs:element name=\"to\" type=\"xs:string\"/&gt;\n    &lt;xs:element name=\"from\" type=\"xs:string\"/&gt;\n    &lt;xs:element name=\"heading\" type=\"xs:string\"/&gt;\n    &lt;xs:element name=\"body\" type=\"xs:string\"/&gt;\n   &lt;/xs:sequence&gt;\n  &lt;/xs:complexType&gt;\n &lt;/xs:element&gt;\n&lt;/xs:schema&gt;\n\nPassendes XML\n&lt;?xml version=\"1.0\"?&gt;\n&lt;note&gt;\n &lt;to&gt;Max&lt;/to&gt;\n &lt;from&gt;Lisa&lt;/from&gt;\n &lt;heading&gt;Erinnerung&lt;/heading&gt;\n &lt;body&gt;Treffen um 10 Uhr&lt;/body&gt;\n&lt;/note&gt;",
+    "crumbs": [
+      "04 Dateiformate (CSV, JSON, XML)"
+    ]
+  },
+  {
+    "objectID": "04_Dateiformate.html#section",
+    "href": "04_Dateiformate.html#section",
+    "title": "Dateiformate",
+    "section": "",
+    "text": "©torange.biz CC-BY 4.0\n\n\nViel Erfolg!",
+    "crumbs": [
+      "04 Dateiformate (CSV, JSON, XML)"
+    ]
+  },
+  {
+    "objectID": "02_Algorithmen.html#warum-sollen-systemintegratoren-programmieren",
+    "href": "02_Algorithmen.html#warum-sollen-systemintegratoren-programmieren",
+    "title": "Python und Algorithmen",
+    "section": "Warum sollen Systemintegratoren programmieren?",
+    "text": "Warum sollen Systemintegratoren programmieren?\nBeherrschung moderner IT-Infrastrukturen erfordert:\n\n\nAutomatisierung\nSkripting\nAPI-Verständnis\n\n\n\nWer Systeme baut, muss sie auch automatisieren, integrieren und analysieren können.",
+    "crumbs": [
+      "02 Algorithmen"
+    ]
+  },
+  {
+    "objectID": "02_Algorithmen.html#warum-sollen-sis-programmieren",
+    "href": "02_Algorithmen.html#warum-sollen-sis-programmieren",
+    "title": "Python und Algorithmen",
+    "section": "Warum sollen SIs programmieren?",
+    "text": "Warum sollen SIs programmieren?\n\n\nAutomatisierung von Routineaufgaben: Userverwaltung, Backups, Logrotation, Updates, Monitoring; ohne Skripte manuell, fehleranfällig, langsam\nSkripting für Betriebssysteme: PowerShell, Bash, Python sind Standard für Admins\nInfrastructure as Code: Ansible, Terraform, Cloud-Deployments basieren auf deklarativer oder prozeduraler “Programmierung”\nAPI-Verständnis: Moderne Systeme kommunizieren über REST-APIs\nFehleranalyse: Logs parsen, Daten filtern, Zusammenhänge erkennen\nAutomatisiertes Deployment: CI/CD-Pipelines, Container, Cloud-Umgebungen\nKonfigurationsmanagement: Tools wie Puppet, Chef, Ansible nutzen YAML, Python, DSLs\nNetzwerkautomatisierung: Switch-Konfigurationen, Firewall-Regeln, VLAN-Rollouts: heute oft automatisiert statt manuell\nSicherheitsaufgaben: Schwachstellenscans, Log-Korrelation, Incident-Response: Skripte\nCloud-Kompetenz: AWS, Azure, GCP: alles API- und Code-getrieben\nDevOps-Kultur verlangt, dass Admins und Entwickler gemeinsam arbeiten\nPrüfungsrelevanz: AP1 / AP2 enthalten regelmäßig Skript- und Automatisierungsaufgaben",
+    "crumbs": [
+      "02 Algorithmen"
+    ]
+  },
+  {
+    "objectID": "02_Algorithmen.html#python-for-schleifen",
+    "href": "02_Algorithmen.html#python-for-schleifen",
+    "title": "Python und Algorithmen",
+    "section": "Python: for-Schleifen",
+    "text": "Python: for-Schleifen\nEine for‑Schleife wiederholt Anweisungen für jedes Element in einer Sequenz.\nfor i in range(5):\n    print(\"Durchlauf:\", i)\n\nDurchlauf: 0\nDurchlauf: 1\nDurchlauf: 2\nDurchlauf: 3\nDurchlauf: 4",
+    "crumbs": [
+      "02 Algorithmen"
+    ]
+  },
+  {
+    "objectID": "02_Algorithmen.html#python-range-verstehen",
+    "href": "02_Algorithmen.html#python-range-verstehen",
+    "title": "Python und Algorithmen",
+    "section": "Python: range() verstehen",
+    "text": "Python: range() verstehen\nrange() liefert eine Folge von Zahlen.\n\n\nrange(5)\nrange(2, 6)\nrange(0, 10, 2)\n\n0,1,2,3,4\n2,3,4,5\n0,2,4,6,8",
+    "crumbs": [
+      "02 Algorithmen"
+    ]
+  },
+  {
+    "objectID": "02_Algorithmen.html#python-tutorial",
+    "href": "02_Algorithmen.html#python-tutorial",
+    "title": "Python und Algorithmen",
+    "section": "Python Tutorial",
+    "text": "Python Tutorial\n\n\nPython Tutorial von J. Lötzsch:\nhttps://johannesloetzsch.github.io/python-tutorial/index.html\n\nOnline Python:\nhttps://www.online-python.com/",
+    "crumbs": [
+      "02 Algorithmen"
+    ]
+  },
+  {
+    "objectID": "02_Algorithmen.html#sortieralgorithmen-bubble-sort",
+    "href": "02_Algorithmen.html#sortieralgorithmen-bubble-sort",
+    "title": "Python und Algorithmen",
+    "section": "Sortieralgorithmen: Bubble Sort",
+    "text": "Sortieralgorithmen: Bubble Sort\n\nVergleicht wiederholt benachbarte Elemente und vertauscht sie, wenn sie sich in der falschen Reihenfolge befinden\nGrößte Elemente “wandern” pro Durchlauf nach rechts (wie Blasen nach oben)\nWird wiederholt, bis keine Vertauschungen mehr nötig sind\nVorteil: relativ einfach zu verstehen\nNachteil: ineffizient bei großen Datenmengen\nLaufzeit: O(n²)",
+    "crumbs": [
+      "02 Algorithmen"
+    ]
+  },
+  {
+    "objectID": "02_Algorithmen.html#was-bedeutet-on²",
+    "href": "02_Algorithmen.html#was-bedeutet-on²",
+    "title": "Python und Algorithmen",
+    "section": "Was bedeutet O(n²)?",
+    "text": "Was bedeutet O(n²)?\n\nAussprache: „O von n Quadrat“\nO steht für „Order of“ → beschreibt die Größenordnung des Wachstums\nn ist die Eingabegröße (z. B. Anzahl der Listenelemente)\nQuadratisches Wachstum: Verdoppelt man n, vervierfacht sich die Laufzeit\nTypisch bei Algorithmen mit verschachtelten Schleifen",
+    "crumbs": [
+      "02 Algorithmen"
+    ]
+  },
+  {
+    "objectID": "02_Algorithmen.html#bubble-sort-ablauf",
+    "href": "02_Algorithmen.html#bubble-sort-ablauf",
+    "title": "Python und Algorithmen",
+    "section": "Bubble Sort: Ablauf",
+    "text": "Bubble Sort: Ablauf",
+    "crumbs": [
+      "02 Algorithmen"
+    ]
+  },
+  {
+    "objectID": "02_Algorithmen.html#python-doctests",
+    "href": "02_Algorithmen.html#python-doctests",
+    "title": "Python und Algorithmen",
+    "section": "Python: doctests",
+    "text": "Python: doctests\nDoctests sind eingebettete Tests in Docstrings, die wie interaktive Python‑Beispiele aussehen (&gt;&gt;&gt;).\nZweck:\n\nDokumentation und Test in einem Schritt\nZeigen, wie eine Funktion benutzt wird\nPrüfen automatisch, ob die Beispiele noch stimmen\n\nDokumentation: https://docs.python.org/3/library/doctest.html",
+    "crumbs": [
+      "02 Algorithmen"
+    ]
+  },
+  {
+    "objectID": "02_Algorithmen.html#python-doctests-1",
+    "href": "02_Algorithmen.html#python-doctests-1",
+    "title": "Python und Algorithmen",
+    "section": "Python: doctests",
+    "text": "Python: doctests\nBeispiel:\ndef add(a, b):\n    \"\"\"\n    Add two numbers.\n\n    &gt;&gt;&gt; add(2, 3)\n    5\n    \"\"\"\n    return a + b",
+    "crumbs": [
+      "02 Algorithmen"
+    ]
+  },
+  {
+    "objectID": "02_Algorithmen.html#sortieralgorithmen-selection-sort",
+    "href": "02_Algorithmen.html#sortieralgorithmen-selection-sort",
+    "title": "Python und Algorithmen",
+    "section": "Sortieralgorithmen: Selection Sort",
+    "text": "Sortieralgorithmen: Selection Sort\n\nSucht im unsortierten Teil das kleinste (oder größte) Element\nTauscht es an die aktuelle Position\nVerschiebt die Grenze zwischen sortiertem und unsortiertem Bereich Schritt für Schritt\nWenige Vertauschungen, aber viele Vergleiche\nLaufzeit: O(n²)",
+    "crumbs": [
+      "02 Algorithmen"
+    ]
+  },
+  {
+    "objectID": "02_Algorithmen.html#selection-sort-ablauf",
+    "href": "02_Algorithmen.html#selection-sort-ablauf",
+    "title": "Python und Algorithmen",
+    "section": "Selection Sort: Ablauf",
+    "text": "Selection Sort: Ablauf",
+    "crumbs": [
+      "02 Algorithmen"
+    ]
+  },
+  {
+    "objectID": "02_Algorithmen.html#sortieralgorithmen-insertion-sort",
+    "href": "02_Algorithmen.html#sortieralgorithmen-insertion-sort",
+    "title": "Python und Algorithmen",
+    "section": "Sortieralgorithmen: Insertion Sort",
+    "text": "Sortieralgorithmen: Insertion Sort\n\nBaut die sortierte Liste schrittweise auf\nNimmt das nächste Element und fügt es an der richtigen Stelle im bereits sortierten Teil ein\nGut für kleine oder fast sortierte Listen\nIntuitiv (ähnlich wie Kartensortieren in der Hand)\nLaufzeit: O(n²), aber sehr schnell für fast sortierte Daten",
+    "crumbs": [
+      "02 Algorithmen"
+    ]
+  },
+  {
+    "objectID": "02_Algorithmen.html#insertion-sort-ablauf",
+    "href": "02_Algorithmen.html#insertion-sort-ablauf",
+    "title": "Python und Algorithmen",
+    "section": "Insertion Sort: Ablauf",
+    "text": "Insertion Sort: Ablauf",
+    "crumbs": [
+      "02 Algorithmen"
+    ]
+  },
+  {
+    "objectID": "02_Algorithmen.html#sortieralgorithmen-merge-sort",
+    "href": "02_Algorithmen.html#sortieralgorithmen-merge-sort",
+    "title": "Python und Algorithmen",
+    "section": "Sortieralgorithmen: Merge Sort",
+    "text": "Sortieralgorithmen: Merge Sort\n\nTeilt die Liste rekursiv in immer kleinere Hälften\nSortiert die Teilstücke und führt sie geordnet wieder zusammen („merge“)\nNutzt das Prinzip Divide and Conquer (“Teile und herrsche”)\nSehr effizient, auch bei großen Datenmengen\nLaufzeit: O(n log n)\nStabil und gut parallelisierbar",
+    "crumbs": [
+      "02 Algorithmen"
+    ]
+  },
+  {
+    "objectID": "02_Algorithmen.html#merge-sort-vs.-bubble-selection-insertion-sort",
+    "href": "02_Algorithmen.html#merge-sort-vs.-bubble-selection-insertion-sort",
+    "title": "Python und Algorithmen",
+    "section": "Merge Sort vs. Bubble / Selection / Insertion Sort",
+    "text": "Merge Sort vs. Bubble / Selection / Insertion Sort\n\nDeutlich schneller: O(n log n) statt O(n²)\nKomplexer zu implementieren  (Rekursion + Zusammenführen)\nBenötigt zusätzlichen Speicher zum Mergen\nFür große Datenmengen klar überlegen\nWährend die einfachen Sortierverfahren oft verschachtelte Schleifen nutzen, arbeitet Merge Sort mit Teilen und Zusammenfügen",
+    "crumbs": [
+      "02 Algorithmen"
+    ]
+  },
+  {
+    "objectID": "02_Algorithmen.html#sortieralgorithmen-quick-sort",
+    "href": "02_Algorithmen.html#sortieralgorithmen-quick-sort",
+    "title": "Python und Algorithmen",
+    "section": "Sortieralgorithmen: Quick Sort",
+    "text": "Sortieralgorithmen: Quick Sort\n\n\nTeile-und-Herrsche-Algorithmus: zerlegt Problem in kleinere Teilprobleme -&gt; Rekursion!\nWählt ein Element als Pivot aus (z. B. erstes, letztes oder mittleres)\nPartitionierung\n\nAlle Elemente kleiner als Pivot nach links, E. größer als P. nach rechts\nPivot wird an seiner endgültigen Position platziert\n\nLaufzeiten:\n\nGünstiger Fall: O(n log n)\nUngünstiger Fall: max. O(𝑛²) (z. B. wenn Pivot ungünstig gewählt wird)\n\nGeringer Speicherbedarf: meist wird im Array (in place) umsortiert\nNicht stabil: relative Reihenfolge gleicher Elemente kann sich ändern!",
+    "crumbs": [
+      "02 Algorithmen"
+    ]
+  },
+  {
+    "objectID": "02_Algorithmen.html#on-log-n-vs.-on²",
+    "href": "02_Algorithmen.html#on-log-n-vs.-on²",
+    "title": "Python und Algorithmen",
+    "section": "O(n log n) vs. O(n²)",
+    "text": "O(n log n) vs. O(n²)\n\n\n\nn (Länge Liste)\nn log2(n) (ungefähr)\nn²\n\n\n\n\n10\n33\n100\n\n\n100\n664\n10 000\n\n\n1 000\n9 966\n1 000 000\n\n\n10 000\n132 877\n100 000 000\n\n\n1 000 000\n19 931 568\n1 000 000 000 000",
+    "crumbs": [
+      "02 Algorithmen"
+    ]
+  },
+  {
+    "objectID": "02_Algorithmen.html#section",
+    "href": "02_Algorithmen.html#section",
+    "title": "Python und Algorithmen",
+    "section": "",
+    "text": "©torange.biz CC-BY 4.0\n\n\nViel Erfolg!",
+    "crumbs": [
+      "02 Algorithmen"
+    ]
+  },
+  {
+    "objectID": "01_Willkommen_Struktur.html#willkommen-in-lf8",
+    "href": "01_Willkommen_Struktur.html#willkommen-in-lf8",
+    "title": "Willkommen in LF8!",
+    "section": "Willkommen in LF8!",
+    "text": "Willkommen in LF8!\nDaten systemübergreifend bereitstellen",
+    "crumbs": [
+      "01 Willkommen zu LF8 - Themen und Zeitplan"
+    ]
+  },
+  {
+    "objectID": "01_Willkommen_Struktur.html#willkommen-in-lf8-1",
+    "href": "01_Willkommen_Struktur.html#willkommen-in-lf8-1",
+    "title": "Willkommen in LF8!",
+    "section": "Willkommen in LF8!",
+    "text": "Willkommen in LF8!\nDaten systemübergreifend bereitstellen\nThemenübersicht\n\n\nAlgorithmen, Doctests\nGrundlagen der Objektorientierten Programmierung (OOP), Klassendiagramme\nDateiformate: CSV, JSON, XML\nREST-APIs\nNoSQL\nDatenbanken, Normalisierung\nSQL: konkrete Programmierung nicht AP1-relevant",
+    "crumbs": [
+      "01 Willkommen zu LF8 - Themen und Zeitplan"
+    ]
+  },
+  {
+    "objectID": "01_Willkommen_Struktur.html#zeitplan-und-noten",
+    "href": "01_Willkommen_Struktur.html#zeitplan-und-noten",
+    "title": "Willkommen in LF8!",
+    "section": "Zeitplan und Noten",
+    "text": "Zeitplan und Noten\n\nLF8 über das Schuljahr verteilt, parallel zu LF7\nKlassenarbeit am 3. November verschoben auf 10. November: Algorithmen, Grundlagen der OOP, CSV, XML, JSON\nKlassenarbeit am 29. Januar: Datenbank-Grundlagen, Entity-Relationship-Modell (ER-Modell)\nPraxisteil von LF8 bei Herrn Lötzsch",
+    "crumbs": [
+      "01 Willkommen zu LF8 - Themen und Zeitplan"
+    ]
+  },
+  {
+    "objectID": "01_Willkommen_Struktur.html#sus-vorträge",
+    "href": "01_Willkommen_Struktur.html#sus-vorträge",
+    "title": "Willkommen in LF8!",
+    "section": "SuS Vorträge",
+    "text": "SuS Vorträge\nca. 10 Minuten; Teamarbeit zu zweit möglich: dann tragen beide je einen Teil vor\n\nMontag, 07. September:\nEinführung in OOP: Was sind Klassen, was sind Objekte im Sinne der OOP?\nJustin, Sven\nMontag, 02. November:\n\nDas Dateiformat csv: Aufbau, Lesbarkeit; Was sind csv Injections? Fridolin\nDas Dateiformat XML: Aufbau, Lesbarkeit, Einsatz-Beispiele: Noah\nDas Dateiformat JSON: Aufbau, Lesbarkeit, Einsatz-Beispiele: Jason\n\nDienstag, 10. November (nach Klassenarbeit):\nEinführung in REST-APIs: Nutzen, Aufbau, Einsatz-Beispiele: Oli, Rudi\nMontag, 14. Dezember:\n\nEinführung in NoSQL-Datenbanken: Grundideen, Einsatz-Beispiele: Fabius, Tobi\nRelationale Datenbanken: Datenbank-Anomalien\nWelche Anomalien gibt es? Wie entstehen sie? Irka, Léon",
+    "crumbs": [
+      "01 Willkommen zu LF8 - Themen und Zeitplan"
+    ]
+  },
+  {
+    "objectID": "01_Willkommen_Struktur.html#zusatzaufgaben-für-fortgeschrittene",
+    "href": "01_Willkommen_Struktur.html#zusatzaufgaben-für-fortgeschrittene",
+    "title": "Willkommen in LF8!",
+    "section": "Zusatzaufgaben für Fortgeschrittene",
+    "text": "Zusatzaufgaben für Fortgeschrittene\n\nSortieralgorithmen: vertiefende Programmierung\n\nMerge Sort, Quick Sort oder Heap Sort implementieren\nSortieralgorithmen benchmarken: mit größeren Daten “füttern”, Zeitmessungen dokumentieren und darstellen\n\nDaten mit bestimmten Eigenschaften präparieren: z. B. fast sortierte Liste, “falsch herum” sortierte Liste, willkürlich unsortierte Liste etc.\nErgebnistabelle; Bonus: Sortier- oder Filteroptionen\nBonus: Grafischer Vergleich der Ergebnisse\nUI bauen, um Daten einzugeben oder gar nach Optionen zu simulieren",
+    "crumbs": [
+      "01 Willkommen zu LF8 - Themen und Zeitplan"
+    ]
+  },
+  {
+    "objectID": "01_Willkommen_Struktur.html#unterrichtsmaterial",
+    "href": "01_Willkommen_Struktur.html#unterrichtsmaterial",
+    "title": "Willkommen in LF8!",
+    "section": "Unterrichtsmaterial",
+    "text": "Unterrichtsmaterial\nNeben diesen Präsentationen gibt es noch:\n\nHedgedoc für gemeinsame Notizen zum Unterricht\nhttps://hedgedoc.c3d2.de/LF8a\nGitHub-Repo mit Python-Skripten\nhttps://github.com/fjodor/LF8_Python",
+    "crumbs": [
+      "01 Willkommen zu LF8 - Themen und Zeitplan"
+    ]
+  },
+  {
+    "objectID": "01_Willkommen_Struktur.html#section",
+    "href": "01_Willkommen_Struktur.html#section",
+    "title": "Willkommen in LF8!",
+    "section": "",
+    "text": "©torange.biz CC-BY 4.0\n\n\nViel Erfolg!",
+    "crumbs": [
+      "01 Willkommen zu LF8 - Themen und Zeitplan"
+    ]
+  },
+  {
+    "objectID": "03_OOP_Klassendiagramm.html#oop-blick-in-die-geschichte",
+    "href": "03_OOP_Klassendiagramm.html#oop-blick-in-die-geschichte",
+    "title": "OOP, Klassendiagramm",
+    "section": "OOP: Blick in die Geschichte …",
+    "text": "OOP: Blick in die Geschichte …\n\n\n\nQuelle: Thomas Woodtli, Wikimedia Commons, CC-BY-SA-2.0\n\n\n1960er: Ole-Johan Dahl und Kristen Nygaard am Norwegian Computing Center in Oslo simulieren Schiffsbewegungen im Osloer Hafen\nDamalige prozedurale Programiersprachen (Algol, Fortran): verfilzter Code; -&gt; Simula (OOP)\n1970er: Alan Kay wollte interaktives Computersystem bauen -&gt; Simula -&gt; Smalltalk (OOP)",
+    "crumbs": [
+      "03 OOP Klassendiagramm"
+    ]
+  },
+  {
+    "objectID": "03_OOP_Klassendiagramm.html#geschichte-schiffe",
+    "href": "03_OOP_Klassendiagramm.html#geschichte-schiffe",
+    "title": "OOP, Klassendiagramm",
+    "section": "Geschichte: Schiffe",
+    "text": "Geschichte: Schiffe\n\n\n\nSanta Maria, Schiff von Kolumbus 1492, Wikimedia Commons, vermutlich von Edward H. Hart, public domain\n\n\nMayflower, 1620, Wikimedia Commons, CC0 1.0 public domain",
+    "crumbs": [
+      "03 OOP Klassendiagramm"
+    ]
+  },
+  {
+    "objectID": "03_OOP_Klassendiagramm.html#geschichte-schiffe-1",
+    "href": "03_OOP_Klassendiagramm.html#geschichte-schiffe-1",
+    "title": "OOP, Klassendiagramm",
+    "section": "Geschichte: Schiffe",
+    "text": "Geschichte: Schiffe\n\nRMS Titanic 1912, Francis Godolphin Osbourne Stuart gest. 1923, Wikimedia Commons, public domain",
+    "crumbs": [
+      "03 OOP Klassendiagramm"
+    ]
+  },
+  {
+    "objectID": "03_OOP_Klassendiagramm.html#ziele",
+    "href": "03_OOP_Klassendiagramm.html#ziele",
+    "title": "OOP, Klassendiagramm",
+    "section": "Ziele",
+    "text": "Ziele\nGrundpfeiler der objektorientierten Programmierung (OOP) verstehen und anwenden können:\n\nKapselung, Vererbung, Polymorphie, Interfaces\nUML-Notation\nZugriffsmodifikatoren\nEinführung in Pseudocode mit OOP-Konzepten",
+    "crumbs": [
+      "03 OOP Klassendiagramm"
+    ]
+  },
+  {
+    "objectID": "03_OOP_Klassendiagramm.html#oop-was-ist-eine-klasse",
+    "href": "03_OOP_Klassendiagramm.html#oop-was-ist-eine-klasse",
+    "title": "OOP, Klassendiagramm",
+    "section": "OOP: Was ist eine Klasse?",
+    "text": "OOP: Was ist eine Klasse?\n\n\nEine Klasse ist ein Bauplan für die Erstellung von Objekten.\nKlasse definiert Attribute und Methoden eines Objekts\n\nAttribute: Eigenschaften, Variablen; repräsentieren den Zustand\nMethoden: Funktionen; repräsentieren das Verhalten\n\nKlasse ermöglicht Erstellung mehrerer Objekte mit ähnlichen Merkmalen und Verhaltensweisen\n\n\n\nLernkarten AP2 2025 Nr. 137",
+    "crumbs": [
+      "03 OOP Klassendiagramm"
+    ]
+  },
+  {
+    "objectID": "03_OOP_Klassendiagramm.html#oop-was-ist-ein-objekt",
+    "href": "03_OOP_Klassendiagramm.html#oop-was-ist-ein-objekt",
+    "title": "OOP, Klassendiagramm",
+    "section": "OOP: Was ist ein Objekt?",
+    "text": "OOP: Was ist ein Objekt?\n\n\neine konkrete Instanz einer Klasse\nbesitzt die Attribute und Methoden, die in seiner Klasse definiert sind\nJedes Objekt hat seinen eigenen Satz von Werten für die Attribute.\nAttribute -&gt; Zustand des Objekts\nMethoden -&gt; Verhalten des Objekts, das auf diesem Zustand operiert\nEin Objekt ist eine Verkapselung von Daten (Zustand) und den dazu gehörenden Operationen (Verhalten).\n\n\n\nLernkarten AP2 2025 Nr. 140",
+    "crumbs": [
+      "03 OOP Klassendiagramm"
+    ]
+  },
+  {
+    "objectID": "03_OOP_Klassendiagramm.html#oop-grundideen",
+    "href": "03_OOP_Klassendiagramm.html#oop-grundideen",
+    "title": "OOP, Klassendiagramm",
+    "section": "OOP: Grundideen",
+    "text": "OOP: Grundideen\n\nKapselung (Encapsulation)\nVererbung\nPolymorphie\nInterfaces",
+    "crumbs": [
+      "03 OOP Klassendiagramm"
+    ]
+  },
+  {
+    "objectID": "03_OOP_Klassendiagramm.html#oop-kapselung-encapsulation",
+    "href": "03_OOP_Klassendiagramm.html#oop-kapselung-encapsulation",
+    "title": "OOP, Klassendiagramm",
+    "section": "OOP: Kapselung (Encapsulation)",
+    "text": "OOP: Kapselung (Encapsulation)\n\n\ninterne Daten eines Objekts werden vor direktem Zugriff geschützt\nZugriff erfolgt über definierte Methoden (Getter/Setter)\nZugriffsmodifikatoren steuern die Sichtbarkeit:\npublic, private, protected, package\nschafft Datenintegrität: Manipulation nur auf sichere, kontrollierte Weise\nverbessert Wartbarkeit: Änderungen an der internen Implementierung der Klasse beeinflussen nicht die Programmteile, die die Klasse verwenden\n\n\n\nLernkarten AP2 2025 Nr. 134",
+    "crumbs": [
+      "03 OOP Klassendiagramm"
+    ]
+  },
+  {
+    "objectID": "03_OOP_Klassendiagramm.html#oop-vs.-prozedurale-programmierung",
+    "href": "03_OOP_Klassendiagramm.html#oop-vs.-prozedurale-programmierung",
+    "title": "OOP, Klassendiagramm",
+    "section": "OOP vs. prozedurale Programmierung",
+    "text": "OOP vs. prozedurale Programmierung\n\n\nOOP\n\nDaten und Funktionen werden zu Objekten zusammengefasst\nObjekt kann Attribute (Daten) und Methoden (Funktionen) enthalten\n\n\nProzedurale Programmierung\n\n\nProgramm führt eine Reihe von Aufgaben aus: Prozeduren\nProzeduren operieren auf Daten\nDaten sind getrennt von Prozeduren; Prozeduren bearbeiten die Daten\n\n\n\n\nLernkarten AP2 2025 Nr. 136",
+    "crumbs": [
+      "03 OOP Klassendiagramm"
+    ]
+  },
+  {
+    "objectID": "03_OOP_Klassendiagramm.html#prozedur-vs.-funktion",
+    "href": "03_OOP_Klassendiagramm.html#prozedur-vs.-funktion",
+    "title": "OOP, Klassendiagramm",
+    "section": "Prozedur vs. Funktion",
+    "text": "Prozedur vs. Funktion\n\n\nFunktion\n\nCodeblock, der eine spezifische Aufgabe ausführt\nliefert in der Regel einen Wert zurück\n\n\nProzedur\n\n\nCodeblock, der eine spezifische Aufgabe ausführt\nliefert in der Regel keinen Wert zurück\nProzedur führt Aufgabe aus und kehrt dann zur aufrufenden Stelle im Code zurück\n\n\n\n\nLernkarten AP2 2025 Nr. 135",
+    "crumbs": [
+      "03 OOP Klassendiagramm"
+    ]
+  },
+  {
+    "objectID": "03_OOP_Klassendiagramm.html#oop-kapselung---zugriffsmodifikatoren",
+    "href": "03_OOP_Klassendiagramm.html#oop-kapselung---zugriffsmodifikatoren",
+    "title": "OOP, Klassendiagramm",
+    "section": "OOP: Kapselung - Zugriffsmodifikatoren",
+    "text": "OOP: Kapselung - Zugriffsmodifikatoren\n\nZugriffsmodifikatoren bestimmen, wo auf Klassen, Methoden und Variablen zugegriffen werden kann.\n\n\n\n\n\nZugriffs-modifikator\nSymbol\n\n\n\n\npublic   \n+\n\n\nprivate   \n-\n\n\nprotected   \n#\n\n\npackage\n~\n\n\n\n\n\n\n\n\n\n\nBedeutung   \n\n\n\n\nZugriff überall erlaubt, sowohl innerhalb als auch außerhalb der Klasse\n\n\nZugriff nur innerhalb der Klasse erlaubt, in der sie definiert sind\n\n\nZugriff nur innerhalb der Klasse, des Pakets und von abgeleiteten Klassen erlaubt\n\n\nZugriff ist innerhalb der Klasse und in allen Klassen desselben Pakets erlaubt\n\n\n\n\n\n\nLernkarte AP2 2025 Nr. 142",
+    "crumbs": [
+      "03 OOP Klassendiagramm"
+    ]
+  },
+  {
+    "objectID": "03_OOP_Klassendiagramm.html#oop-kapselung---zugriffsmodifikatoren-1",
+    "href": "03_OOP_Klassendiagramm.html#oop-kapselung---zugriffsmodifikatoren-1",
+    "title": "OOP, Klassendiagramm",
+    "section": "OOP: Kapselung - Zugriffsmodifikatoren",
+    "text": "OOP: Kapselung - Zugriffsmodifikatoren\n\nIHK-Standard in Prüfungen\n\n\n\n\n\n\n\n\n\nZugriffs-modifikator\nSymbol\nBedeutung\nVerwendung\n\n\n\n\nprivate\n-\nZugriff nur innerhalb der Klasse erlaubt, in der sie definiert sind\nAttribute\n\n\npublic\n+\nZugriff überall erlaubt, sowohl innerhalb als auch außerhalb der Klasse\nOperation / Methode\n\n\n\nUML-Beispiel\n\n\n+------------------------------+\n|          Konto               |\n|------------------------------|\n| - kontostand: double         |\n|------------------------------|\n| + getKontostand(): double    |\n| + einzahlen(betrag: double)  |\n| + abheben(betrag: double)    |\n+------------------------------+\n\n\nNiemand darf direkt auf den Kontostand (private) zugreifen und ihn verändern\nVeränderung nur über die public-Methoden einzahlen() und abheben(), die eine Validierung durchführen",
+    "crumbs": [
+      "03 OOP Klassendiagramm"
+    ]
+  },
+  {
+    "objectID": "03_OOP_Klassendiagramm.html#oop-vererbung",
+    "href": "03_OOP_Klassendiagramm.html#oop-vererbung",
+    "title": "OOP, Klassendiagramm",
+    "section": "OOP: Vererbung",
+    "text": "OOP: Vererbung\n\n\nSchlüsselprinzip: ermöglicht, neue Klassen aus bereits existierenden Klassen zu erzeugen\neine Klasse (Kindklasse) kann Attribute und Methoden einer anderen Klasse (Elternklasse) übernehmen\nfördert Wiederverwendbarkeit und Hierarchiebildung; vermeidet Redundanz\nKindklasse heißt auch abgeleitete Klasse oder Unterklasse\nElternklasse heißt auch Oberklasse, Basisklasse oder Superklasse\n\n\n\nLernkarten AP2 2025 Nr. 133",
+    "crumbs": [
+      "03 OOP Klassendiagramm"
+    ]
+  },
+  {
+    "objectID": "03_OOP_Klassendiagramm.html#vererbung-python-beispiel",
+    "href": "03_OOP_Klassendiagramm.html#vererbung-python-beispiel",
+    "title": "OOP, Klassendiagramm",
+    "section": "Vererbung: Python-Beispiel",
+    "text": "Vererbung: Python-Beispiel\n\n# Elternklasse = Basisklasse = Oberklasse\n\nclass Haustier:\n    def __init__(self, name):\n        self.name = name\n        self._energie = 100  # Unterstrich: \n        # Konvention für geschütztes Attribut\n\n    def spielen(self):\n      ...\n# Kindklasse = abgeleitete Klasse = Unterklasse\n\nclass Hund(Haustier):\n    pass    # erbt alles unverändert\n\n# Anwendung\n\nbello = Hund(\"Bello\")\nbello.spielen()   # nutzt die geerbte Methode",
+    "crumbs": [
+      "03 OOP Klassendiagramm"
+    ]
+  },
+  {
+    "objectID": "03_OOP_Klassendiagramm.html#vererbung-uml",
+    "href": "03_OOP_Klassendiagramm.html#vererbung-uml",
+    "title": "OOP, Klassendiagramm",
+    "section": "Vererbung: UML",
+    "text": "Vererbung: UML\n\n\n+----------------------------+\n|       Fahrzeug             |\n|----------------------------|\n| # marke: String            |\n| # baujahr: int             |\n|----------------------------|\n| + beschreibung(): String   |\n+----------------------------+\n         ^                ^\n         |                |\n    erbt von         erbt von\n         |                |\n+------------------+  +--------------------+\n|     PKW          |  |       LKW          |\n|------------------|  |--------------------|\n| - anzahlSitze    |  | - ladekapazitaet   |\n|------------------|  |--------------------|\n| + beschreibung() |  | + beschreibung()   |\n+------------------+  +--------------------+\n\n\nPKW und LKW erben von Fahrzeug\nBeide übernehmen die protected-Attribute marke und baujahr\nBeide erhalten jeweils ein eigenes privates Attribut (anzahlSitze bzw. ladekapazität)",
+    "crumbs": [
+      "03 OOP Klassendiagramm"
+    ]
+  },
+  {
+    "objectID": "03_OOP_Klassendiagramm.html#vererbung-begriffe",
+    "href": "03_OOP_Klassendiagramm.html#vererbung-begriffe",
+    "title": "OOP, Klassendiagramm",
+    "section": "Vererbung: Begriffe",
+    "text": "Vererbung: Begriffe\n\n\nOberklasse (Superklasse) – Klasse, von der geerbt wird\nUnterklasse (Subklasse) – Klasse, die erbt\nsuper – Zugriff auf Methoden/Konstruktor der Oberklasse\nIst-ein-Beziehung – PKW ist ein Fahrzeug (Vererbung)\nHat-ein-Beziehung – Fahrzeug hat einen Motor (Komposition, keine Vererbung; wird später vertieft)\nDurch Vererbung müssen gemeinsame Attribute (marke, baujahr) und Methoden nur einmal in der Elternklasse definiert werden.\nKindklassen fügen spezifische Attribute hinzu und können Methoden überschreiben.",
+    "crumbs": [
+      "03 OOP Klassendiagramm"
+    ]
+  },
+  {
+    "objectID": "03_OOP_Klassendiagramm.html#oop-polymorphie-vielgestaltigkeit",
+    "href": "03_OOP_Klassendiagramm.html#oop-polymorphie-vielgestaltigkeit",
+    "title": "OOP, Klassendiagramm",
+    "section": "OOP: Polymorphie (“Vielgestaltigkeit”)",
+    "text": "OOP: Polymorphie (“Vielgestaltigkeit”)\n\nDefinition: Polymorphie (Vielgestaltigkeit) bedeutet, dass Objekte verschiedener Klassen über eine gemeinsame Schnittstelle angesprochen werden können und sich unterschiedlich verhalten.\n\nWie wird das unterschiedliche Verhalten der Objekte ausgelöst?\ndurch den Datentyp oder die Klasse\nKlassen teilen Methoden, aber die Implementierungen der Methoden können variieren\nWann wird entschieden, welche Implementierung ausgeführt wird? Zur Laufzeit! Tatsächlicher Objekttyp entscheidet\nverbessert Flexibilität\nerhöht Wiederverwendbarkeit von Code\nerleichtert standardisierte Schnittstellen\n\n\n\nLernkarten AP2 2025 Nr. 141",
+    "crumbs": [
+      "03 OOP Klassendiagramm"
+    ]
+  },
+  {
+    "objectID": "03_OOP_Klassendiagramm.html#polymorphie-zwei-arten",
+    "href": "03_OOP_Klassendiagramm.html#polymorphie-zwei-arten",
+    "title": "OOP, Klassendiagramm",
+    "section": "Polymorphie: Zwei Arten",
+    "text": "Polymorphie: Zwei Arten\n\n\n\n\n\n\n\n\n\n\nArt\nBeschreibung\nBeispiel\n\n\n\n\nÜberladen (Overloading)\nGleicher Methodenname, verschiedene Parameter  statische Polymorphie\nberechne(a) und berechne(a, b)\n\n\nÜberschreiben (Overriding)\nKindklasse überschreibt Methode der Elternklasse  dynamische Polymorphie\nHund.sprechen() statt Tier.sprechen()",
+    "crumbs": [
+      "03 OOP Klassendiagramm"
+    ]
+  },
+  {
+    "objectID": "03_OOP_Klassendiagramm.html#oop-schnittstellen-interfaces",
+    "href": "03_OOP_Klassendiagramm.html#oop-schnittstellen-interfaces",
+    "title": "OOP, Klassendiagramm",
+    "section": "OOP: Schnittstellen (Interfaces)",
+    "text": "OOP: Schnittstellen (Interfaces)\n\ndefinieren, welche Methoden eine Klasse implementieren muss\nlassen offen, wie\nermöglichen lose Kopplung und Austauschbarkeit von Komponenten",
+    "crumbs": [
+      "03 OOP Klassendiagramm"
+    ]
+  },
+  {
+    "objectID": "03_OOP_Klassendiagramm.html#schnittstellen-uml-notation",
+    "href": "03_OOP_Klassendiagramm.html#schnittstellen-uml-notation",
+    "title": "OOP, Klassendiagramm",
+    "section": "Schnittstellen: UML-Notation",
+    "text": "Schnittstellen: UML-Notation\n\n+-------------------+\n| &lt;&lt;interface&gt;&gt;     |\n| Druckbar          |\n|-------------------|\n|                   |\n|-------------------|\n| + drucke(): void  |\n+-------------------+\n        ^\n        |\n  implementiert\n        |       \n+-------------------+\n| Rechnung          |\n|-------------------|\n| + drucke(): void  |\n+-------------------+",
+    "crumbs": [
+      "03 OOP Klassendiagramm"
+    ]
+  },
+  {
+    "objectID": "03_OOP_Klassendiagramm.html#klassendiagramm",
+    "href": "03_OOP_Klassendiagramm.html#klassendiagramm",
+    "title": "OOP, Klassendiagramm",
+    "section": "Klassendiagramm",
+    "text": "Klassendiagramm\n\n\n \n\n\n\n\n\nQuelle: Belegsatz zu AP2, Sommer 2026",
+    "crumbs": [
+      "03 OOP Klassendiagramm"
+    ]
+  },
+  {
+    "objectID": "03_OOP_Klassendiagramm.html#klassendiagramm-beispiel",
+    "href": "03_OOP_Klassendiagramm.html#klassendiagramm-beispiel",
+    "title": "OOP, Klassendiagramm",
+    "section": "Klassendiagramm: Beispiel",
+    "text": "Klassendiagramm: Beispiel\nVererbung & Polymorphie: UML\n\n+----------------------------+\n|         Haustier           |\n|----------------------------|\n| - name : String            |\n| - energie : int            |\n|----------------------------|\n| + spielen() : void         |\n| + ausruhen() : void        |\n+----------------------------+\n         ^            ^\n         |            |\n         |            |\n+----------------+  +----------------+\n|      Hund      |  |     Katze      |\n|----------------|  |----------------|\n| + spielen()    |  | + spielen()    |\n| + ausruhen()   |  | + ausruhen()   |\n+----------------+  +----------------+",
+    "crumbs": [
+      "03 OOP Klassendiagramm"
+    ]
+  },
+  {
+    "objectID": "03_OOP_Klassendiagramm.html#klassendiagramm-beziehungen",
+    "href": "03_OOP_Klassendiagramm.html#klassendiagramm-beziehungen",
+    "title": "OOP, Klassendiagramm",
+    "section": "Klassendiagramm: Beziehungen",
+    "text": "Klassendiagramm: Beziehungen\n\n\n\n\n\nVererbung: Pfeil zeigt auf Oberklasse\nAssoziation: Beziehung zwischen Klassen; kann gerichtet oder ungerichtet sein\n\nBeispiele ungerichtet: Lehrer - Schüler; Produkt - Kategorie\nBeispiele gerichtet: Email -&gt; Empfänger; Rechnung -&gt; Kunde\n\nAggregation und Komposition: Beziehung Teil - Ganzes\n\nAggregation: Teil kann ohne das Ganze existieren, z. B. Schüler (Teil) - Unterricht\nKomposition: Teile existenziell vom Ganzen abhängig, z. B. Raum - Haus",
+    "crumbs": [
+      "03 OOP Klassendiagramm"
+    ]
+  },
+  {
+    "objectID": "03_OOP_Klassendiagramm.html#klassendiagramm-kardinalitäten",
+    "href": "03_OOP_Klassendiagramm.html#klassendiagramm-kardinalitäten",
+    "title": "OOP, Klassendiagramm",
+    "section": "Klassendiagramm: Kardinalitäten",
+    "text": "Klassendiagramm: Kardinalitäten\n\nDefinition Kardinalitäten = Multiplizitäten: Wie viele Instanzen einer Klasse können mit einer Instanz einer anderen Klasse in Beziehung stehen?\n\n\n\n\n\n\n\n\nSchreibweise\nBedeutung\nErklärung\n\n\n\n\n0..* oder *\nNull bis beliebig viele\nDie Beziehung ist optional. Es können keine oder unendlich viele Objekte verknüpft sein.\n\n\n1..*\nEins bis beliebig viele\nMindestens ein Objekt muss existieren (Pflichtbeziehung).\n\n\n0..1\nNull oder eins\nOptional, aber maximal ein Objekt (z. B. ein Profil für einen Nutzer).\n\n\n1 oder 1..1\nGenau eins\nExakt ein Objekt muss verknüpft sein\n\n\nn..m, z. B. 2..5\nBestimmte Spanne\nMindestens n und maximal m Objekte",
+    "crumbs": [
+      "03 OOP Klassendiagramm"
+    ]
+  },
+  {
+    "objectID": "03_OOP_Klassendiagramm.html#komposition-aggregation",
+    "href": "03_OOP_Klassendiagramm.html#komposition-aggregation",
+    "title": "OOP, Klassendiagramm",
+    "section": "Komposition, Aggregation",
+    "text": "Komposition, Aggregation\n\n\n\nQuelle: Kakashi-Madara, Wikimedia Commons\n\n\nRaum kann nicht ohne Gebäude existieren: starke Beziehung, Komposition\nStudent kann ohne Vorlesung existieren: lose Beziehung, Aggregation\nKardinalitäten beachten",
+    "crumbs": [
+      "03 OOP Klassendiagramm"
+    ]
+  },
+  {
+    "objectID": "03_OOP_Klassendiagramm.html#komposition-vs.-aggregation",
+    "href": "03_OOP_Klassendiagramm.html#komposition-vs.-aggregation",
+    "title": "OOP, Klassendiagramm",
+    "section": "Komposition vs. Aggregation",
+    "text": "Komposition vs. Aggregation\n\n\nAggregation\n\nlose Beziehung zwischen zwei Klassen\neine Klasse (das Ganze) enthält Sammlung oder Gruppe von Objekten einer anderen Klasse (die Teile)\nBeziehung zwischen dem Ganzen und den Teilen ist optional: das Ganze kann ohne die Teile existieren\n\n\nKomposition\n\nstarke Beziehung zwischen zwei Klassen\neine Klasse (das Ganze) besteht aus einer anderen Klasse (dem Teil)\nTeile können nur als Teil des Ganzen existieren und haben keine eigenständige Existenz\nWenn das Ganze zerstört wird, werden auch die Teile zerstört\n\n\n\nLernkarte AP2 2025 Nr. 132",
+    "crumbs": [
+      "03 OOP Klassendiagramm"
+    ]
+  },
+  {
+    "objectID": "03_OOP_Klassendiagramm.html#klassendiagramm-erläuterung",
+    "href": "03_OOP_Klassendiagramm.html#klassendiagramm-erläuterung",
+    "title": "OOP, Klassendiagramm",
+    "section": "Klassendiagramm: Erläuterung",
+    "text": "Klassendiagramm: Erläuterung\n\nDas Klassendiagramm zeigt Klassen, ihre Attribute und Methoden sowie Beziehungen zwischen Klassen.\n\nKlassen und Objekte: Welche Klassen gibt es und welche Objekte repräsentieren sie?\nAttribute und Operationen: Welche Eigenschaften und Verhaltensweisen haben die Klassen?\nBeziehungen: Wie sind die Klassen miteinander verknüpft (z. B. durch Assoziationen und Vererbungen)?\nSichtbarkeit: Welche Attribute und Operationen sind öffentlich, privat oder geschützt?\nKardinalität: Wie viele Instanzen einer Klasse können mit einer anderen in Beziehung stehen?\n\n\n\nLernkarten AP2 2025 Nr. 131",
+    "crumbs": [
+      "03 OOP Klassendiagramm"
+    ]
+  },
+  {
+    "objectID": "03_OOP_Klassendiagramm.html#section",
+    "href": "03_OOP_Klassendiagramm.html#section",
+    "title": "OOP, Klassendiagramm",
+    "section": "",
+    "text": "Viel Erfolg!",
+    "crumbs": [
+      "03 OOP Klassendiagramm"
+    ]
+  },
+  {
     "objectID": "05_HTTP_REST_SOAP.html#ziele",
     "href": "05_HTTP_REST_SOAP.html#ziele",
     "title": "HTTP-Methoden, REST und SOAP",
@@ -347,796 +1347,6 @@
     "text": "©torange.biz CC-BY 4.0\n\n\nViel Erfolg!",
     "crumbs": [
       "05 HTTP-Methoden, REST APIs, SOAP"
-    ]
-  },
-  {
-    "objectID": "03_OOP_Klassendiagramm.html#oop-blick-in-die-geschichte",
-    "href": "03_OOP_Klassendiagramm.html#oop-blick-in-die-geschichte",
-    "title": "OOP, Klassendiagramm",
-    "section": "OOP: Blick in die Geschichte …",
-    "text": "OOP: Blick in die Geschichte …\n\n\n\nQuelle: Thomas Woodtli, Wikimedia Commons, CC-BY-SA-2.0\n\n\n1960er: Ole-Johan Dahl und Kristen Nygaard am Norwegian Computing Center in Oslo simulieren Schiffsbewegungen im Osloer Hafen\nDamalige prozedurale Programiersprachen (Algol, Fortran): verfilzter Code; -&gt; Simula (OOP)\n1970er: Alan Kay wollte interaktives Computersystem bauen -&gt; Simula -&gt; Smalltalk (OOP)",
-    "crumbs": [
-      "03 OOP Klassendiagramm"
-    ]
-  },
-  {
-    "objectID": "03_OOP_Klassendiagramm.html#geschichte-schiffe",
-    "href": "03_OOP_Klassendiagramm.html#geschichte-schiffe",
-    "title": "OOP, Klassendiagramm",
-    "section": "Geschichte: Schiffe",
-    "text": "Geschichte: Schiffe\n\n\n\nSanta Maria, Schiff von Kolumbus 1492, Wikimedia Commons, vermutlich von Edward H. Hart, public domain\n\n\nMayflower, 1620, Wikimedia Commons, CC0 1.0 public domain",
-    "crumbs": [
-      "03 OOP Klassendiagramm"
-    ]
-  },
-  {
-    "objectID": "03_OOP_Klassendiagramm.html#geschichte-schiffe-1",
-    "href": "03_OOP_Klassendiagramm.html#geschichte-schiffe-1",
-    "title": "OOP, Klassendiagramm",
-    "section": "Geschichte: Schiffe",
-    "text": "Geschichte: Schiffe\n\nRMS Titanic 1912, Francis Godolphin Osbourne Stuart gest. 1923, Wikimedia Commons, public domain",
-    "crumbs": [
-      "03 OOP Klassendiagramm"
-    ]
-  },
-  {
-    "objectID": "03_OOP_Klassendiagramm.html#ziele",
-    "href": "03_OOP_Klassendiagramm.html#ziele",
-    "title": "OOP, Klassendiagramm",
-    "section": "Ziele",
-    "text": "Ziele\nGrundpfeiler der objektorientierten Programmierung (OOP) verstehen und anwenden können:\n\nKapselung, Vererbung, Polymorphie, Interfaces\nUML-Notation\nZugriffsmodifikatoren\nEinführung in Pseudocode mit OOP-Konzepten",
-    "crumbs": [
-      "03 OOP Klassendiagramm"
-    ]
-  },
-  {
-    "objectID": "03_OOP_Klassendiagramm.html#oop-was-ist-eine-klasse",
-    "href": "03_OOP_Klassendiagramm.html#oop-was-ist-eine-klasse",
-    "title": "OOP, Klassendiagramm",
-    "section": "OOP: Was ist eine Klasse?",
-    "text": "OOP: Was ist eine Klasse?\n\n\nEine Klasse ist ein Bauplan für die Erstellung von Objekten.\nKlasse definiert Attribute und Methoden eines Objekts\n\nAttribute: Eigenschaften, Variablen; repräsentieren den Zustand\nMethoden: Funktionen; repräsentieren das Verhalten\n\nKlasse ermöglicht Erstellung mehrerer Objekte mit ähnlichen Merkmalen und Verhaltensweisen\n\n\n\nLernkarten AP2 2025 Nr. 137",
-    "crumbs": [
-      "03 OOP Klassendiagramm"
-    ]
-  },
-  {
-    "objectID": "03_OOP_Klassendiagramm.html#oop-was-ist-ein-objekt",
-    "href": "03_OOP_Klassendiagramm.html#oop-was-ist-ein-objekt",
-    "title": "OOP, Klassendiagramm",
-    "section": "OOP: Was ist ein Objekt?",
-    "text": "OOP: Was ist ein Objekt?\n\n\neine konkrete Instanz einer Klasse\nbesitzt die Attribute und Methoden, die in seiner Klasse definiert sind\nJedes Objekt hat seinen eigenen Satz von Werten für die Attribute.\nAttribute -&gt; Zustand des Objekts\nMethoden -&gt; Verhalten des Objekts, das auf diesem Zustand operiert\nEin Objekt ist eine Verkapselung von Daten (Zustand) und den dazu gehörenden Operationen (Verhalten).\n\n\n\nLernkarten AP2 2025 Nr. 140",
-    "crumbs": [
-      "03 OOP Klassendiagramm"
-    ]
-  },
-  {
-    "objectID": "03_OOP_Klassendiagramm.html#oop-grundideen",
-    "href": "03_OOP_Klassendiagramm.html#oop-grundideen",
-    "title": "OOP, Klassendiagramm",
-    "section": "OOP: Grundideen",
-    "text": "OOP: Grundideen\n\nKapselung (Encapsulation)\nVererbung\nPolymorphie\nInterfaces",
-    "crumbs": [
-      "03 OOP Klassendiagramm"
-    ]
-  },
-  {
-    "objectID": "03_OOP_Klassendiagramm.html#oop-kapselung-encapsulation",
-    "href": "03_OOP_Klassendiagramm.html#oop-kapselung-encapsulation",
-    "title": "OOP, Klassendiagramm",
-    "section": "OOP: Kapselung (Encapsulation)",
-    "text": "OOP: Kapselung (Encapsulation)\n\n\ninterne Daten eines Objekts werden vor direktem Zugriff geschützt\nZugriff erfolgt über definierte Methoden (Getter/Setter)\nZugriffsmodifikatoren steuern die Sichtbarkeit:\npublic, private, protected, package\nschafft Datenintegrität: Manipulation nur auf sichere, kontrollierte Weise\nverbessert Wartbarkeit: Änderungen an der internen Implementierung der Klasse beeinflussen nicht die Programmteile, die die Klasse verwenden\n\n\n\nLernkarten AP2 2025 Nr. 134",
-    "crumbs": [
-      "03 OOP Klassendiagramm"
-    ]
-  },
-  {
-    "objectID": "03_OOP_Klassendiagramm.html#oop-vs.-prozedurale-programmierung",
-    "href": "03_OOP_Klassendiagramm.html#oop-vs.-prozedurale-programmierung",
-    "title": "OOP, Klassendiagramm",
-    "section": "OOP vs. prozedurale Programmierung",
-    "text": "OOP vs. prozedurale Programmierung\n\n\nOOP\n\nDaten und Funktionen werden zu Objekten zusammengefasst\nObjekt kann Attribute (Daten) und Methoden (Funktionen) enthalten\n\n\nProzedurale Programmierung\n\n\nProgramm führt eine Reihe von Aufgaben aus: Prozeduren\nProzeduren operieren auf Daten\nDaten sind getrennt von Prozeduren; Prozeduren bearbeiten die Daten\n\n\n\n\nLernkarten AP2 2025 Nr. 136",
-    "crumbs": [
-      "03 OOP Klassendiagramm"
-    ]
-  },
-  {
-    "objectID": "03_OOP_Klassendiagramm.html#prozedur-vs.-funktion",
-    "href": "03_OOP_Klassendiagramm.html#prozedur-vs.-funktion",
-    "title": "OOP, Klassendiagramm",
-    "section": "Prozedur vs. Funktion",
-    "text": "Prozedur vs. Funktion\n\n\nFunktion\n\nCodeblock, der eine spezifische Aufgabe ausführt\nliefert in der Regel einen Wert zurück\n\n\nProzedur\n\n\nCodeblock, der eine spezifische Aufgabe ausführt\nliefert in der Regel keinen Wert zurück\nProzedur führt Aufgabe aus und kehrt dann zur aufrufenden Stelle im Code zurück\n\n\n\n\nLernkarten AP2 2025 Nr. 135",
-    "crumbs": [
-      "03 OOP Klassendiagramm"
-    ]
-  },
-  {
-    "objectID": "03_OOP_Klassendiagramm.html#oop-kapselung---zugriffsmodifikatoren",
-    "href": "03_OOP_Klassendiagramm.html#oop-kapselung---zugriffsmodifikatoren",
-    "title": "OOP, Klassendiagramm",
-    "section": "OOP: Kapselung - Zugriffsmodifikatoren",
-    "text": "OOP: Kapselung - Zugriffsmodifikatoren\n\nZugriffsmodifikatoren bestimmen, wo auf Klassen, Methoden und Variablen zugegriffen werden kann.\n\n\n\n\n\nZugriffs-modifikator\nSymbol\n\n\n\n\npublic   \n+\n\n\nprivate   \n-\n\n\nprotected   \n#\n\n\npackage\n~\n\n\n\n\n\n\n\n\n\n\nBedeutung   \n\n\n\n\nZugriff überall erlaubt, sowohl innerhalb als auch außerhalb der Klasse\n\n\nZugriff nur innerhalb der Klasse erlaubt, in der sie definiert sind\n\n\nZugriff nur innerhalb der Klasse, des Pakets und von abgeleiteten Klassen erlaubt\n\n\nZugriff ist innerhalb der Klasse und in allen Klassen desselben Pakets erlaubt\n\n\n\n\n\n\nLernkarte AP2 2025 Nr. 142",
-    "crumbs": [
-      "03 OOP Klassendiagramm"
-    ]
-  },
-  {
-    "objectID": "03_OOP_Klassendiagramm.html#oop-kapselung---zugriffsmodifikatoren-1",
-    "href": "03_OOP_Klassendiagramm.html#oop-kapselung---zugriffsmodifikatoren-1",
-    "title": "OOP, Klassendiagramm",
-    "section": "OOP: Kapselung - Zugriffsmodifikatoren",
-    "text": "OOP: Kapselung - Zugriffsmodifikatoren\n\nIHK-Standard in Prüfungen\n\n\n\n\n\n\n\n\n\nZugriffs-modifikator\nSymbol\nBedeutung\nVerwendung\n\n\n\n\nprivate\n-\nZugriff nur innerhalb der Klasse erlaubt, in der sie definiert sind\nAttribute\n\n\npublic\n+\nZugriff überall erlaubt, sowohl innerhalb als auch außerhalb der Klasse\nOperation / Methode\n\n\n\nUML-Beispiel\n\n\n+------------------------------+\n|          Konto               |\n|------------------------------|\n| - kontostand: double         |\n|------------------------------|\n| + getKontostand(): double    |\n| + einzahlen(betrag: double)  |\n| + abheben(betrag: double)    |\n+------------------------------+\n\n\nNiemand darf direkt auf den Kontostand (private) zugreifen und ihn verändern\nVeränderung nur über die public-Methoden einzahlen() und abheben(), die eine Validierung durchführen",
-    "crumbs": [
-      "03 OOP Klassendiagramm"
-    ]
-  },
-  {
-    "objectID": "03_OOP_Klassendiagramm.html#oop-vererbung",
-    "href": "03_OOP_Klassendiagramm.html#oop-vererbung",
-    "title": "OOP, Klassendiagramm",
-    "section": "OOP: Vererbung",
-    "text": "OOP: Vererbung\n\n\nSchlüsselprinzip: ermöglicht, neue Klassen aus bereits existierenden Klassen zu erzeugen\neine Klasse (Kindklasse) kann Attribute und Methoden einer anderen Klasse (Elternklasse) übernehmen\nfördert Wiederverwendbarkeit und Hierarchiebildung; vermeidet Redundanz\nKindklasse heißt auch abgeleitete Klasse oder Unterklasse\nElternklasse heißt auch Oberklasse, Basisklasse oder Superklasse\n\n\n\nLernkarten AP2 2025 Nr. 133",
-    "crumbs": [
-      "03 OOP Klassendiagramm"
-    ]
-  },
-  {
-    "objectID": "03_OOP_Klassendiagramm.html#vererbung-python-beispiel",
-    "href": "03_OOP_Klassendiagramm.html#vererbung-python-beispiel",
-    "title": "OOP, Klassendiagramm",
-    "section": "Vererbung: Python-Beispiel",
-    "text": "Vererbung: Python-Beispiel\n\n# Elternklasse = Basisklasse = Oberklasse\n\nclass Haustier:\n    def __init__(self, name):\n        self.name = name\n        self._energie = 100  # Unterstrich: \n        # Konvention für geschütztes Attribut\n\n    def spielen(self):\n      ...\n# Kindklasse = abgeleitete Klasse = Unterklasse\n\nclass Hund(Haustier):\n    pass    # erbt alles unverändert\n\n# Anwendung\n\nbello = Hund(\"Bello\")\nbello.spielen()   # nutzt die geerbte Methode",
-    "crumbs": [
-      "03 OOP Klassendiagramm"
-    ]
-  },
-  {
-    "objectID": "03_OOP_Klassendiagramm.html#vererbung-uml",
-    "href": "03_OOP_Klassendiagramm.html#vererbung-uml",
-    "title": "OOP, Klassendiagramm",
-    "section": "Vererbung: UML",
-    "text": "Vererbung: UML\n\n\n+----------------------------+\n|       Fahrzeug             |\n|----------------------------|\n| # marke: String            |\n| # baujahr: int             |\n|----------------------------|\n| + beschreibung(): String   |\n+----------------------------+\n         ^                ^\n         |                |\n    erbt von         erbt von\n         |                |\n+------------------+  +--------------------+\n|     PKW          |  |       LKW          |\n|------------------|  |--------------------|\n| - anzahlSitze    |  | - ladekapazitaet   |\n|------------------|  |--------------------|\n| + beschreibung() |  | + beschreibung()   |\n+------------------+  +--------------------+\n\n\nPKW und LKW erben von Fahrzeug\nBeide übernehmen die protected-Attribute marke und baujahr\nBeide erhalten jeweils ein eigenes privates Attribut (anzahlSitze bzw. ladekapazität)",
-    "crumbs": [
-      "03 OOP Klassendiagramm"
-    ]
-  },
-  {
-    "objectID": "03_OOP_Klassendiagramm.html#vererbung-begriffe",
-    "href": "03_OOP_Klassendiagramm.html#vererbung-begriffe",
-    "title": "OOP, Klassendiagramm",
-    "section": "Vererbung: Begriffe",
-    "text": "Vererbung: Begriffe\n\n\nOberklasse (Superklasse) – Klasse, von der geerbt wird\nUnterklasse (Subklasse) – Klasse, die erbt\nsuper – Zugriff auf Methoden/Konstruktor der Oberklasse\nIst-ein-Beziehung – PKW ist ein Fahrzeug (Vererbung)\nHat-ein-Beziehung – Fahrzeug hat einen Motor (Komposition, keine Vererbung; wird später vertieft)\nDurch Vererbung müssen gemeinsame Attribute (marke, baujahr) und Methoden nur einmal in der Elternklasse definiert werden.\nKindklassen fügen spezifische Attribute hinzu und können Methoden überschreiben.",
-    "crumbs": [
-      "03 OOP Klassendiagramm"
-    ]
-  },
-  {
-    "objectID": "03_OOP_Klassendiagramm.html#oop-polymorphie-vielgestaltigkeit",
-    "href": "03_OOP_Klassendiagramm.html#oop-polymorphie-vielgestaltigkeit",
-    "title": "OOP, Klassendiagramm",
-    "section": "OOP: Polymorphie (“Vielgestaltigkeit”)",
-    "text": "OOP: Polymorphie (“Vielgestaltigkeit”)\n\nDefinition: Polymorphie (Vielgestaltigkeit) bedeutet, dass Objekte verschiedener Klassen über eine gemeinsame Schnittstelle angesprochen werden können und sich unterschiedlich verhalten.\n\nWie wird das unterschiedliche Verhalten der Objekte ausgelöst?\ndurch den Datentyp oder die Klasse\nKlassen teilen Methoden, aber die Implementierungen der Methoden können variieren\nWann wird entschieden, welche Implementierung ausgeführt wird? Zur Laufzeit! Tatsächlicher Objekttyp entscheidet\nverbessert Flexibilität\nerhöht Wiederverwendbarkeit von Code\nerleichtert standardisierte Schnittstellen\n\n\n\nLernkarten AP2 2025 Nr. 141",
-    "crumbs": [
-      "03 OOP Klassendiagramm"
-    ]
-  },
-  {
-    "objectID": "03_OOP_Klassendiagramm.html#polymorphie-zwei-arten",
-    "href": "03_OOP_Klassendiagramm.html#polymorphie-zwei-arten",
-    "title": "OOP, Klassendiagramm",
-    "section": "Polymorphie: Zwei Arten",
-    "text": "Polymorphie: Zwei Arten\n\n\n\n\n\n\n\n\n\n\nArt\nBeschreibung\nBeispiel\n\n\n\n\nÜberladen (Overloading)\nGleicher Methodenname, verschiedene Parameter  statische Polymorphie\nberechne(a) und berechne(a, b)\n\n\nÜberschreiben (Overriding)\nKindklasse überschreibt Methode der Elternklasse  dynamische Polymorphie\nHund.sprechen() statt Tier.sprechen()",
-    "crumbs": [
-      "03 OOP Klassendiagramm"
-    ]
-  },
-  {
-    "objectID": "03_OOP_Klassendiagramm.html#oop-schnittstellen-interfaces",
-    "href": "03_OOP_Klassendiagramm.html#oop-schnittstellen-interfaces",
-    "title": "OOP, Klassendiagramm",
-    "section": "OOP: Schnittstellen (Interfaces)",
-    "text": "OOP: Schnittstellen (Interfaces)\n\ndefinieren, welche Methoden eine Klasse implementieren muss\nlassen offen, wie\nermöglichen lose Kopplung und Austauschbarkeit von Komponenten",
-    "crumbs": [
-      "03 OOP Klassendiagramm"
-    ]
-  },
-  {
-    "objectID": "03_OOP_Klassendiagramm.html#schnittstellen-uml-notation",
-    "href": "03_OOP_Klassendiagramm.html#schnittstellen-uml-notation",
-    "title": "OOP, Klassendiagramm",
-    "section": "Schnittstellen: UML-Notation",
-    "text": "Schnittstellen: UML-Notation\n\n+-------------------+\n| &lt;&lt;interface&gt;&gt;     |\n| Druckbar          |\n|-------------------|\n|                   |\n|-------------------|\n| + drucke(): void  |\n+-------------------+\n        ^\n        |\n  implementiert\n        |       \n+-------------------+\n| Rechnung          |\n|-------------------|\n| + drucke(): void  |\n+-------------------+",
-    "crumbs": [
-      "03 OOP Klassendiagramm"
-    ]
-  },
-  {
-    "objectID": "03_OOP_Klassendiagramm.html#klassendiagramm",
-    "href": "03_OOP_Klassendiagramm.html#klassendiagramm",
-    "title": "OOP, Klassendiagramm",
-    "section": "Klassendiagramm",
-    "text": "Klassendiagramm\n\n\n \n\n\n\n\n\nQuelle: Belegsatz zu AP2, Sommer 2026",
-    "crumbs": [
-      "03 OOP Klassendiagramm"
-    ]
-  },
-  {
-    "objectID": "03_OOP_Klassendiagramm.html#klassendiagramm-beispiel",
-    "href": "03_OOP_Klassendiagramm.html#klassendiagramm-beispiel",
-    "title": "OOP, Klassendiagramm",
-    "section": "Klassendiagramm: Beispiel",
-    "text": "Klassendiagramm: Beispiel\nVererbung & Polymorphie: UML\n\n+----------------------------+\n|         Haustier           |\n|----------------------------|\n| - name : String            |\n| - energie : int            |\n|----------------------------|\n| + spielen() : void         |\n| + ausruhen() : void        |\n+----------------------------+\n         ^            ^\n         |            |\n         |            |\n+----------------+  +----------------+\n|      Hund      |  |     Katze      |\n|----------------|  |----------------|\n| + spielen()    |  | + spielen()    |\n| + ausruhen()   |  | + ausruhen()   |\n+----------------+  +----------------+",
-    "crumbs": [
-      "03 OOP Klassendiagramm"
-    ]
-  },
-  {
-    "objectID": "03_OOP_Klassendiagramm.html#klassendiagramm-beziehungen",
-    "href": "03_OOP_Klassendiagramm.html#klassendiagramm-beziehungen",
-    "title": "OOP, Klassendiagramm",
-    "section": "Klassendiagramm: Beziehungen",
-    "text": "Klassendiagramm: Beziehungen\n\n\n\n\n\nVererbung: Pfeil zeigt auf Oberklasse\nAssoziation: Beziehung zwischen Klassen; kann gerichtet oder ungerichtet sein\n\nBeispiele ungerichtet: Lehrer - Schüler; Produkt - Kategorie\nBeispiele gerichtet: Email -&gt; Empfänger; Rechnung -&gt; Kunde\n\nAggregation und Komposition: Beziehung Teil - Ganzes\n\nAggregation: Teil kann ohne das Ganze existieren, z. B. Schüler (Teil) - Unterricht\nKomposition: Teile existenziell vom Ganzen abhängig, z. B. Raum - Haus",
-    "crumbs": [
-      "03 OOP Klassendiagramm"
-    ]
-  },
-  {
-    "objectID": "03_OOP_Klassendiagramm.html#klassendiagramm-kardinalitäten",
-    "href": "03_OOP_Klassendiagramm.html#klassendiagramm-kardinalitäten",
-    "title": "OOP, Klassendiagramm",
-    "section": "Klassendiagramm: Kardinalitäten",
-    "text": "Klassendiagramm: Kardinalitäten\n\nDefinition Kardinalitäten = Multiplizitäten: Wie viele Instanzen einer Klasse können mit einer Instanz einer anderen Klasse in Beziehung stehen?\n\n\n\n\n\n\n\n\nSchreibweise\nBedeutung\nErklärung\n\n\n\n\n0..* oder *\nNull bis beliebig viele\nDie Beziehung ist optional. Es können keine oder unendlich viele Objekte verknüpft sein.\n\n\n1..*\nEins bis beliebig viele\nMindestens ein Objekt muss existieren (Pflichtbeziehung).\n\n\n0..1\nNull oder eins\nOptional, aber maximal ein Objekt (z. B. ein Profil für einen Nutzer).\n\n\n1 oder 1..1\nGenau eins\nExakt ein Objekt muss verknüpft sein\n\n\nn..m, z. B. 2..5\nBestimmte Spanne\nMindestens n und maximal m Objekte",
-    "crumbs": [
-      "03 OOP Klassendiagramm"
-    ]
-  },
-  {
-    "objectID": "03_OOP_Klassendiagramm.html#komposition-aggregation",
-    "href": "03_OOP_Klassendiagramm.html#komposition-aggregation",
-    "title": "OOP, Klassendiagramm",
-    "section": "Komposition, Aggregation",
-    "text": "Komposition, Aggregation\n\n\n\nQuelle: Kakashi-Madara, Wikimedia Commons\n\n\nRaum kann nicht ohne Gebäude existieren: starke Beziehung, Komposition\nStudent kann ohne Vorlesung existieren: lose Beziehung, Aggregation\nKardinalitäten beachten",
-    "crumbs": [
-      "03 OOP Klassendiagramm"
-    ]
-  },
-  {
-    "objectID": "03_OOP_Klassendiagramm.html#komposition-vs.-aggregation",
-    "href": "03_OOP_Klassendiagramm.html#komposition-vs.-aggregation",
-    "title": "OOP, Klassendiagramm",
-    "section": "Komposition vs. Aggregation",
-    "text": "Komposition vs. Aggregation\n\n\nAggregation\n\nlose Beziehung zwischen zwei Klassen\neine Klasse (das Ganze) enthält Sammlung oder Gruppe von Objekten einer anderen Klasse (die Teile)\nBeziehung zwischen dem Ganzen und den Teilen ist optional: das Ganze kann ohne die Teile existieren\n\n\nKomposition\n\nstarke Beziehung zwischen zwei Klassen\neine Klasse (das Ganze) besteht aus einer anderen Klasse (dem Teil)\nTeile können nur als Teil des Ganzen existieren und haben keine eigenständige Existenz\nWenn das Ganze zerstört wird, werden auch die Teile zerstört\n\n\n\nLernkarte AP2 2025 Nr. 132",
-    "crumbs": [
-      "03 OOP Klassendiagramm"
-    ]
-  },
-  {
-    "objectID": "03_OOP_Klassendiagramm.html#klassendiagramm-erläuterung",
-    "href": "03_OOP_Klassendiagramm.html#klassendiagramm-erläuterung",
-    "title": "OOP, Klassendiagramm",
-    "section": "Klassendiagramm: Erläuterung",
-    "text": "Klassendiagramm: Erläuterung\n\nDas Klassendiagramm zeigt Klassen, ihre Attribute und Methoden sowie Beziehungen zwischen Klassen.\n\nKlassen und Objekte: Welche Klassen gibt es und welche Objekte repräsentieren sie?\nAttribute und Operationen: Welche Eigenschaften und Verhaltensweisen haben die Klassen?\nBeziehungen: Wie sind die Klassen miteinander verknüpft (z. B. durch Assoziationen und Vererbungen)?\nSichtbarkeit: Welche Attribute und Operationen sind öffentlich, privat oder geschützt?\nKardinalität: Wie viele Instanzen einer Klasse können mit einer anderen in Beziehung stehen?\n\n\n\nLernkarten AP2 2025 Nr. 131",
-    "crumbs": [
-      "03 OOP Klassendiagramm"
-    ]
-  },
-  {
-    "objectID": "03_OOP_Klassendiagramm.html#section",
-    "href": "03_OOP_Klassendiagramm.html#section",
-    "title": "OOP, Klassendiagramm",
-    "section": "",
-    "text": "Viel Erfolg!",
-    "crumbs": [
-      "03 OOP Klassendiagramm"
-    ]
-  },
-  {
-    "objectID": "01_Willkommen_Struktur.html#willkommen-in-lf8",
-    "href": "01_Willkommen_Struktur.html#willkommen-in-lf8",
-    "title": "Willkommen in LF8!",
-    "section": "Willkommen in LF8!",
-    "text": "Willkommen in LF8!\nDaten systemübergreifend bereitstellen",
-    "crumbs": [
-      "01 Willkommen zu LF8 - Themen und Zeitplan"
-    ]
-  },
-  {
-    "objectID": "01_Willkommen_Struktur.html#willkommen-in-lf8-1",
-    "href": "01_Willkommen_Struktur.html#willkommen-in-lf8-1",
-    "title": "Willkommen in LF8!",
-    "section": "Willkommen in LF8!",
-    "text": "Willkommen in LF8!\nDaten systemübergreifend bereitstellen\nThemenübersicht\n\n\nAlgorithmen, Doctests\nGrundlagen der Objektorientierten Programmierung (OOP), Klassendiagramme\nDateiformate: CSV, JSON, XML\nREST-APIs\nNoSQL\nDatenbanken, Normalisierung\nSQL: konkrete Programmierung nicht AP1-relevant",
-    "crumbs": [
-      "01 Willkommen zu LF8 - Themen und Zeitplan"
-    ]
-  },
-  {
-    "objectID": "01_Willkommen_Struktur.html#zeitplan-und-noten",
-    "href": "01_Willkommen_Struktur.html#zeitplan-und-noten",
-    "title": "Willkommen in LF8!",
-    "section": "Zeitplan und Noten",
-    "text": "Zeitplan und Noten\n\nLF8 über das Schuljahr verteilt, parallel zu LF7\nKlassenarbeit am 3. November verschoben auf 10. November: Algorithmen, Grundlagen der OOP, CSV, XML, JSON\nKlassenarbeit am 29. Januar: Datenbank-Grundlagen, Entity-Relationship-Modell (ER-Modell)\nPraxisteil von LF8 bei Herrn Lötzsch",
-    "crumbs": [
-      "01 Willkommen zu LF8 - Themen und Zeitplan"
-    ]
-  },
-  {
-    "objectID": "01_Willkommen_Struktur.html#sus-vorträge",
-    "href": "01_Willkommen_Struktur.html#sus-vorträge",
-    "title": "Willkommen in LF8!",
-    "section": "SuS Vorträge",
-    "text": "SuS Vorträge\nca. 10 Minuten; Teamarbeit zu zweit möglich: dann tragen beide je einen Teil vor\n\nMontag, 07. September:\nEinführung in OOP: Was sind Klassen, was sind Objekte im Sinne der OOP?\nJustin, Sven\nMontag, 02. November:\n\nDas Dateiformat csv: Aufbau, Lesbarkeit; Was sind csv Injections? Fridolin\nDas Dateiformat XML: Aufbau, Lesbarkeit, Einsatz-Beispiele: Noah\nDas Dateiformat JSON: Aufbau, Lesbarkeit, Einsatz-Beispiele: Jason\n\nDienstag, 10. November (nach Klassenarbeit):\nEinführung in REST-APIs: Nutzen, Aufbau, Einsatz-Beispiele: Oli, Rudi\nMontag, 14. Dezember:\n\nEinführung in NoSQL-Datenbanken: Grundideen, Einsatz-Beispiele: Fabius, Tobi\nRelationale Datenbanken: Datenbank-Anomalien\nWelche Anomalien gibt es? Wie entstehen sie? Irka, Léon",
-    "crumbs": [
-      "01 Willkommen zu LF8 - Themen und Zeitplan"
-    ]
-  },
-  {
-    "objectID": "01_Willkommen_Struktur.html#zusatzaufgaben-für-fortgeschrittene",
-    "href": "01_Willkommen_Struktur.html#zusatzaufgaben-für-fortgeschrittene",
-    "title": "Willkommen in LF8!",
-    "section": "Zusatzaufgaben für Fortgeschrittene",
-    "text": "Zusatzaufgaben für Fortgeschrittene\n\nSortieralgorithmen: vertiefende Programmierung\n\nMerge Sort, Quick Sort oder Heap Sort implementieren\nSortieralgorithmen benchmarken: mit größeren Daten “füttern”, Zeitmessungen dokumentieren und darstellen\n\nDaten mit bestimmten Eigenschaften präparieren: z. B. fast sortierte Liste, “falsch herum” sortierte Liste, willkürlich unsortierte Liste etc.\nErgebnistabelle; Bonus: Sortier- oder Filteroptionen\nBonus: Grafischer Vergleich der Ergebnisse\nUI bauen, um Daten einzugeben oder gar nach Optionen zu simulieren",
-    "crumbs": [
-      "01 Willkommen zu LF8 - Themen und Zeitplan"
-    ]
-  },
-  {
-    "objectID": "01_Willkommen_Struktur.html#unterrichtsmaterial",
-    "href": "01_Willkommen_Struktur.html#unterrichtsmaterial",
-    "title": "Willkommen in LF8!",
-    "section": "Unterrichtsmaterial",
-    "text": "Unterrichtsmaterial\nNeben diesen Präsentationen gibt es noch:\n\nHedgedoc für gemeinsame Notizen zum Unterricht\nhttps://hedgedoc.c3d2.de/LF8a\nGitHub-Repo mit Python-Skripten\nhttps://github.com/fjodor/LF8_Python",
-    "crumbs": [
-      "01 Willkommen zu LF8 - Themen und Zeitplan"
-    ]
-  },
-  {
-    "objectID": "01_Willkommen_Struktur.html#section",
-    "href": "01_Willkommen_Struktur.html#section",
-    "title": "Willkommen in LF8!",
-    "section": "",
-    "text": "©torange.biz CC-BY 4.0\n\n\nViel Erfolg!",
-    "crumbs": [
-      "01 Willkommen zu LF8 - Themen und Zeitplan"
-    ]
-  },
-  {
-    "objectID": "02_Algorithmen.html#warum-sollen-systemintegratoren-programmieren",
-    "href": "02_Algorithmen.html#warum-sollen-systemintegratoren-programmieren",
-    "title": "Python und Algorithmen",
-    "section": "Warum sollen Systemintegratoren programmieren?",
-    "text": "Warum sollen Systemintegratoren programmieren?\nBeherrschung moderner IT-Infrastrukturen erfordert:\n\n\nAutomatisierung\nSkripting\nAPI-Verständnis\n\n\n\nWer Systeme baut, muss sie auch automatisieren, integrieren und analysieren können.",
-    "crumbs": [
-      "02 Algorithmen"
-    ]
-  },
-  {
-    "objectID": "02_Algorithmen.html#warum-sollen-sis-programmieren",
-    "href": "02_Algorithmen.html#warum-sollen-sis-programmieren",
-    "title": "Python und Algorithmen",
-    "section": "Warum sollen SIs programmieren?",
-    "text": "Warum sollen SIs programmieren?\n\n\nAutomatisierung von Routineaufgaben: Userverwaltung, Backups, Logrotation, Updates, Monitoring; ohne Skripte manuell, fehleranfällig, langsam\nSkripting für Betriebssysteme: PowerShell, Bash, Python sind Standard für Admins\nInfrastructure as Code: Ansible, Terraform, Cloud-Deployments basieren auf deklarativer oder prozeduraler “Programmierung”\nAPI-Verständnis: Moderne Systeme kommunizieren über REST-APIs\nFehleranalyse: Logs parsen, Daten filtern, Zusammenhänge erkennen\nAutomatisiertes Deployment: CI/CD-Pipelines, Container, Cloud-Umgebungen\nKonfigurationsmanagement: Tools wie Puppet, Chef, Ansible nutzen YAML, Python, DSLs\nNetzwerkautomatisierung: Switch-Konfigurationen, Firewall-Regeln, VLAN-Rollouts: heute oft automatisiert statt manuell\nSicherheitsaufgaben: Schwachstellenscans, Log-Korrelation, Incident-Response: Skripte\nCloud-Kompetenz: AWS, Azure, GCP: alles API- und Code-getrieben\nDevOps-Kultur verlangt, dass Admins und Entwickler gemeinsam arbeiten\nPrüfungsrelevanz: AP1 / AP2 enthalten regelmäßig Skript- und Automatisierungsaufgaben",
-    "crumbs": [
-      "02 Algorithmen"
-    ]
-  },
-  {
-    "objectID": "02_Algorithmen.html#python-for-schleifen",
-    "href": "02_Algorithmen.html#python-for-schleifen",
-    "title": "Python und Algorithmen",
-    "section": "Python: for-Schleifen",
-    "text": "Python: for-Schleifen\nEine for‑Schleife wiederholt Anweisungen für jedes Element in einer Sequenz.\nfor i in range(5):\n    print(\"Durchlauf:\", i)\n\nDurchlauf: 0\nDurchlauf: 1\nDurchlauf: 2\nDurchlauf: 3\nDurchlauf: 4",
-    "crumbs": [
-      "02 Algorithmen"
-    ]
-  },
-  {
-    "objectID": "02_Algorithmen.html#python-range-verstehen",
-    "href": "02_Algorithmen.html#python-range-verstehen",
-    "title": "Python und Algorithmen",
-    "section": "Python: range() verstehen",
-    "text": "Python: range() verstehen\nrange() liefert eine Folge von Zahlen.\n\n\nrange(5)\nrange(2, 6)\nrange(0, 10, 2)\n\n0,1,2,3,4\n2,3,4,5\n0,2,4,6,8",
-    "crumbs": [
-      "02 Algorithmen"
-    ]
-  },
-  {
-    "objectID": "02_Algorithmen.html#python-tutorial",
-    "href": "02_Algorithmen.html#python-tutorial",
-    "title": "Python und Algorithmen",
-    "section": "Python Tutorial",
-    "text": "Python Tutorial\n\n\nPython Tutorial von J. Lötzsch:\nhttps://johannesloetzsch.github.io/python-tutorial/index.html\n\nOnline Python:\nhttps://www.online-python.com/",
-    "crumbs": [
-      "02 Algorithmen"
-    ]
-  },
-  {
-    "objectID": "02_Algorithmen.html#sortieralgorithmen-bubble-sort",
-    "href": "02_Algorithmen.html#sortieralgorithmen-bubble-sort",
-    "title": "Python und Algorithmen",
-    "section": "Sortieralgorithmen: Bubble Sort",
-    "text": "Sortieralgorithmen: Bubble Sort\n\nVergleicht wiederholt benachbarte Elemente und vertauscht sie, wenn sie sich in der falschen Reihenfolge befinden\nGrößte Elemente “wandern” pro Durchlauf nach rechts (wie Blasen nach oben)\nWird wiederholt, bis keine Vertauschungen mehr nötig sind\nVorteil: relativ einfach zu verstehen\nNachteil: ineffizient bei großen Datenmengen\nLaufzeit: O(n²)",
-    "crumbs": [
-      "02 Algorithmen"
-    ]
-  },
-  {
-    "objectID": "02_Algorithmen.html#was-bedeutet-on²",
-    "href": "02_Algorithmen.html#was-bedeutet-on²",
-    "title": "Python und Algorithmen",
-    "section": "Was bedeutet O(n²)?",
-    "text": "Was bedeutet O(n²)?\n\nAussprache: „O von n Quadrat“\nO steht für „Order of“ → beschreibt die Größenordnung des Wachstums\nn ist die Eingabegröße (z. B. Anzahl der Listenelemente)\nQuadratisches Wachstum: Verdoppelt man n, vervierfacht sich die Laufzeit\nTypisch bei Algorithmen mit verschachtelten Schleifen",
-    "crumbs": [
-      "02 Algorithmen"
-    ]
-  },
-  {
-    "objectID": "02_Algorithmen.html#bubble-sort-ablauf",
-    "href": "02_Algorithmen.html#bubble-sort-ablauf",
-    "title": "Python und Algorithmen",
-    "section": "Bubble Sort: Ablauf",
-    "text": "Bubble Sort: Ablauf",
-    "crumbs": [
-      "02 Algorithmen"
-    ]
-  },
-  {
-    "objectID": "02_Algorithmen.html#python-doctests",
-    "href": "02_Algorithmen.html#python-doctests",
-    "title": "Python und Algorithmen",
-    "section": "Python: doctests",
-    "text": "Python: doctests\nDoctests sind eingebettete Tests in Docstrings, die wie interaktive Python‑Beispiele aussehen (&gt;&gt;&gt;).\nZweck:\n\nDokumentation und Test in einem Schritt\nZeigen, wie eine Funktion benutzt wird\nPrüfen automatisch, ob die Beispiele noch stimmen\n\nDokumentation: https://docs.python.org/3/library/doctest.html",
-    "crumbs": [
-      "02 Algorithmen"
-    ]
-  },
-  {
-    "objectID": "02_Algorithmen.html#python-doctests-1",
-    "href": "02_Algorithmen.html#python-doctests-1",
-    "title": "Python und Algorithmen",
-    "section": "Python: doctests",
-    "text": "Python: doctests\nBeispiel:\ndef add(a, b):\n    \"\"\"\n    Add two numbers.\n\n    &gt;&gt;&gt; add(2, 3)\n    5\n    \"\"\"\n    return a + b",
-    "crumbs": [
-      "02 Algorithmen"
-    ]
-  },
-  {
-    "objectID": "02_Algorithmen.html#sortieralgorithmen-selection-sort",
-    "href": "02_Algorithmen.html#sortieralgorithmen-selection-sort",
-    "title": "Python und Algorithmen",
-    "section": "Sortieralgorithmen: Selection Sort",
-    "text": "Sortieralgorithmen: Selection Sort\n\nSucht im unsortierten Teil das kleinste (oder größte) Element\nTauscht es an die aktuelle Position\nVerschiebt die Grenze zwischen sortiertem und unsortiertem Bereich Schritt für Schritt\nWenige Vertauschungen, aber viele Vergleiche\nLaufzeit: O(n²)",
-    "crumbs": [
-      "02 Algorithmen"
-    ]
-  },
-  {
-    "objectID": "02_Algorithmen.html#selection-sort-ablauf",
-    "href": "02_Algorithmen.html#selection-sort-ablauf",
-    "title": "Python und Algorithmen",
-    "section": "Selection Sort: Ablauf",
-    "text": "Selection Sort: Ablauf",
-    "crumbs": [
-      "02 Algorithmen"
-    ]
-  },
-  {
-    "objectID": "02_Algorithmen.html#sortieralgorithmen-insertion-sort",
-    "href": "02_Algorithmen.html#sortieralgorithmen-insertion-sort",
-    "title": "Python und Algorithmen",
-    "section": "Sortieralgorithmen: Insertion Sort",
-    "text": "Sortieralgorithmen: Insertion Sort\n\nBaut die sortierte Liste schrittweise auf\nNimmt das nächste Element und fügt es an der richtigen Stelle im bereits sortierten Teil ein\nGut für kleine oder fast sortierte Listen\nIntuitiv (ähnlich wie Kartensortieren in der Hand)\nLaufzeit: O(n²), aber sehr schnell für fast sortierte Daten",
-    "crumbs": [
-      "02 Algorithmen"
-    ]
-  },
-  {
-    "objectID": "02_Algorithmen.html#insertion-sort-ablauf",
-    "href": "02_Algorithmen.html#insertion-sort-ablauf",
-    "title": "Python und Algorithmen",
-    "section": "Insertion Sort: Ablauf",
-    "text": "Insertion Sort: Ablauf",
-    "crumbs": [
-      "02 Algorithmen"
-    ]
-  },
-  {
-    "objectID": "02_Algorithmen.html#sortieralgorithmen-merge-sort",
-    "href": "02_Algorithmen.html#sortieralgorithmen-merge-sort",
-    "title": "Python und Algorithmen",
-    "section": "Sortieralgorithmen: Merge Sort",
-    "text": "Sortieralgorithmen: Merge Sort\n\nTeilt die Liste rekursiv in immer kleinere Hälften\nSortiert die Teilstücke und führt sie geordnet wieder zusammen („merge“)\nNutzt das Prinzip Divide and Conquer (“Teile und herrsche”)\nSehr effizient, auch bei großen Datenmengen\nLaufzeit: O(n log n)\nStabil und gut parallelisierbar",
-    "crumbs": [
-      "02 Algorithmen"
-    ]
-  },
-  {
-    "objectID": "02_Algorithmen.html#merge-sort-vs.-bubble-selection-insertion-sort",
-    "href": "02_Algorithmen.html#merge-sort-vs.-bubble-selection-insertion-sort",
-    "title": "Python und Algorithmen",
-    "section": "Merge Sort vs. Bubble / Selection / Insertion Sort",
-    "text": "Merge Sort vs. Bubble / Selection / Insertion Sort\n\nDeutlich schneller: O(n log n) statt O(n²)\nKomplexer zu implementieren  (Rekursion + Zusammenführen)\nBenötigt zusätzlichen Speicher zum Mergen\nFür große Datenmengen klar überlegen\nWährend die einfachen Sortierverfahren oft verschachtelte Schleifen nutzen, arbeitet Merge Sort mit Teilen und Zusammenfügen",
-    "crumbs": [
-      "02 Algorithmen"
-    ]
-  },
-  {
-    "objectID": "02_Algorithmen.html#sortieralgorithmen-quick-sort",
-    "href": "02_Algorithmen.html#sortieralgorithmen-quick-sort",
-    "title": "Python und Algorithmen",
-    "section": "Sortieralgorithmen: Quick Sort",
-    "text": "Sortieralgorithmen: Quick Sort\n\n\nTeile-und-Herrsche-Algorithmus: zerlegt Problem in kleinere Teilprobleme -&gt; Rekursion!\nWählt ein Element als Pivot aus (z. B. erstes, letztes oder mittleres)\nPartitionierung\n\nAlle Elemente kleiner als Pivot nach links, E. größer als P. nach rechts\nPivot wird an seiner endgültigen Position platziert\n\nLaufzeiten:\n\nGünstiger Fall: O(n log n)\nUngünstiger Fall: max. O(𝑛²) (z. B. wenn Pivot ungünstig gewählt wird)\n\nGeringer Speicherbedarf: meist wird im Array (in place) umsortiert\nNicht stabil: relative Reihenfolge gleicher Elemente kann sich ändern!",
-    "crumbs": [
-      "02 Algorithmen"
-    ]
-  },
-  {
-    "objectID": "02_Algorithmen.html#on-log-n-vs.-on²",
-    "href": "02_Algorithmen.html#on-log-n-vs.-on²",
-    "title": "Python und Algorithmen",
-    "section": "O(n log n) vs. O(n²)",
-    "text": "O(n log n) vs. O(n²)\n\n\n\nn (Länge Liste)\nn log2(n) (ungefähr)\nn²\n\n\n\n\n10\n33\n100\n\n\n100\n664\n10 000\n\n\n1 000\n9 966\n1 000 000\n\n\n10 000\n132 877\n100 000 000\n\n\n1 000 000\n19 931 568\n1 000 000 000 000",
-    "crumbs": [
-      "02 Algorithmen"
-    ]
-  },
-  {
-    "objectID": "02_Algorithmen.html#section",
-    "href": "02_Algorithmen.html#section",
-    "title": "Python und Algorithmen",
-    "section": "",
-    "text": "©torange.biz CC-BY 4.0\n\n\nViel Erfolg!",
-    "crumbs": [
-      "02 Algorithmen"
-    ]
-  },
-  {
-    "objectID": "04_Dateiformate.html#ziele",
-    "href": "04_Dateiformate.html#ziele",
-    "title": "Dateiformate",
-    "section": "Ziele",
-    "text": "Ziele\n\nCSV, JSON, XML\n\nDateiformate erkennen und unterscheiden\nAnwendungsbereiche kennen\nGültige und fehlerhafte Notationen erkennen",
-    "crumbs": [
-      "04 Dateiformate (CSV, JSON, XML)"
-    ]
-  },
-  {
-    "objectID": "04_Dateiformate.html#csv-grundlagen",
-    "href": "04_Dateiformate.html#csv-grundlagen",
-    "title": "Dateiformate",
-    "section": "CSV: Grundlagen",
-    "text": "CSV: Grundlagen\n\n\nCSV = Comma-Separated Values\nTextbasiertes Format zur Speicherung tabellarischer Daten\nJede Zeile entspricht einem Datensatz\nWerte innerhalb einer Zeile werden durch ein Trennzeichen (Separator) getrennt\nVon fast allen Datenbank-, Tabellenkalkulations- und Statistikprogrammen unterstützt\n\n\nBeispiel\nID,Name,Ort\n1,Müller,Dresden\n2,Schmidt,Leipzig\n3,Meier,Chemnitz",
-    "crumbs": [
-      "04 Dateiformate (CSV, JSON, XML)"
-    ]
-  },
-  {
-    "objectID": "04_Dateiformate.html#csv-separatoren",
-    "href": "04_Dateiformate.html#csv-separatoren",
-    "title": "Dateiformate",
-    "section": "csv: Separatoren",
-    "text": "csv: Separatoren\n\n\n\n\nDeutschland / Europa häufig:\nID;Name;Ort\n1;Müller;Dresden\n\nInternational häufig:\nID,Name,Ort\n1,Müller,Dresden\n\n\nWarum unterschiedliche Separatoren?\n\nDeutschsprachige Excel-Versionen verwenden oft das Semikolon (;)\nIn manchen Ländern ist das Komma (,) Dezimaltrennzeichen (10,5); in anderen der Punkt (10.5)\nDas eigentliche Trennzeichen muss beim Import bekannt sein",
-    "crumbs": [
-      "04 Dateiformate (CSV, JSON, XML)"
-    ]
-  },
-  {
-    "objectID": "04_Dateiformate.html#csv-zeichencodierung",
-    "href": "04_Dateiformate.html#csv-zeichencodierung",
-    "title": "Dateiformate",
-    "section": "csv: Zeichencodierung",
-    "text": "csv: Zeichencodierung\n\n\nUTF-8\n\nheute Standard\nenthält fast alle Schriftzeichen der Welt\nhohe Kompatibilität\n\nVeraltete Codierungsstandards: ISO-8859-1; Windows-1252\nCodierung wie “Legende”: Welcher Buchstabe gehört zu welchem Zahlenwert?\nFalsche Codierung führt zu Problemen:\nMüller  →  MÃ¼ller",
-    "crumbs": [
-      "04 Dateiformate (CSV, JSON, XML)"
-    ]
-  },
-  {
-    "objectID": "04_Dateiformate.html#csv-einsatzbereiche",
-    "href": "04_Dateiformate.html#csv-einsatzbereiche",
-    "title": "Dateiformate",
-    "section": "csv: Einsatzbereiche",
-    "text": "csv: Einsatzbereiche\n\n\nDatenimport -und -export\nDatenaustausch zwischen Anwendungen\nBereitstellung offener Daten (Open Data)\n\nNachteile\n\nHoher Speicherbedarf im Vergleich zu anderen Dateiformaten zur Datenverarbeitung (z. B. in Python oder R)\nZeilenbasiert: Beim Laden großer Datenmengen kann man nicht nur bestimmte Spalten auswählen",
-    "crumbs": [
-      "04 Dateiformate (CSV, JSON, XML)"
-    ]
-  },
-  {
-    "objectID": "04_Dateiformate.html#csv-injection",
-    "href": "04_Dateiformate.html#csv-injection",
-    "title": "Dateiformate",
-    "section": "csv Injection",
-    "text": "csv Injection\n\n\n\n\n\n\n\n\n\nProblem: Tabellenkalkulationsprogramme können CSV-Inhalte als Formeln interpretieren.\n\n\n\n\n\nBeispiele: Ein Angreifer trägt folgenden Wert ein:\n\n=HYPERLINK(\"http://angreifer.de\")\n=cmd|' /C calc'!A0 (“führe folgenden Befehl aus, beende dann Eingabeaufforderung; starte Windows-Taschenrechner”)",
-    "crumbs": [
-      "04 Dateiformate (CSV, JSON, XML)"
-    ]
-  },
-  {
-    "objectID": "04_Dateiformate.html#csv-injection-schutz",
-    "href": "04_Dateiformate.html#csv-injection-schutz",
-    "title": "Dateiformate",
-    "section": "csv Injection: Schutz",
-    "text": "csv Injection: Schutz\n\n\nGefährliche Präfixe\n\n=\n+\n-\n@\n\n\nSchutzmaßnahmen\n\nPotenziell gefährliche Werte maskieren\nFührendes Apostroph ergänzen: '=SUM(A1:A10)\nCSV-Dateien aus unbekannten Quellen mit Vorsichert öffnen\nImportfunktionen nutzen statt Direktöffnen",
-    "crumbs": [
-      "04 Dateiformate (CSV, JSON, XML)"
-    ]
-  },
-  {
-    "objectID": "04_Dateiformate.html#json-datentypen",
-    "href": "04_Dateiformate.html#json-datentypen",
-    "title": "Dateiformate",
-    "section": "JSON: Datentypen",
-    "text": "JSON: Datentypen\n\n6 Datentypen in JSON:\n\n\n\nDatentyp\nBeispiel\n\n\n\n\nString\n\"Hallo Welt\"\n\n\nNumber\n42 oder 3.14\n\n\nBoolean\ntrue oder false\n\n\nNull\nnull\n\n\nObject\n{\"key\": \"value\" }\n\n\nArray\n[1, 2, 3]\n\n\n\nDetails siehe RFC 8259\n\n\nQuelle: https://itgrundlagen.com/14-interaktive-tools/03-entwickler-tools/json-formatter-validator.html",
-    "crumbs": [
-      "04 Dateiformate (CSV, JSON, XML)"
-    ]
-  },
-  {
-    "objectID": "04_Dateiformate.html#json-anwendung",
-    "href": "04_Dateiformate.html#json-anwendung",
-    "title": "Dateiformate",
-    "section": "JSON: Anwendung",
-    "text": "JSON: Anwendung\n\n\nREST-APIs: Standardformat für Datenaustausch im Web\nKonfigurationsdateien: package.json, tsconfig.json\nNoSQL-Datenbanken: MongoDB, CouchDB speichern JSON\nLogs: Strukturierte Log-Ausgabe\nFrontend-Backend-Kommunikation: Fetch, AJAX, WebSockets\nJWT Tokens: Payload ist Base64-codiertes JSON\n\n\n\nQuelle: https://itgrundlagen.com/14-interaktive-tools/03-entwickler-tools/json-formatter-validator.html",
-    "crumbs": [
-      "04 Dateiformate (CSV, JSON, XML)"
-    ]
-  },
-  {
-    "objectID": "04_Dateiformate.html#json-einfaches-beispiel",
-    "href": "04_Dateiformate.html#json-einfaches-beispiel",
-    "title": "Dateiformate",
-    "section": "JSON: Einfaches Beispiel",
-    "text": "JSON: Einfaches Beispiel\n{\n  \"vorname\": \"Max\",\n  \"nachname\": \"Mustermann\",\n  \"alter\": 30,\n  \"aktiv\": true,\n  \"stadt\": \"Berlin\"\n}",
-    "crumbs": [
-      "04 Dateiformate (CSV, JSON, XML)"
-    ]
-  },
-  {
-    "objectID": "04_Dateiformate.html#json-verschachtelung",
-    "href": "04_Dateiformate.html#json-verschachtelung",
-    "title": "Dateiformate",
-    "section": "JSON: Verschachtelung",
-    "text": "JSON: Verschachtelung\n{\n  \"mitarbeiterId\": \"E123\",\n  \"name\": \"Anna Schmidt\",\n  \"position\": \"Softwareentwicklerin\",\n  \"adresse\": {\n    \"strasse\": \"Hauptstraße 42\",\n    \"plz\": \"10115\",\n    \"stadt\": \"Berlin\"\n  },\n  \"kontakt\": {\n    \"email\": \"anna.schmidt@example.com\",\n    \"telefon\": \"+49 30 123456\"\n  }\n}",
-    "crumbs": [
-      "04 Dateiformate (CSV, JSON, XML)"
-    ]
-  },
-  {
-    "objectID": "04_Dateiformate.html#json-mit-arrays",
-    "href": "04_Dateiformate.html#json-mit-arrays",
-    "title": "Dateiformate",
-    "section": "JSON mit Arrays",
-    "text": "JSON mit Arrays\n\n{\n  \"name\": \"Maria\",\n  \"hobbys\": [\n    \"lesen\",\n    \"fotografieren\",\n    \"wandern\"\n  ],\n  \"bestellungen\": [\n    {\n      \"bestellungsId\": 101,\n      \"betrag\": 45.99,\n      \"bezahlt\": true\n    },\n    {\n      \"bestellungsId\": 102,\n      \"betrag\": 12.50,\n      \"bezahlt\": false\n    }\n  ]\n}",
-    "crumbs": [
-      "04 Dateiformate (CSV, JSON, XML)"
-    ]
-  },
-  {
-    "objectID": "04_Dateiformate.html#json-vs.-javascript-objekt",
-    "href": "04_Dateiformate.html#json-vs.-javascript-objekt",
-    "title": "Dateiformate",
-    "section": "JSON vs. JavaScript-Objekt",
-    "text": "JSON vs. JavaScript-Objekt\n\n\n\n\n\n\n\n\n\nKriterium\nJSON\nJavaScript-Objekt (JS)\n\n\n\n\nKeys: doppelte Anführungszeichen\nerforderlich\nnicht erforderlich\n\n\nTrailing Comma\nverboten\nerlaubt\n\n\nKommentare\nverboten\nerlaubt\n\n\nWerte\nnur 6 Typen\nauch undefined, NaN, Funktionen\n\n\nPrototyp\nkeiner\nEigenschaften und Methoden können von Prototyp geerbt werden\n\n\n\n\n\nQuelle: https://itgrundlagen.com/14-interaktive-tools/03-entwickler-tools/json-formatter-validator.html",
-    "crumbs": [
-      "04 Dateiformate (CSV, JSON, XML)"
-    ]
-  },
-  {
-    "objectID": "04_Dateiformate.html#json-häufige-fehler",
-    "href": "04_Dateiformate.html#json-häufige-fehler",
-    "title": "Dateiformate",
-    "section": "JSON: Häufige Fehler",
-    "text": "JSON: Häufige Fehler\n\n\n\n\nFehler\nBeispiel\n\n\n\n\nTrailing Comma\n{\"a\":1,}\n\n\nSingle Quotes\n{'a':'b'}\n\n\nUnquoted Keys\n{a:1}\n\n\nKommentare\n// comment\n\n\nUndefined\nundefined\n\n\nNaN / Infinity\nNaN\n\n\n\n\n\nQuelle: https://itgrundlagen.com/14-interaktive-tools/03-entwickler-tools/json-formatter-validator.html",
-    "crumbs": [
-      "04 Dateiformate (CSV, JSON, XML)"
-    ]
-  },
-  {
-    "objectID": "04_Dateiformate.html#json-verschachtelung-1",
-    "href": "04_Dateiformate.html#json-verschachtelung-1",
-    "title": "Dateiformate",
-    "section": "JSON: Verschachtelung",
-    "text": "JSON: Verschachtelung\n\nJSON kann beliebig verschachtelt werden:\n\n\n\nVerschachtelungs-Typ\nBeispiel\n\n\n\n\nObjekte in Objekten\n{\"user\": {\"name\": \"Max\"}}\n\n\nArrays in Objekten\n{\"tags\": [\"a\", \"b\"]}\n\n\nArrays von Objekten\n[{\"id\": 1}, {\"id\": 2}]\n\n\nBeliebig tief\ntheoretisch unbegrenzt\n\n\n\n\n\nQuelle: https://itgrundlagen.com/14-interaktive-tools/03-entwickler-tools/json-formatter-validator.html",
-    "crumbs": [
-      "04 Dateiformate (CSV, JSON, XML)"
-    ]
-  },
-  {
-    "objectID": "04_Dateiformate.html#json-best-practices",
-    "href": "04_Dateiformate.html#json-best-practices",
-    "title": "Dateiformate",
-    "section": "JSON: Best Practices",
-    "text": "JSON: Best Practices\n\nSo schreibst Du gutes JSON:\n\nDoppelte Anführungszeichen für Strings und Keys\n2 oder 4 Spaces für Einrückung\nKeine Kommentare (nicht erlaubt in JSON)\nUTF-8 als Standard-Encoding\nKonsistente Benennung: camelCase oder snake_case\nkeine trailing commas\n\n\n\nQuelle: https://itgrundlagen.com/14-interaktive-tools/03-entwickler-tools/json-formatter-validator.html",
-    "crumbs": [
-      "04 Dateiformate (CSV, JSON, XML)"
-    ]
-  },
-  {
-    "objectID": "04_Dateiformate.html#xml-grundbausteine",
-    "href": "04_Dateiformate.html#xml-grundbausteine",
-    "title": "Dateiformate",
-    "section": "XML: Grundbausteine",
-    "text": "XML: Grundbausteine\n\n\n\n\nBaustein\nBeispiel\n\n\n\n\nProzessanweisung\n&lt;?xml version=\"1.0\"?&gt;\n\n\nElemente\n&lt;name&gt;Wert&lt;/name&gt;\n\n\nAttribute\n&lt;item id=\"1\"&gt;\n\n\nText\nInhalt zwischen Tags\n\n\nKommentare\n&lt;!-- ... --&gt;\n\n\nCDATA\n&lt;![CDATA[...]]&gt;\n\n\n\n\nCDATA = Character Data, speichert Text ungefiltert,  d. h. ohne dass XML-Sonderzeichen interpretiert werden\n\n\n\nQuelle: https://itgrundlagen.com/14-interaktive-tools/03-entwickler-tools/xml-formatter-validator.html",
-    "crumbs": [
-      "04 Dateiformate (CSV, JSON, XML)"
-    ]
-  },
-  {
-    "objectID": "04_Dateiformate.html#xml-dtd",
-    "href": "04_Dateiformate.html#xml-dtd",
-    "title": "Dateiformate",
-    "section": "XML: DTD",
-    "text": "XML: DTD\n\nWozu dient die DTD (Dokumenttyp-Definition) bei der Verwendung von XML-Dateien?\n\nDokumenttyp-Definition (DTD): Möglichkeit, Struktur und Inhalt von XML-Dokumenten zu definieren\nLegt Regeln und Beschränkungen für Elemente, Attribute und deren Beziehungen in einem XML-Dokument fest\nStellt eine formale Beschreibung bereit, die es ermöglicht, die Gültigkeit und Konformität eines XML-Dokuments zu überprüfen\n\n\n\nLernkarte AP2 2025 Nr. 124",
-    "crumbs": [
-      "04 Dateiformate (CSV, JSON, XML)"
-    ]
-  },
-  {
-    "objectID": "04_Dateiformate.html#xml-well-formed-vs.-valid",
-    "href": "04_Dateiformate.html#xml-well-formed-vs.-valid",
-    "title": "Dateiformate",
-    "section": "XML: well-formed vs. valid",
-    "text": "XML: well-formed vs. valid\n\nWas sind die Unterschiede zwischen einer well-formed und einer valid XML-Datei?\n\n\nWell-formed\n\nEine well-formed XML-Datei erfüllt die syntaktischen Regeln des XML-Formats\nfolgt den XML-Konventionen: korrektes Verschachteln von Elementen, Verwendung von Tags und Attributen gemäß XML-Spezifikation\nkann von einem XML-Parser gelesen werden, ohne dass Syntaxfehler auftreten\n\n\nValid\n\nEine valid XML-Datei erfüllt nicht nur die syntaktischen Anforderungen, sondern entspricht auch den Regeln und Einschränkungen einer definierten Dokumenttyp-Definition (DTD) oder eines XML-Schemas\nwird auf Konformität mit den in der DTD oder im XML-Schema festgelegten Regeln überprüft\n\n\n\n\nLernkarte AP2 2025 Nr. 125",
-    "crumbs": [
-      "04 Dateiformate (CSV, JSON, XML)"
-    ]
-  },
-  {
-    "objectID": "04_Dateiformate.html#xml-vs.-csv",
-    "href": "04_Dateiformate.html#xml-vs.-csv",
-    "title": "Dateiformate",
-    "section": "XML vs. CSV",
-    "text": "XML vs. CSV\n\nCSV (Comma-Separated Values) und XML (eXtensible Markup Language) sind verschiedene Dateiformate, die zur Speicherung und Übertragung von strukturierten Daten verwendet werden.\n\n\nCSV\n\nTextbasiertes Format, bei dem Daten in Tabellenform organisiert sind\nJede Zeile repräsentiert einen Datensatz\ndie einzelnen Werte innerhalb einer Zeile sind durch Trennzeichen getrennt\nCSV enthält normalerweise keine Strukturinformationen oder Hierarchie\n\n\nXML\n\nMarkup-Sprache, die eine hierarchische Struktur verwendet\nDaten werden in Tags eingebettet und können hierarchisch verschachtelt werden, um komplexe Hierarchien darzustellen\n\n\n\n\nLernkarte AP2 2025 Nr. 123",
-    "crumbs": [
-      "04 Dateiformate (CSV, JSON, XML)"
-    ]
-  },
-  {
-    "objectID": "04_Dateiformate.html#xml-häufige-fehler",
-    "href": "04_Dateiformate.html#xml-häufige-fehler",
-    "title": "Dateiformate",
-    "section": "XML: Häufige Fehler",
-    "text": "XML: Häufige Fehler\n\n\n\n\n\n\n\n\nFehler\nBeispiel\n\n\n\n\nUnclosed Tags\n&lt;name&gt;Max\n\n\nWrong Nesting\n&lt;a&gt;&lt;b&gt;&lt;/a&gt;&lt;/b&gt;\n\n\nCase Sensitivity\n&lt;Name&gt;&lt;/name&gt;\n\n\nSpecial Chars\n& unescaped\n\n\nMultiple Roots\nZwei Root-Elemente  Beispiel: &lt;kunde&gt; ... &lt;/kunde&gt;  &lt;bestellung&gt; ... &lt;/bestellung&gt;\n\n\nUnquoted Attrs\n&lt;item id=1&gt;\n\n\n\n\n\nQuelle: https://itgrundlagen.com/14-interaktive-tools/03-entwickler-tools/xml-formatter-validator.html",
-    "crumbs": [
-      "04 Dateiformate (CSV, JSON, XML)"
-    ]
-  },
-  {
-    "objectID": "04_Dateiformate.html#xml-vs.-json",
-    "href": "04_Dateiformate.html#xml-vs.-json",
-    "title": "Dateiformate",
-    "section": "XML vs. JSON",
-    "text": "XML vs. JSON\n\n\nXML\n\nXML bevorzugen bei: SOAP, Dokumenten-Formaten, XSLT, Namespaces, Attributen, Schemas (XSD)\nXML-Vorteile: Attribute, Kommentare, Mixed Content, Namespaces, XPath / XSLT\noft besser für Enterprise / SOAP\n\n\nJSON\n\nJSON bevorzugen bei: REST-APIs, Konfigurationen, moderne Web-Apps, NoSQL-Datenbanken\nJSON-Vorteile: kompakter, schneller zu parsen, native Datentypen\noft besser geeignet für neue Projekte\n\n\n\nQuelle: https://itgrundlagen.com/14-interaktive-tools/03-entwickler-tools/xml-formatter-validator.html",
-    "crumbs": [
-      "04 Dateiformate (CSV, JSON, XML)"
-    ]
-  },
-  {
-    "objectID": "04_Dateiformate.html#xml-xsd-xpath-xslt",
-    "href": "04_Dateiformate.html#xml-xsd-xpath-xslt",
-    "title": "Dateiformate",
-    "section": "XML: XSD, XPath, XSLT",
-    "text": "XML: XSD, XPath, XSLT\n\n\nXSD: XML Schema Definition, moderner Nachfolger von  DTD - Document Type Definition\n\nbeschreibt und validiert XML-Dateien\nkann im Gegensatz zu DTD Datentypen und Wertebereiche prüfen\nBeispiel: Mit XSD kann man festlegen, dass alter eine Ganzzahl zwischen 0 und 150 sein muss\nDTD kann nur festlegen, dass das Element alter vorhanden ist und Text enthält\n\nXPath: findet Elemente in XML\nXSLT: transformiert XML in andere Formate",
-    "crumbs": [
-      "04 Dateiformate (CSV, JSON, XML)"
-    ]
-  },
-  {
-    "objectID": "04_Dateiformate.html#xsd-beispiel",
-    "href": "04_Dateiformate.html#xsd-beispiel",
-    "title": "Dateiformate",
-    "section": "XSD: Beispiel",
-    "text": "XSD: Beispiel\n\n\nXSD-Schema\n&lt;?xml version=\"1.0\"?&gt;\n&lt;xs:schema xmlns:xs=\"http://www.w3.org/2001/XMLSchema\"&gt;\n &lt;xs:element name=\"note\"&gt;\n  &lt;xs:complexType&gt;\n   &lt;xs:sequence&gt;\n    &lt;xs:element name=\"to\" type=\"xs:string\"/&gt;\n    &lt;xs:element name=\"from\" type=\"xs:string\"/&gt;\n    &lt;xs:element name=\"heading\" type=\"xs:string\"/&gt;\n    &lt;xs:element name=\"body\" type=\"xs:string\"/&gt;\n   &lt;/xs:sequence&gt;\n  &lt;/xs:complexType&gt;\n &lt;/xs:element&gt;\n&lt;/xs:schema&gt;\n\nPassendes XML\n&lt;?xml version=\"1.0\"?&gt;\n&lt;note&gt;\n &lt;to&gt;Max&lt;/to&gt;\n &lt;from&gt;Lisa&lt;/from&gt;\n &lt;heading&gt;Erinnerung&lt;/heading&gt;\n &lt;body&gt;Treffen um 10 Uhr&lt;/body&gt;\n&lt;/note&gt;",
-    "crumbs": [
-      "04 Dateiformate (CSV, JSON, XML)"
-    ]
-  },
-  {
-    "objectID": "04_Dateiformate.html#section",
-    "href": "04_Dateiformate.html#section",
-    "title": "Dateiformate",
-    "section": "",
-    "text": "©torange.biz CC-BY 4.0\n\n\nViel Erfolg!",
-    "crumbs": [
-      "04 Dateiformate (CSV, JSON, XML)"
     ]
   },
   {
