@@ -2,7 +2,7 @@
 title: "Datenbanken"
 title-slide-attributes:
   data-background-color: "#D7E6F4"
-subtitle: "SQL, ER-Modell"
+subtitle: " "
 format:
   revealjs:
     theme: simple
@@ -250,7 +250,7 @@ Lernkarte AP2 2025 Nr. 111
 :::
 
 
-## DBs: Anomalien und Redundanzen
+## Datenbank-Anomalien
 
 :::: {.fragment style="font-size: 1.7rem"}
 
@@ -641,7 +641,6 @@ Lernkarten AP2 2025 Nr. 112
 :::
 
 
-a
 ## DB: Stored Procedure
 
 :::: {.incremental style="font-size: 1.7rem"}
