@@ -54,6 +54,22 @@ Lernkarte AP2 2025 Nr. 98
 :::
 
 
+## Nicht-relationale DB-Typen
+
+:::: {style="font-size: 1.6rem"}
+
+Datenbanktyp | Grundidee |Typische Stärke
+:---|:----------|:---------
+Dokumenten-orientiert | Speichert Daten als Dokumente (z. B. JSON-Dokumente mit Feldern und Werten). | Flexible Datenstrukturen ohne festes Schema.
+Schlüssel-Wert | Jeder Wert wird über einen eindeutigen Schlüssel gefunden. | Sehr schnelle Zugriffe auf einzelne Datensätze.
+Graph | Speichert Objekte und deren Beziehungen als Netzwerk aus Knoten und Kanten. | Analyse von Verbindungen und Beziehungen.
+Zeitreihe | Speichert Messwerte oder Ereignisse zusammen mit einem Zeitstempel. | Verarbeitung großer Mengen zeitabhängiger Daten.
+Spalten-orientiert | Speichert Daten spaltenweise statt zeilenweise. | Schnelle Auswertungen großer Datenmengen.
+Relational | Speichert Daten in Tabellen mit Zeilen und Spalten sowie definierten Beziehungen. | Hohe Datenkonsistenz und strukturierte Abfragen.
+
+::::
+
+
 ## Relationale vs. NoSQL-Datenbanken
 
 ::: {style="font-size: 1.8rem"}
