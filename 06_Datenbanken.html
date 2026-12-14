@@ -1077,9 +1077,9 @@ display:block!important;
 <td style="text-align: left;">Schnelle Auswertungen großer Datenmengen.</td>
 </tr>
 <tr class="even">
-<td style="text-align: left;">Relational</td>
-<td style="text-align: left;">Speichert Daten in Tabellen mit Zeilen und Spalten sowie definierten Beziehungen.</td>
-<td style="text-align: left;">Hohe Datenkonsistenz und strukturierte Abfragen.</td>
+<td style="text-align: left;">Objektorientiert</td>
+<td style="text-align: left;">Speichert Daten als Objekte mit Eigenschaften (Attributen) und Methoden, ähnlich wie in der objektorientierten Programmierung.</td>
+<td style="text-align: left;">Direkte Speicherung komplexer Objekte und ihrer Beziehungen ohne Umwandlung in Tabellen.</td>
 </tr>
 </tbody>
 </table>
@@ -3293,7 +3293,7 @@ window.QuartoSupport = function () {
         }
           var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
           var mailtoRegex = new RegExp(/^mailto:/);
-            var filterRegex = new RegExp("https:\/\/fjodor\.github\.io\/LF8\/");
+            var filterRegex = new RegExp("https:\/\/fjodor\.github\.io\/lf8\/");
           var isInternal = (href) => {
               return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
           }
