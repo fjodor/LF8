@@ -65,7 +65,7 @@ Schlüssel-Wert | Jeder Wert wird über einen eindeutigen Schlüssel gefunden. |
 Graph | Speichert Objekte und deren Beziehungen als Netzwerk aus Knoten und Kanten. | Analyse von Verbindungen und Beziehungen.
 Zeitreihe | Speichert Messwerte oder Ereignisse zusammen mit einem Zeitstempel. | Verarbeitung großer Mengen zeitabhängiger Daten.
 Spalten-orientiert | Speichert Daten spaltenweise statt zeilenweise. | Schnelle Auswertungen großer Datenmengen.
-Relational | Speichert Daten in Tabellen mit Zeilen und Spalten sowie definierten Beziehungen. | Hohe Datenkonsistenz und strukturierte Abfragen.
+Objektorientiert | Speichert Daten als Objekte mit Eigenschaften (Attributen) und Methoden, ähnlich wie in der objektorientierten Programmierung. | Direkte Speicherung komplexer Objekte und ihrer Beziehungen ohne Umwandlung in Tabellen.
 
 ::::
 
