@@ -56,7 +56,7 @@ Lernkarte AP2 2025 Nr. 98
 
 ## Nicht-relationale DB-Typen
 
-:::: {style="font-size: 1.6rem"}
+:::: {style="font-size: 1.5rem"}
 
 Datenbanktyp | Grundidee |Typische Stärke
 :---|:----------|:---------
@@ -65,7 +65,7 @@ Schlüssel-Wert | Jeder Wert wird über einen eindeutigen Schlüssel gefunden. |
 Graph | Speichert Objekte und deren Beziehungen als Netzwerk aus Knoten und Kanten. | Analyse von Verbindungen und Beziehungen.
 Zeitreihe | Speichert Messwerte oder Ereignisse zusammen mit einem Zeitstempel. | Verarbeitung großer Mengen zeitabhängiger Daten.
 Spalten-orientiert | Speichert Daten spaltenweise statt zeilenweise. | Schnelle Auswertungen großer Datenmengen.
-Objektorientiert | Speichert Daten als Objekte mit Eigenschaften (Attributen) und Methoden, ähnlich wie in der objektorientierten Programmierung. | Direkte Speicherung komplexer Objekte und ihrer Beziehungen ohne Umwandlung in Tabellen.
+Objekt-orientiert | Speichert Daten als Objekte mit Eigenschaften (Attributen) und Methoden, ähnlich wie in OOP. | Direkte Speicherung komplexer Objekte und ihrer Beziehungen ohne Umwandlung in Tabellen.
 
 ::::
 
