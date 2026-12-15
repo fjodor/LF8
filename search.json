@@ -4,217 +4,310 @@
     "href": "06_Datenbanken.html#relationale-vs.-nicht-relationale-dbs",
     "title": "Datenbanken",
     "section": "Relationale vs. Nicht-relationale DBs",
-    "text": "Relationale vs. Nicht-relationale DBs\n\nWas sind relationale Datenbanken? - Nennen Sie zwei Beispiele für nicht-relationale Datenbanktypen.\n\n\nRelationale Datenbanken\n\nDatenbanken, die auf dem relationalen Datenbankmodell basieren\nSpeichern Daten in Tabellen, die aus Zeilen und Spalten bestehen\nBeziehungen zwischen Tabellen werden durch Primärschlüssel-Fremdschlüssel-Beziehungen hergestellt\n\n\nNicht-relationale Datenbanktypen: Beispiele\n\nDokumentenorientierte Datenbanken\nSchlüssel-Wert-Datenbanken\nSpaltenorientierte Datenbanken\nGraphdatenbanken\nZeitreihendatenbanken\nObjektorientierte Datenbanken\n\n\n\n\nLernkarte AP2 2025 Nr. 98"
+    "text": "Relationale vs. Nicht-relationale DBs\n\nWas sind relationale Datenbanken? - Nennen Sie zwei Beispiele für nicht-relationale Datenbanktypen.\n\n\nRelationale Datenbanken\n\nDatenbanken, die auf dem relationalen Datenbankmodell basieren\nSpeichern Daten in Tabellen, die aus Zeilen und Spalten bestehen\nBeziehungen zwischen Tabellen werden durch Primärschlüssel-Fremdschlüssel-Beziehungen hergestellt\n\n\nNicht-relationale Datenbanktypen: Beispiele\n\nDokumentenorientierte Datenbanken\nSchlüssel-Wert-Datenbanken\nSpaltenorientierte Datenbanken\nGraphdatenbanken\nZeitreihendatenbanken\nObjektorientierte Datenbanken\n\n\n\n\nLernkarte AP2 2025 Nr. 98",
+    "crumbs": [
+      "06 Datenbanken (SQL, NoSQL)"
+    ]
   },
   {
     "objectID": "06_Datenbanken.html#nicht-relationale-db-typen",
     "href": "06_Datenbanken.html#nicht-relationale-db-typen",
     "title": "Datenbanken",
     "section": "Nicht-relationale DB-Typen",
-    "text": "Nicht-relationale DB-Typen\n\n\n\n\n\n\n\n\n\nDatenbanktyp\nGrundidee\nTypische Stärke\n\n\n\n\nDokumenten-orientiert\nSpeichert Daten als Dokumente (z. B. JSON-Dokumente mit Feldern und Werten).\nFlexible Datenstrukturen ohne festes Schema.\n\n\nSchlüssel-Wert\nJeder Wert wird über einen eindeutigen Schlüssel gefunden.\nSehr schnelle Zugriffe auf einzelne Datensätze.\n\n\nGraph\nSpeichert Objekte und deren Beziehungen als Netzwerk aus Knoten und Kanten.\nAnalyse von Verbindungen und Beziehungen.\n\n\nZeitreihe\nSpeichert Messwerte oder Ereignisse zusammen mit einem Zeitstempel.\nVerarbeitung großer Mengen zeitabhängiger Daten.\n\n\nSpalten-orientiert\nSpeichert Daten spaltenweise statt zeilenweise.\nSchnelle Auswertungen großer Datenmengen.\n\n\nObjektorientiert\nSpeichert Daten als Objekte mit Eigenschaften (Attributen) und Methoden, ähnlich wie in der objektorientierten Programmierung.\nDirekte Speicherung komplexer Objekte und ihrer Beziehungen ohne Umwandlung in Tabellen."
+    "text": "Nicht-relationale DB-Typen\n\n\n\n\n\n\n\n\n\nDatenbanktyp\nGrundidee\nTypische Stärke\n\n\n\n\nDokumenten-orientiert\nSpeichert Daten als Dokumente (z. B. JSON-Dokumente mit Feldern und Werten).\nFlexible Datenstrukturen ohne festes Schema.\n\n\nSchlüssel-Wert\nJeder Wert wird über einen eindeutigen Schlüssel gefunden.\nSehr schnelle Zugriffe auf einzelne Datensätze.\n\n\nGraph\nSpeichert Objekte und deren Beziehungen als Netzwerk aus Knoten und Kanten.\nAnalyse von Verbindungen und Beziehungen.\n\n\nZeitreihe\nSpeichert Messwerte oder Ereignisse zusammen mit einem Zeitstempel.\nVerarbeitung großer Mengen zeitabhängiger Daten.\n\n\nSpalten-orientiert\nSpeichert Daten spaltenweise statt zeilenweise.\nSchnelle Auswertungen großer Datenmengen.\n\n\nObjekt-orientiert\nSpeichert Daten als Objekte mit Eigenschaften (Attributen) und Methoden, ähnlich wie in OOP.\nDirekte Speicherung komplexer Objekte und ihrer Beziehungen ohne Umwandlung in Tabellen.",
+    "crumbs": [
+      "06 Datenbanken (SQL, NoSQL)"
+    ]
   },
   {
     "objectID": "06_Datenbanken.html#relationale-vs.-nosql-datenbanken",
     "href": "06_Datenbanken.html#relationale-vs.-nosql-datenbanken",
     "title": "Datenbanken",
     "section": "Relationale vs. NoSQL-Datenbanken",
-    "text": "Relationale vs. NoSQL-Datenbanken\n\n\n\n\n\n\n\n\n\nMerkmal\nRelational (SQL)\nNoSQL\n\n\n\n\nStruktur\nTabellen mit Spalten\nDokumente, Key-Value, Graphen\n\n\nSchema\nFestes Schema\nFlexibles / kein Schema\n\n\nSprache\nSQL\nAbhängig vom System\n\n\nKonsistenz\nACID (stark)\nBASE (eventual consistency)\n\n\nSkalierung\nVertikal (größerer Server)\nHorizontal (mehr Server)\n\n\nBeispiele\nMySQL, PostgreSQL, MariaDB\nMongoDB, Redis, Cassandra, Neo4j\n\n\nEinsatz\nStrukturierte Daten, Transaktionen\nBig Data, flexible Strukturen\n\n\n\nNoSQL-Beispiele: https://hedgedoc.c3d2.de/AE#Beispiele-NoSQL"
+    "text": "Relationale vs. NoSQL-Datenbanken\n\n\n\n\n\n\n\n\n\nMerkmal\nRelational (SQL)\nNoSQL\n\n\n\n\nStruktur\nTabellen mit Spalten\nDokumente, Key-Value, Graphen\n\n\nSchema\nFestes Schema\nFlexibles / kein Schema\n\n\nSprache\nSQL\nAbhängig vom System\n\n\nKonsistenz\nACID (stark)\nBASE (eventual consistency)\n\n\nSkalierung\nVertikal (größerer Server)\nHorizontal (mehr Server)\n\n\nBeispiele\nMySQL, PostgreSQL, MariaDB\nMongoDB, Redis, Cassandra, Neo4j\n\n\nEinsatz\nStrukturierte Daten, Transaktionen\nBig Data, flexible Strukturen\n\n\n\nNoSQL-Beispiele: https://hedgedoc.c3d2.de/AE#Beispiele-NoSQL",
+    "crumbs": [
+      "06 Datenbanken (SQL, NoSQL)"
+    ]
   },
   {
     "objectID": "06_Datenbanken.html#odbc",
     "href": "06_Datenbanken.html#odbc",
     "title": "Datenbanken",
     "section": "ODBC",
-    "text": "ODBC\n\nWofür steht die Abkürzung ODBC?\n\nODBC = Open Database Connectivity\nStandardisierte Schnittstelle für den Zugriff auf verschiedene Datenbankmanagementsysteme (DBMS)\nSie ermöglicht Anwendungen, SQL-Abfragen unabhängig vom verwendeten Datenbanktyp auszuführen\n\n\n\nLernkarte AP2 2025 Nr. 117"
+    "text": "ODBC\n\nWofür steht die Abkürzung ODBC?\n\nODBC = Open Database Connectivity\nStandardisierte Schnittstelle für den Zugriff auf verschiedene Datenbankmanagementsysteme (DBMS)\nSie ermöglicht Anwendungen, SQL-Abfragen unabhängig vom verwendeten Datenbanktyp auszuführen\n\n\n\nLernkarte AP2 2025 Nr. 117",
+    "crumbs": [
+      "06 Datenbanken (SQL, NoSQL)"
+    ]
   },
   {
     "objectID": "06_Datenbanken.html#primärschlüssel-vs.-fremdschlüssel",
     "href": "06_Datenbanken.html#primärschlüssel-vs.-fremdschlüssel",
     "title": "Datenbanken",
     "section": "Primärschlüssel vs. Fremdschlüssel",
-    "text": "Primärschlüssel vs. Fremdschlüssel\n\nErklären Sie in Bezug auf Datenbanken die Begriffe Primärschlüssel und Fremdschlüssel.\n\n\nPrimärschlüssel\n\nFeld oder Kombination von Feldern in einer Tabelle, das / die jede Zeile eindeutig identifiziert\nJeder Primärschlüssel ist eindeutig innerhalb der Tabelle und es darf keine Duplikate oder Nullwerte geben\n\n\nFremdschlüssel\n\nFeld oder Kombination von Feldern in einer Tabelle, das auf den Primärschlüssel einer anderen Tabelle verweist\nZweck: Integrität der Daten zu gewährleisten und Beziehungen zwischen Tabellen herzustellen\n\n\n\n\nLernkarte AP2 2025 Nr. 103"
+    "text": "Primärschlüssel vs. Fremdschlüssel\n\nErklären Sie in Bezug auf Datenbanken die Begriffe Primärschlüssel und Fremdschlüssel.\n\n\nPrimärschlüssel\n\nFeld oder Kombination von Feldern in einer Tabelle, das / die jede Zeile eindeutig identifiziert\nJeder Primärschlüssel ist eindeutig innerhalb der Tabelle und es darf keine Duplikate oder Nullwerte geben\n\n\nFremdschlüssel\n\nFeld oder Kombination von Feldern in einer Tabelle, das auf den Primärschlüssel einer anderen Tabelle verweist\nZweck: Integrität der Daten zu gewährleisten und Beziehungen zwischen Tabellen herzustellen\n\n\n\n\nLernkarte AP2 2025 Nr. 103",
+    "crumbs": [
+      "06 Datenbanken (SQL, NoSQL)"
+    ]
   },
   {
     "objectID": "06_Datenbanken.html#er-modell-kardinalitäten",
     "href": "06_Datenbanken.html#er-modell-kardinalitäten",
     "title": "Datenbanken",
     "section": "ER-Modell: Kardinalitäten",
-    "text": "ER-Modell: Kardinalitäten\n\n\n\n\n\nNotation\nBedeutung\nBeispiel\n\n\n\n\n1:1\nGenau eine Zuordnung\nPerson → Personalausweis\n\n\n1:n\nEine Entität → mehrere\nAbteilung → Mitarbeiter\n\n\nn:m\nMehrere → mehrere\nStudent → Vorlesung\n\n\n\n\nn:m-Auflösung: Zwischentabelle mit Fremdschlüsseln beider Seiten"
+    "text": "ER-Modell: Kardinalitäten\n\n\n\n\n\nNotation\nBedeutung\nBeispiel\n\n\n\n\n1:1\nGenau eine Zuordnung\nPerson → Personalausweis\n\n\n1:n\nEine Entität → mehrere\nAbteilung → Mitarbeiter\n\n\nn:m\nMehrere → mehrere\nStudent → Vorlesung\n\n\n\n\nn:m-Auflösung: Zwischentabelle mit Fremdschlüsseln beider Seiten",
+    "crumbs": [
+      "06 Datenbanken (SQL, NoSQL)"
+    ]
   },
   {
     "objectID": "06_Datenbanken.html#er-diagramm-schritte",
     "href": "06_Datenbanken.html#er-diagramm-schritte",
     "title": "Datenbanken",
     "section": "ER-Diagramm: Schritte",
-    "text": "ER-Diagramm: Schritte\n\nWelche Schritte sind notwendig, um Datenstrukturen in einem ER-Diagramm zu modellieren?\n\nIdentifizieren der Entitäten: Das sind die Hauptobjekte oder Konzepte in der Datenbank.\nBestimmen der Attribute: Das sind die Eigenschaften oder Merkmale der Entitäten.\nIdentifizieren der Beziehungen: Das sind die Verbindungen und Interaktionen zwischen den Entitäten.\nBestimmen der Kardinalität: Das definiert, wie viele Instanzen einer Entität mit einer Instanz einer anderen Entität in Beziehung stehen können.\n\n\n\nLernkarte AP2 2025 Nr. 107"
+    "text": "ER-Diagramm: Schritte\n\nWelche Schritte sind notwendig, um Datenstrukturen in einem ER-Diagramm zu modellieren?\n\nIdentifizieren der Entitäten: Das sind die Hauptobjekte oder Konzepte in der Datenbank.\nBestimmen der Attribute: Das sind die Eigenschaften oder Merkmale der Entitäten.\nIdentifizieren der Beziehungen: Das sind die Verbindungen und Interaktionen zwischen den Entitäten.\nBestimmen der Kardinalität: Das definiert, wie viele Instanzen einer Entität mit einer Instanz einer anderen Entität in Beziehung stehen können.\n\n\n\nLernkarte AP2 2025 Nr. 107",
+    "crumbs": [
+      "06 Datenbanken (SQL, NoSQL)"
+    ]
   },
   {
     "objectID": "06_Datenbanken.html#datenbanken-datentypen",
     "href": "06_Datenbanken.html#datenbanken-datentypen",
     "title": "Datenbanken",
     "section": "Datenbanken: Datentypen",
-    "text": "Datenbanken: Datentypen\n\n\n\n\nDatentyp\nBeschreibung\nBeispiel\n\n\n\n\nINT / INTEGER\nGanzzahl\nAlter, Menge\n\n\nFLOAT / DOUBLE\nGleitkommazahl\nPreis (ungenau!)\n\n\nDECIMAL(p,s)\nFestkommazahl\nWährung: DECIMAL(10,2)\n\n\nVARCHAR(n)\nText variabler Länge\nName VARCHAR(100)\n\n\nCHAR(n)\nText fester Länge\nPLZ CHAR(5)\n\n\nTEXT\nLanger Text\nBeschreibung\n\n\nDATE\nDatum\nGeburtsdatum\n\n\nDATETIME / TIMESTAMP\nDatum + Uhrzeit\nErstellungszeitpunkt\n\n\nBOOLEAN\nWahrheitswert\nAktiv: TRUE/FALSE\n\n\nBLOB / BINARY\nBinärdaten, Binär-String\nBilder, Dateien\n\n\n\nRichtiger Datentyp: Datenintegrität, Speichereffizienz\n\n\nvgl. Lernkarte AP2 2025 Nr. 102"
+    "text": "Datenbanken: Datentypen\n\n\n\n\nDatentyp\nBeschreibung\nBeispiel\n\n\n\n\nINT / INTEGER\nGanzzahl\nAlter, Menge\n\n\nFLOAT / DOUBLE\nGleitkommazahl\nPreis (ungenau!)\n\n\nDECIMAL(p,s)\nFestkommazahl\nWährung: DECIMAL(10,2)\n\n\nVARCHAR(n)\nText variabler Länge\nName VARCHAR(100)\n\n\nCHAR(n)\nText fester Länge\nPLZ CHAR(5)\n\n\nTEXT\nLanger Text\nBeschreibung\n\n\nDATE\nDatum\nGeburtsdatum\n\n\nDATETIME / TIMESTAMP\nDatum + Uhrzeit\nErstellungszeitpunkt\n\n\nBOOLEAN\nWahrheitswert\nAktiv: TRUE/FALSE\n\n\nBLOB / BINARY\nBinärdaten, Binär-String\nBilder, Dateien\n\n\n\nRichtiger Datentyp: Datenintegrität, Speichereffizienz\n\n\nvgl. Lernkarte AP2 2025 Nr. 102",
+    "crumbs": [
+      "06 Datenbanken (SQL, NoSQL)"
+    ]
   },
   {
     "objectID": "06_Datenbanken.html#null",
     "href": "06_Datenbanken.html#null",
     "title": "Datenbanken",
     "section": "NULL",
-    "text": "NULL\n\nWas bedeutet der Begriff NULL in Bezug auf Datenbanken und welche Rolle spielt es bei der Datenverarbeitung und -abfrage?\n\nNULL in DBS: Feld hat keinen Wert: NULL ≠ 0; NULL ≠ Leerzeichen!\nNULL repräsentiert fehlende oder unbekannte Daten\nBei fehlenden Daten kann NULL eingefügt werden\nIn Abfragen wird IS NULL oder IS NOT NULL verwendet, um NULL-Werte zu finden\nArithmetische Operationen mit NULL ergeben NULL\nAggregatfunktionen wie COUNT oder SUM ignorieren NULL-Werte\nOft werden NULL-Werte in Datenbankindizes nicht berücksichtigt\n\n\n\nLernkarte AP2 2025 Nr. 115"
+    "text": "NULL\n\nWas bedeutet der Begriff NULL in Bezug auf Datenbanken und welche Rolle spielt es bei der Datenverarbeitung und -abfrage?\n\nNULL in DBS: Feld hat keinen Wert: NULL ≠ 0; NULL ≠ Leerzeichen!\nNULL repräsentiert fehlende oder unbekannte Daten\nBei fehlenden Daten kann NULL eingefügt werden\nIn Abfragen wird IS NULL oder IS NOT NULL verwendet, um NULL-Werte zu finden\nArithmetische Operationen mit NULL ergeben NULL\nAggregatfunktionen wie COUNT oder SUM ignorieren NULL-Werte\nOft werden NULL-Werte in Datenbankindizes nicht berücksichtigt\n\n\n\nLernkarte AP2 2025 Nr. 115",
+    "crumbs": [
+      "06 Datenbanken (SQL, NoSQL)"
+    ]
   },
   {
     "objectID": "06_Datenbanken.html#spalten-indizierung",
     "href": "06_Datenbanken.html#spalten-indizierung",
     "title": "Datenbanken",
     "section": "Spalten-Indizierung",
-    "text": "Spalten-Indizierung\n\nWarum ist die Indizierung von Spalten in einer Datenbank wichtig und wie kann sie die Leistung von Abfragen verbessern?\n\nIndex bietet schnellen Zugriff auf Daten\nEnthält eine sortierte Liste von Werten einer bestimmten Spalte und Verweise auf Speicherorte der zugehörigen Daten\nWenn Abfrage indizierte Spalte verwendet -&gt; DB-System kann Index verwenden, um schnell zu den benötigten Daten zu navigieren, anstatt alle Zeilen durchsuchen zu müssen\nKann Leistung von Abfragen erheblich verbessern\nNachteil: gewisser Overhead: Speicherplatz sowie Verarbeitungszeit bei Schreibvorgängen, da Index immer aktualisiert werden muss\n\n\n\nLernkarte AP2 2025 Nr. 111"
+    "text": "Spalten-Indizierung\n\nWarum ist die Indizierung von Spalten in einer Datenbank wichtig und wie kann sie die Leistung von Abfragen verbessern?\n\nIndex bietet schnellen Zugriff auf Daten\nEnthält eine sortierte Liste von Werten einer bestimmten Spalte und Verweise auf Speicherorte der zugehörigen Daten\nWenn Abfrage indizierte Spalte verwendet -&gt; DB-System kann Index verwenden, um schnell zu den benötigten Daten zu navigieren, anstatt alle Zeilen durchsuchen zu müssen\nKann Leistung von Abfragen erheblich verbessern\nNachteil: gewisser Overhead: Speicherplatz sowie Verarbeitungszeit bei Schreibvorgängen, da Index immer aktualisiert werden muss\n\n\n\nLernkarte AP2 2025 Nr. 111",
+    "crumbs": [
+      "06 Datenbanken (SQL, NoSQL)"
+    ]
   },
   {
     "objectID": "06_Datenbanken.html#datenbank-anomalien",
     "href": "06_Datenbanken.html#datenbank-anomalien",
     "title": "Datenbanken",
     "section": "Datenbank-Anomalien",
-    "text": "Datenbank-Anomalien\n\nDef.: Datenbankanomalien sind Probleme, die in einer Datenbank auftreten und zu Inkonsistenzen oder unerwünschten Effekten führen können.\n\n\n\n\n\n\n\n\n\nAnomalie\nBeschreibung\nBeispiel\n\n\n\n\nEinfüge-Anomalie\nDaten können nicht ohne Zusatzinfo eingefügt werden\nNeuer Kunde ohne Auftrag\n\n\nÄnderungs-Anomalie\nÄnderung an mehreren Stellen nötig\nKundenadresse in jeder Bestellung\n\n\nLösch-Anomalie\nBeim Löschen gehen andere Daten verloren\nLetzter Auftrag gelöscht → Kundendaten weg\n\n\n\n\nLösung:\n\nNormalisierung → Redundanzen eliminieren:\n\nAufteilung von Tabellen\nklare Definition von Beziehungen zwischen Tabellen\n\n\n\n\nvgl. Lernkarte AP2 2025 Nr. 105"
+    "text": "Datenbank-Anomalien\n\nDef.: Datenbankanomalien sind Probleme, die in einer Datenbank auftreten und zu Inkonsistenzen oder unerwünschten Effekten führen können.\n\n\n\n\n\n\n\n\n\nAnomalie\nBeschreibung\nBeispiel\n\n\n\n\nEinfüge-Anomalie\nDaten können nicht ohne Zusatzinfo eingefügt werden\nNeuer Kunde ohne Auftrag\n\n\nÄnderungs-Anomalie\nÄnderung an mehreren Stellen nötig\nKundenadresse in jeder Bestellung\n\n\nLösch-Anomalie\nBeim Löschen gehen andere Daten verloren\nLetzter Auftrag gelöscht → Kundendaten weg\n\n\n\n\nLösung:\n\nNormalisierung → Redundanzen eliminieren:\n\nAufteilung von Tabellen\nklare Definition von Beziehungen zwischen Tabellen\n\n\n\n\nvgl. Lernkarte AP2 2025 Nr. 105",
+    "crumbs": [
+      "06 Datenbanken (SQL, NoSQL)"
+    ]
   },
   {
     "objectID": "06_Datenbanken.html#normalisierung-warum",
     "href": "06_Datenbanken.html#normalisierung-warum",
     "title": "Datenbanken",
     "section": "Normalisierung: Warum?",
-    "text": "Normalisierung: Warum?\nNormalisierung ist ein systematisches Verfahren zur Strukturierung relationaler Datenbanken, um Redundanzen zu vermeiden und Anomalien (Einfüge-, Änderungs- und Löschanomalien) zu verhindern."
+    "text": "Normalisierung: Warum?\nNormalisierung ist ein systematisches Verfahren zur Strukturierung relationaler Datenbanken, um Redundanzen zu vermeiden und Anomalien (Einfüge-, Änderungs- und Löschanomalien) zu verhindern.",
+    "crumbs": [
+      "06 Datenbanken (SQL, NoSQL)"
+    ]
   },
   {
     "objectID": "06_Datenbanken.html#normalisierung-1.-normalform-1nf",
     "href": "06_Datenbanken.html#normalisierung-1.-normalform-1nf",
     "title": "Datenbanken",
     "section": "Normalisierung: 1. Normalform (1NF)",
-    "text": "Normalisierung: 1. Normalform (1NF)\n\n\nJedes Attribut enthält nur atomare (unteilbare) Werte\nKeine Wiederholungsgruppen\n\nVerstoß: Telefon = “0123, 0456” → Aufteilen in separate Datensätze / Tabelle\n\n\nvgl. Lernkarte AP2 2025 Nr. 106 für alle drei NF"
+    "text": "Normalisierung: 1. Normalform (1NF)\n\n\nJedes Attribut enthält nur atomare (unteilbare) Werte\nKeine Wiederholungsgruppen\n\nVerstoß: Telefon = “0123, 0456” → Aufteilen in separate Datensätze / Tabelle\n\n\nvgl. Lernkarte AP2 2025 Nr. 106 für alle drei NF",
+    "crumbs": [
+      "06 Datenbanken (SQL, NoSQL)"
+    ]
   },
   {
     "objectID": "06_Datenbanken.html#normalisierung-2.-normalform-2nf",
     "href": "06_Datenbanken.html#normalisierung-2.-normalform-2nf",
     "title": "Datenbanken",
     "section": "Normalisierung: 2. Normalform (2NF)",
-    "text": "Normalisierung: 2. Normalform (2NF)\n\n\n1NF erfüllt\nJedes Nicht-Schlüssel-Attribut ist voll funktional abhängig vom gesamten Primärschlüssel\nRelevant bei zusammengesetzten Schlüsseln"
+    "text": "Normalisierung: 2. Normalform (2NF)\n\n\n1NF erfüllt\nJedes Nicht-Schlüssel-Attribut ist voll funktional abhängig vom gesamten Primärschlüssel\nRelevant bei zusammengesetzten Schlüsseln",
+    "crumbs": [
+      "06 Datenbanken (SQL, NoSQL)"
+    ]
   },
   {
     "objectID": "06_Datenbanken.html#normalisierung-funktionale-abhängigkeit",
     "href": "06_Datenbanken.html#normalisierung-funktionale-abhängigkeit",
     "title": "Datenbanken",
     "section": "Normalisierung: Funktionale Abhängigkeit",
-    "text": "Normalisierung: Funktionale Abhängigkeit\n\nDefinition: Ein Attribut B ist funktional abhängig von Attribut A, wenn zu jedem Wert von A genau ein Wert von B gehört.\nSchreibweise: A → B (A bestimmt B)\nBeispiele:\n\nKundenNr → Name (zu jeder KundenNr gehört genau ein Name)\nBestellNr → Datum (zu jeder BestellNr gehört genau ein Datum)\nPLZ → Ort (zu jeder PLZ gehört genau ein Ort) - vereinfacht"
+    "text": "Normalisierung: Funktionale Abhängigkeit\n\nDefinition: Ein Attribut B ist funktional abhängig von Attribut A, wenn zu jedem Wert von A genau ein Wert von B gehört.\nSchreibweise: A → B (A bestimmt B)\nBeispiele:\n\nKundenNr → Name (zu jeder KundenNr gehört genau ein Name)\nBestellNr → Datum (zu jeder BestellNr gehört genau ein Datum)\nPLZ → Ort (zu jeder PLZ gehört genau ein Ort) - vereinfacht",
+    "crumbs": [
+      "06 Datenbanken (SQL, NoSQL)"
+    ]
   },
   {
     "objectID": "06_Datenbanken.html#normalisierung-3.-normalform-3nf",
     "href": "06_Datenbanken.html#normalisierung-3.-normalform-3nf",
     "title": "Datenbanken",
     "section": "Normalisierung: 3. Normalform (3NF)",
-    "text": "Normalisierung: 3. Normalform (3NF)\n\n\n2NF erfüllt\nKeine transitiven Abhängigkeiten  Nicht-Schlüssel-Attribut hängt nicht von anderem Nicht-Schlüssel-Attribut ab\n\nBeispiel transitive Abhängigkeit:\n\n\nMitarbeiter → AbteilungsNr → AbteilungsName (transitiv!)\nLösung: AbteilungsName in eigene Tabelle “Abteilung”"
+    "text": "Normalisierung: 3. Normalform (3NF)\n\n\n2NF erfüllt\nKeine transitiven Abhängigkeiten  Nicht-Schlüssel-Attribut hängt nicht von anderem Nicht-Schlüssel-Attribut ab\n\nBeispiel transitive Abhängigkeit:\n\n\nMitarbeiter → AbteilungsNr → AbteilungsName (transitiv!)\nLösung: AbteilungsName in eigene Tabelle “Abteilung”",
+    "crumbs": [
+      "06 Datenbanken (SQL, NoSQL)"
+    ]
   },
   {
     "objectID": "06_Datenbanken.html#normalisierung-transitive-abhängigkeit",
     "href": "06_Datenbanken.html#normalisierung-transitive-abhängigkeit",
     "title": "Datenbanken",
     "section": "Normalisierung: Transitive Abhängigkeit",
-    "text": "Normalisierung: Transitive Abhängigkeit\n\nDefinition: B ist transitiv abhängig von A, wenn A → C und C → B gilt, wobei C kein Schlüsselattribut ist.\nSchreibweise: A → C → B\nBeispiel: KundenNr → PLZ → Ort\n\nKundenNr bestimmt PLZ\nPLZ bestimmt Ort\nAlso: Ort ist transitiv abhängig von KundenNr (über PLZ)"
+    "text": "Normalisierung: Transitive Abhängigkeit\n\nDefinition: B ist transitiv abhängig von A, wenn A → C und C → B gilt, wobei C kein Schlüsselattribut ist.\nSchreibweise: A → C → B\nBeispiel: KundenNr → PLZ → Ort\n\nKundenNr bestimmt PLZ\nPLZ bestimmt Ort\nAlso: Ort ist transitiv abhängig von KundenNr (über PLZ)",
+    "crumbs": [
+      "06 Datenbanken (SQL, NoSQL)"
+    ]
   },
   {
     "objectID": "06_Datenbanken.html#normalisierung-beispiel",
     "href": "06_Datenbanken.html#normalisierung-beispiel",
     "title": "Datenbanken",
     "section": "Normalisierung: Beispiel",
-    "text": "Normalisierung: Beispiel\n\nAusgangspunkt\n\n\n\n\n\n\n\n\n\n\n\n\nBestellNr\nDatum\nKundenName\nKundenOrt\nArtikel\nPreis\n\n\n\n\n1001\n2024-01-15\nMüller GmbH\nBerlin\nServer, Switch\n5000, 500\n\n\n1002\n2024-01-20\nMüller GmbH\nBerlin\nKabel\n50\n\n\n\n\n\nProbleme\n\nMehrere Werte in einer Zelle (Artikel, Preis)\nRedundanz (KundenName / Ort)"
+    "text": "Normalisierung: Beispiel\n\nAusgangspunkt\n\n\n\n\n\n\n\n\n\n\n\n\nBestellNr\nDatum\nKundenName\nKundenOrt\nArtikel\nPreis\n\n\n\n\n1001\n2024-01-15\nMüller GmbH\nBerlin\nServer, Switch\n5000, 500\n\n\n1002\n2024-01-20\nMüller GmbH\nBerlin\nKabel\n50\n\n\n\n\n\nProbleme\n\nMehrere Werte in einer Zelle (Artikel, Preis)\nRedundanz (KundenName / Ort)",
+    "crumbs": [
+      "06 Datenbanken (SQL, NoSQL)"
+    ]
   },
   {
     "objectID": "06_Datenbanken.html#beispiel-1nf",
     "href": "06_Datenbanken.html#beispiel-1nf",
     "title": "Datenbanken",
     "section": "Beispiel: 1NF",
-    "text": "Beispiel: 1NF\n\n\nForderung: Jedes Attribut enthält nur atomare (unteilbare) Werte\n\n\n\n\n\n\nBestellNr\nDatum\nKundenName\nKundenOrt\nArtikel\nPreis\n\n\n\n\n1001\n2024-01-15\nMüller GmbH\nBerlin\nServer\n5000\n\n\n1001\n2024-01-15\nMüller GmbH\nBerlin\nSwitch\n500\n\n\n1002\n2024-01-20\nMüller GmbH\nBerlin\nKabel\n50"
+    "text": "Beispiel: 1NF\n\n\nForderung: Jedes Attribut enthält nur atomare (unteilbare) Werte\n\n\n\n\n\n\nBestellNr\nDatum\nKundenName\nKundenOrt\nArtikel\nPreis\n\n\n\n\n1001\n2024-01-15\nMüller GmbH\nBerlin\nServer\n5000\n\n\n1001\n2024-01-15\nMüller GmbH\nBerlin\nSwitch\n500\n\n\n1002\n2024-01-20\nMüller GmbH\nBerlin\nKabel\n50",
+    "crumbs": [
+      "06 Datenbanken (SQL, NoSQL)"
+    ]
   },
   {
     "objectID": "06_Datenbanken.html#beispiel-2nf",
     "href": "06_Datenbanken.html#beispiel-2nf",
     "title": "Datenbanken",
     "section": "Beispiel: 2NF",
-    "text": "Beispiel: 2NF\n\n\n\n\nBestellNr\nDatum\nKundenName\nKundenOrt\nArtikel\nPreis\n\n\n\n\n1001\n2024-01-15\nMüller GmbH\nBerlin\nServer\n5000\n\n\n1001\n2024-01-15\nMüller GmbH\nBerlin\nSwitch\n500\n\n\n1002\n2024-01-20\nMüller GmbH\nBerlin\nKabel\n50\n\n\n\n\n\nForderung: Jedes Nicht-Schlüssel-Attribut ist voll funktional abhängig vom gesamten Primärschlüssel\n\nWas ist der Primärschlüssel? {BestellNr, Artikel}\nWo ist 2NF verletzt? KundenName / KundenOrt hängen nur von BestellNr ab\nLösung? Abhängige Attribute in separate Tabelle auslagern\n\nBestellung: BestellNr, Datum, KundenName, KundenOrt\nBestellPosition: BestellNr, Artikel, Preis"
+    "text": "Beispiel: 2NF\n\n\n\n\nBestellNr\nDatum\nKundenName\nKundenOrt\nArtikel\nPreis\n\n\n\n\n1001\n2024-01-15\nMüller GmbH\nBerlin\nServer\n5000\n\n\n1001\n2024-01-15\nMüller GmbH\nBerlin\nSwitch\n500\n\n\n1002\n2024-01-20\nMüller GmbH\nBerlin\nKabel\n50\n\n\n\n\n\nForderung: Jedes Nicht-Schlüssel-Attribut ist voll funktional abhängig vom gesamten Primärschlüssel\n\nWas ist der Primärschlüssel? {BestellNr, Artikel}\nWo ist 2NF verletzt? KundenName / KundenOrt hängen nur von BestellNr ab\nLösung? Abhängige Attribute in separate Tabelle auslagern\n\nBestellung: BestellNr, Datum, KundenName, KundenOrt\nBestellPosition: BestellNr, Artikel, Preis",
+    "crumbs": [
+      "06 Datenbanken (SQL, NoSQL)"
+    ]
   },
   {
     "objectID": "06_Datenbanken.html#beispiel-3nf",
     "href": "06_Datenbanken.html#beispiel-3nf",
     "title": "Datenbanken",
     "section": "Beispiel: 3NF",
-    "text": "Beispiel: 3NF\n\n\n\n\n\nBestellNr\nDatum\nKundenName\nKOrt\n\n\n\n\n1001\n2024-01-15\nMüller GmbH\nBerlin\n\n\n\n\n\n\n\nBestellNr\nArtikel\nPreis\n\n\n\n\n1001\nServer\n5000\n\n\n1001\nSwitch\n500\n\n\n\n\n\nForderung: Keine transitiven Abhängigkeiten\n\nWo ist 3NF verletzt? KundenOrt hängt von KundenName ab (transitiv)\nLösung? Auslagerung in separate Tabelle\n\nKunde: KundenID, KundenName, KundenOrt\nBestellung: BestellNr, Datum, KundenID (FK)\nBestellPosition: BestellNr (FK), Artikel, Preis"
+    "text": "Beispiel: 3NF\n\n\n\n\n\nBestellNr\nDatum\nKundenName\nKOrt\n\n\n\n\n1001\n2024-01-15\nMüller GmbH\nBerlin\n\n\n\n\n\n\n\nBestellNr\nArtikel\nPreis\n\n\n\n\n1001\nServer\n5000\n\n\n1001\nSwitch\n500\n\n\n\n\n\nForderung: Keine transitiven Abhängigkeiten\n\nWo ist 3NF verletzt? KundenOrt hängt von KundenName ab (transitiv)\nLösung? Auslagerung in separate Tabelle\n\nKunde: KundenID, KundenName, KundenOrt\nBestellung: BestellNr, Datum, KundenID (FK)\nBestellPosition: BestellNr (FK), Artikel, Preis",
+    "crumbs": [
+      "06 Datenbanken (SQL, NoSQL)"
+    ]
   },
   {
     "objectID": "06_Datenbanken.html#normalisierung-häufige-fehler",
     "href": "06_Datenbanken.html#normalisierung-häufige-fehler",
     "title": "Datenbanken",
     "section": "Normalisierung: Häufige Fehler",
-    "text": "Normalisierung: Häufige Fehler\n\n\n\n\n\n\n\n\nFehler\nKorrektur\n\n\n\n\n2NF bei einfachem PK prüfen\n2NF ist nur bei zusammengesetztem PK relevant (bei einfachem PK ist 2NF automatisch erfüllt)\n\n\n3NF-Verstoß nicht erkannt\nImmer prüfen: Hängt ein Nichtschlüssel-Attribut von einem anderen Nichtschlüssel-Attribut ab?\n\n\nNormalformen nicht in Reihenfolge geprüft\nImmer erst 1NF, dann 2NF, dann 3NF prüfen\n\n\nZwischentabelle vergessen\nBei n:m-Beziehungen immer eine Zwischentabelle anlegen\n\n\nOrt direkt in Kundentabelle gelassen\nPLZ → Ort ist transitive Abhängigkeit → auslagern (3NF)"
+    "text": "Normalisierung: Häufige Fehler\n\n\n\n\n\n\n\n\nFehler\nKorrektur\n\n\n\n\n2NF bei einfachem PK prüfen\n2NF ist nur bei zusammengesetztem PK relevant (bei einfachem PK ist 2NF automatisch erfüllt)\n\n\n3NF-Verstoß nicht erkannt\nImmer prüfen: Hängt ein Nichtschlüssel-Attribut von einem anderen Nichtschlüssel-Attribut ab?\n\n\nNormalformen nicht in Reihenfolge geprüft\nImmer erst 1NF, dann 2NF, dann 3NF prüfen\n\n\nZwischentabelle vergessen\nBei n:m-Beziehungen immer eine Zwischentabelle anlegen\n\n\nOrt direkt in Kundentabelle gelassen\nPLZ → Ort ist transitive Abhängigkeit → auslagern (3NF)",
+    "crumbs": [
+      "06 Datenbanken (SQL, NoSQL)"
+    ]
   },
   {
     "objectID": "06_Datenbanken.html#datenbanken-acid",
     "href": "06_Datenbanken.html#datenbanken-acid",
     "title": "Datenbanken",
     "section": "Datenbanken: ACID",
-    "text": "Datenbanken: ACID\n\n\nA: Atomicity = Atomität: Transaktion wird entweder vollständig oder gar nicht ausgeführt; falls Fehler: Rollback\nC: Consistency = Konsistenz: Datenbank führt nur Transaktionen aus, die alle vordefinierten Regeln, Gesetze und Integritätsbedingungen einhalten\nI: Isolation = Isolation: Gleichzeitig laufende Transaktionen behindern sich nicht gegenseitig; sie wirken so, als würden sie nacheinander ablaufen\nD: Durability = Dauerhaftigkeit: Sobald eine Transaktion erfolgreich abgeschlossen (committed) ist, bleiben die Änderungen dauerhaft gespeichert - selbst bei einem Stromausfall oder Systemabsturz\nBeispiel: Bei einer Überweisung werden beide Buchungen  (A: -100€; B: +100€) als eine Transaktion betrachtet.\n\nVertreter: PostgreSQL, Oracle, SQL Server, MySQL / InnoDB"
+    "text": "Datenbanken: ACID\n\n\nA: Atomicity = Atomität: Transaktion wird entweder vollständig oder gar nicht ausgeführt; falls Fehler: Rollback\nC: Consistency = Konsistenz: Datenbank führt nur Transaktionen aus, die alle vordefinierten Regeln, Gesetze und Integritätsbedingungen einhalten\nI: Isolation = Isolation: Gleichzeitig laufende Transaktionen behindern sich nicht gegenseitig; sie wirken so, als würden sie nacheinander ablaufen\nD: Durability = Dauerhaftigkeit: Sobald eine Transaktion erfolgreich abgeschlossen (committed) ist, bleiben die Änderungen dauerhaft gespeichert - selbst bei einem Stromausfall oder Systemabsturz\nBeispiel: Bei einer Überweisung werden beide Buchungen  (A: -100€; B: +100€) als eine Transaktion betrachtet.\n\nVertreter: PostgreSQL, Oracle, SQL Server, MySQL / InnoDB",
+    "crumbs": [
+      "06 Datenbanken (SQL, NoSQL)"
+    ]
   },
   {
     "objectID": "06_Datenbanken.html#datenbanken-base",
     "href": "06_Datenbanken.html#datenbanken-base",
     "title": "Datenbanken",
     "section": "Datenbanken: BASE",
-    "text": "Datenbanken: BASE\n\n\nBASE: Basically available, soft state, and eventually consistent  = grundsätzlich verfügbar, weicher Zustand, und schließlich konsistent\nBenutzer können jederzeit gleichzeitig zugreifen; ein Benutzer muss nicht warten, bis andere ihre Transaktionen abgeschlossen haben\nsoft state: Daten können vorübergehend temporäre Zustände haben, die sich auch ohne externe Trigger / Eingaben ändern können\nBeispiel: Beitrag in sozialen Netzwerken wird von mehreren Benutzern gleichzeitig bearbeitet; Änderung nicht sofort für alle sichtbar; später wird Beitrag automatisch aktualisiert\neventually consistent: Datensatz erreicht Konsistenz, wenn alle gleichzeitigen Aktualisierungen abgeschlossen sind\n\nVertreter: Cassandra, Riak, DynamoDB"
+    "text": "Datenbanken: BASE\n\n\nBASE: Basically available, soft state, and eventually consistent  = grundsätzlich verfügbar, weicher Zustand, und schließlich konsistent\nBenutzer können jederzeit gleichzeitig zugreifen; ein Benutzer muss nicht warten, bis andere ihre Transaktionen abgeschlossen haben\nsoft state: Daten können vorübergehend temporäre Zustände haben, die sich auch ohne externe Trigger / Eingaben ändern können\nBeispiel: Beitrag in sozialen Netzwerken wird von mehreren Benutzern gleichzeitig bearbeitet; Änderung nicht sofort für alle sichtbar; später wird Beitrag automatisch aktualisiert\neventually consistent: Datensatz erreicht Konsistenz, wenn alle gleichzeitigen Aktualisierungen abgeschlossen sind\n\nVertreter: Cassandra, Riak, DynamoDB",
+    "crumbs": [
+      "06 Datenbanken (SQL, NoSQL)"
+    ]
   },
   {
     "objectID": "06_Datenbanken.html#datenbanken-acid-vs.-base",
     "href": "06_Datenbanken.html#datenbanken-acid-vs.-base",
     "title": "Datenbanken",
     "section": "Datenbanken: ACID vs. BASE",
-    "text": "Datenbanken: ACID vs. BASE\n\n\n\n\n\nACID\nBASE\n\n\n\n\nsofortige Konsistenz\nspätere Konsistenz\n\n\nstarke Transaktionen\nschwache Transaktionen\n\n\neher vertikale Skalierung\nstarke horizontale Skalierung\n\n\ntypische SQL-Systeme\ntypische NoSQL-Systeme\n\n\nKorrektheit priorisiert\nVerfügbarkeit priorisiert\n\n\n\n\n\n\nModerne Datenbanken sind häufig Mischformen!\nVerteilte Cloud-Datenbanken (z. B. von Amazon, Azure, Google Cloud) bieten oft konfigurierbare Konsistenzstufen\nSomit entscheidet der Anwender, wie weit er sich in Richtung ACID oder BASE bewegen möchte"
+    "text": "Datenbanken: ACID vs. BASE\n\n\n\n\n\nACID\nBASE\n\n\n\n\nsofortige Konsistenz\nspätere Konsistenz\n\n\nstarke Transaktionen\nschwache Transaktionen\n\n\neher vertikale Skalierung\nstarke horizontale Skalierung\n\n\ntypische SQL-Systeme\ntypische NoSQL-Systeme\n\n\nKorrektheit priorisiert\nVerfügbarkeit priorisiert\n\n\n\n\n\n\nModerne Datenbanken sind häufig Mischformen!\nVerteilte Cloud-Datenbanken (z. B. von Amazon, Azure, Google Cloud) bieten oft konfigurierbare Konsistenzstufen\nSomit entscheidet der Anwender, wie weit er sich in Richtung ACID oder BASE bewegen möchte",
+    "crumbs": [
+      "06 Datenbanken (SQL, NoSQL)"
+    ]
   },
   {
     "objectID": "06_Datenbanken.html#cap-theorem-vs.-acid-und-base",
     "href": "06_Datenbanken.html#cap-theorem-vs.-acid-und-base",
     "title": "Datenbanken",
     "section": "CAP-Theorem vs. ACID und BASE",
-    "text": "CAP-Theorem vs. ACID und BASE\n\nCAP-Theorem: Consistency, Availability, Partition Tolerance\nBei Netzwerkausfällen kann man nicht alle drei gleichzeitig garantieren.\n\n\nBASE\n\npriorisiert Availability und Partition Tolerance\nDatenbank bleibt hochverfügbar und verteilt\nbessere Skalierbarkeit\nKonsistenz wird notfalls erst später erreicht; eventual consistency\n\n\nACID\n\npriorisiert Consistency: Datenbank nach jeder Transaktion sofort konsistent"
+    "text": "CAP-Theorem vs. ACID und BASE\n\nCAP-Theorem: Consistency, Availability, Partition Tolerance\nBei Netzwerkausfällen kann man nicht alle drei gleichzeitig garantieren.\n\n\nBASE\n\npriorisiert Availability und Partition Tolerance\nDatenbank bleibt hochverfügbar und verteilt\nbessere Skalierbarkeit\nKonsistenz wird notfalls erst später erreicht; eventual consistency\n\n\nACID\n\npriorisiert Consistency: Datenbank nach jeder Transaktion sofort konsistent",
+    "crumbs": [
+      "06 Datenbanken (SQL, NoSQL)"
+    ]
   },
   {
     "objectID": "06_Datenbanken.html#referenzielle-integrität",
     "href": "06_Datenbanken.html#referenzielle-integrität",
     "title": "Datenbanken",
     "section": "Referenzielle Integrität",
-    "text": "Referenzielle Integrität\n\nWas ist referenzielle Integrität in Bezug auf Datenbanken?\n\nReferenzielle Integrität bezieht sich auf die Konsistenz von Beziehungen zwischen Tabellen\nSie soll sicherstellen, dass in einer Beziehung zwischen zwei Tabellen der Wert des Fremdschlüssels in der referenzierten Tabelle immer auf einen gültigen Wert verweist\nWenn eine Änderung oder Löschung in einer Tabelle vorgenommen wird:\n\nreferenzielle Integrität prüft, ob dies Auswirkungen auf andere Tabellen hat und\nob die Konsistenz der Beziehungen erhalten bleibt\n\n\n\n\nLernkarte AP2 2025 Nr. 104"
+    "text": "Referenzielle Integrität\n\nWas ist referenzielle Integrität in Bezug auf Datenbanken?\n\nReferenzielle Integrität bezieht sich auf die Konsistenz von Beziehungen zwischen Tabellen\nSie soll sicherstellen, dass in einer Beziehung zwischen zwei Tabellen der Wert des Fremdschlüssels in der referenzierten Tabelle immer auf einen gültigen Wert verweist\nWenn eine Änderung oder Löschung in einer Tabelle vorgenommen wird:\n\nreferenzielle Integrität prüft, ob dies Auswirkungen auf andere Tabellen hat und\nob die Konsistenz der Beziehungen erhalten bleibt\n\n\n\n\nLernkarte AP2 2025 Nr. 104",
+    "crumbs": [
+      "06 Datenbanken (SQL, NoSQL)"
+    ]
   },
   {
     "objectID": "06_Datenbanken.html#sql-transaktion",
     "href": "06_Datenbanken.html#sql-transaktion",
     "title": "Datenbanken",
     "section": "SQL: Transaktion",
-    "text": "SQL: Transaktion\n\nWas versteht man unter dem Begriff Transaktion im Kontext von SQL-Statements?\n\nTransaktion in SQL: Gruppe von miteinander verbundenen Anweisungen, die als eine einzelne Arbeitseinheit behandelt werden\nSie folgen dem ACID-Prinzip:\n\nAtomarität (Atomicity): Alles oder nichts. Alle Operationen der Transaktion werden erfolgreich ausgeführt oder gar keine.\nKonsistenz (Consistency): Die Transaktion bringt die Datenbank von einem konsistenten Zustand in einen anderen.\nIsolation: Jede Transaktion wird so behandelt, als ob sie isoliert von anderen läuft.\nDauerhaftigkeit (Durability): Nachdem eine Transaktion abgeschlossen ist, sind ihre Auswirkungen dauerhaft.\n\n\n\n\nLernkarten AP2 2025 Nr. 112"
+    "text": "SQL: Transaktion\n\nWas versteht man unter dem Begriff Transaktion im Kontext von SQL-Statements?\n\nTransaktion in SQL: Gruppe von miteinander verbundenen Anweisungen, die als eine einzelne Arbeitseinheit behandelt werden\nSie folgen dem ACID-Prinzip:\n\nAtomarität (Atomicity): Alles oder nichts. Alle Operationen der Transaktion werden erfolgreich ausgeführt oder gar keine.\nKonsistenz (Consistency): Die Transaktion bringt die Datenbank von einem konsistenten Zustand in einen anderen.\nIsolation: Jede Transaktion wird so behandelt, als ob sie isoliert von anderen läuft.\nDauerhaftigkeit (Durability): Nachdem eine Transaktion abgeschlossen ist, sind ihre Auswirkungen dauerhaft.\n\n\n\n\nLernkarten AP2 2025 Nr. 112",
+    "crumbs": [
+      "06 Datenbanken (SQL, NoSQL)"
+    ]
   },
   {
     "objectID": "06_Datenbanken.html#db-stored-procedure",
     "href": "06_Datenbanken.html#db-stored-procedure",
     "title": "Datenbanken",
     "section": "DB: Stored Procedure",
-    "text": "DB: Stored Procedure\n\nWas ist eine Stored Procedure und welche Vorteile bietet sie in der Datenbankentwicklung?\n\nStored Procedure = vorbereitete SQL-Anweisung, die auf der DB gespeichert ist\nKann parametrisiert werden und mehrere SQL-Anweisungen enthalten, die komplexe Operationen ausführen\n\nVorteile:\n\nLeistung: effizienter bei wiederholten und komplexen Anfragen, da sie einmal kompiliert und direkt auf dem Server ausgeführt werden\nWiederverwendbarkeit: Sie können in verschiedenen Anwendungen wiederverwendet werden\nSicherheit: Sie begrenzen den direkten Zugriff auf die Datenbank\nTransaktionskontrolle: Sie erlauben es, mehrere Operationen als eine einzige Transaktion zu behandeln\n\n\n\nLernkarte AP2 2025 Nr. 109"
+    "text": "DB: Stored Procedure\n\nWas ist eine Stored Procedure und welche Vorteile bietet sie in der Datenbankentwicklung?\n\nStored Procedure = vorbereitete SQL-Anweisung, die auf der DB gespeichert ist\nKann parametrisiert werden und mehrere SQL-Anweisungen enthalten, die komplexe Operationen ausführen\n\nVorteile:\n\nLeistung: effizienter bei wiederholten und komplexen Anfragen, da sie einmal kompiliert und direkt auf dem Server ausgeführt werden\nWiederverwendbarkeit: Sie können in verschiedenen Anwendungen wiederverwendet werden\nSicherheit: Sie begrenzen den direkten Zugriff auf die Datenbank\nTransaktionskontrolle: Sie erlauben es, mehrere Operationen als eine einzige Transaktion zu behandeln\n\n\n\nLernkarte AP2 2025 Nr. 109",
+    "crumbs": [
+      "06 Datenbanken (SQL, NoSQL)"
+    ]
   },
   {
     "objectID": "06_Datenbanken.html#db-trigger",
     "href": "06_Datenbanken.html#db-trigger",
     "title": "Datenbanken",
     "section": "DB: Trigger",
-    "text": "DB: Trigger\n\nWie funktionieren Trigger in Datenbank-Umgebungen und wie können sie zur automatischen Ausführung von Aktionen verwendet werden?\n\nTrigger = Art von Stored Procedure, die automatisch in Reaktion auf bestimmte Ereignisse in einer spezifischen Tabelle oder Ansicht in der Datenbank ausgeführt wird\nEreignisse können Einfügen, Aktualisieren oder Löschen von Daten sein\nEin Trigger wird immer mit einer Tabelle verknüpft\nTrigger aktiviert sich, wenn eine angegebene Datenmanipulations-Operation (DML) ausgeführt wird\n\n\n\nLernkarte AP2 2025 Nr. 110"
+    "text": "DB: Trigger\n\nWie funktionieren Trigger in Datenbank-Umgebungen und wie können sie zur automatischen Ausführung von Aktionen verwendet werden?\n\nTrigger = Art von Stored Procedure, die automatisch in Reaktion auf bestimmte Ereignisse in einer spezifischen Tabelle oder Ansicht in der Datenbank ausgeführt wird\nEreignisse können Einfügen, Aktualisieren oder Löschen von Daten sein\nEin Trigger wird immer mit einer Tabelle verknüpft\nTrigger aktiviert sich, wenn eine angegebene Datenmanipulations-Operation (DML) ausgeführt wird\n\n\n\nLernkarte AP2 2025 Nr. 110",
+    "crumbs": [
+      "06 Datenbanken (SQL, NoSQL)"
+    ]
   },
   {
     "objectID": "06_Datenbanken.html#section",
     "href": "06_Datenbanken.html#section",
     "title": "Datenbanken",
     "section": "",
-    "text": "©torange.biz CC-BY 4.0\n\n\nViel Erfolg!"
+    "text": "©torange.biz CC-BY 4.0\n\n\nViel Erfolg!",
+    "crumbs": [
+      "06 Datenbanken (SQL, NoSQL)"
+    ]
   },
   {
     "objectID": "04_Dateiformate.html#ziele",
