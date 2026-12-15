@@ -19,6 +19,8 @@ website:
         text: 04 Dateiformate (CSV, JSON, XML)
       - href: 05_HTTP_REST_SOAP.qmd
         text: 05 HTTP-Methoden, REST APIs, SOAP
+      - href: 06_Datenbanken.qmd
+        text: 06 Datenbanken (SQL, NoSQL)
 
 format:
   revealjs:
