@@ -1078,19 +1078,17 @@ margin-right: 0; }
 <h2>CSV: Grundlagen</h2>
 <div style="font-size: 2rem">
 <ul>
-<li class="fragment"><strong>CSV = Comma-Separated Values</strong></li>
-<li class="fragment">Textbasiertes Format zur Speicherung tabellarischer Daten</li>
-<li class="fragment">Jede Zeile entspricht einem Datensatz</li>
-<li class="fragment">Werte innerhalb einer Zeile werden durch ein Trennzeichen (Separator) getrennt</li>
-<li class="fragment">Von fast allen Datenbank-, Tabellenkalkulations- und Statistikprogrammen unterstützt</li>
+<li><strong>CSV = Comma-Separated Values</strong></li>
+<li>Textbasiertes Format zur Speicherung tabellarischer Daten</li>
+<li>Jede Zeile entspricht einem Datensatz</li>
+<li>Werte innerhalb einer Zeile werden durch ein Trennzeichen (Separator) getrennt</li>
+<li>Von fast allen Datenbank-, Tabellenkalkulations- und Statistikprogrammen unterstützt</li>
 </ul>
-<div class="fragment">
 <h3 id="beispiel">Beispiel</h3>
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb1"><pre class="sourceCode numberSource text number-lines code-with-copy"><code class="sourceCode"><span id="cb1-1"><a aria-label="1"></a>ID,Name,Ort</span>
 <span id="cb1-2"><a aria-label="2"></a>1,Müller,Dresden</span>
 <span id="cb1-3"><a aria-label="3"></a>2,Schmidt,Leipzig</span>
 <span id="cb1-4"><a aria-label="4"></a>3,Meier,Chemnitz</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
-</div>
 </div>
 </section>
 <section id="csv-separatoren" class="slide level2">
@@ -1110,9 +1108,9 @@ margin-right: 0; }
 <p><br></p>
 <h3 id="warum-unterschiedliche-separatoren">Warum unterschiedliche Separatoren?</h3>
 <ul>
-<li class="fragment">Deutschsprachige Excel-Versionen verwenden oft das Semikolon (;)</li>
-<li class="fragment">In manchen Ländern ist das Komma (,) Dezimaltrennzeichen (10,5); in anderen der Punkt (10.5)</li>
-<li class="fragment">Das eigentliche Trennzeichen muss beim Import bekannt sein</li>
+<li>Deutschsprachige Excel-Versionen verwenden oft das Semikolon (;)</li>
+<li>In manchen Ländern ist das Komma (,) Dezimaltrennzeichen (10,5); in anderen der Punkt (10.5)</li>
+<li>Das eigentliche Trennzeichen muss beim Import bekannt sein</li>
 </ul>
 </div>
 </section>
@@ -1120,15 +1118,15 @@ margin-right: 0; }
 <h2>csv: Zeichencodierung</h2>
 <div style="font-size: 2rem">
 <ul>
-<li class="fragment"><strong>UTF-8</strong>
+<li><strong>UTF-8</strong>
 <ul>
-<li class="fragment">heute Standard</li>
-<li class="fragment">enthält fast alle Schriftzeichen der Welt</li>
-<li class="fragment">hohe Kompatibilität</li>
+<li>heute Standard</li>
+<li>enthält fast alle Schriftzeichen der Welt</li>
+<li>hohe Kompatibilität</li>
 </ul></li>
-<li class="fragment">Veraltete Codierungsstandards: <strong>ISO-8859-1; Windows-1252</strong></li>
-<li class="fragment">Codierung wie “Legende”: Welcher Buchstabe gehört zu welchem Zahlenwert?</li>
-<li class="fragment">Falsche Codierung führt zu Problemen:<br>
+<li>Veraltete Codierungsstandards: <strong>ISO-8859-1; Windows-1252</strong></li>
+<li>Codierung wie “Legende”: Welcher Buchstabe gehört zu welchem Zahlenwert?</li>
+<li>Falsche Codierung führt zu Problemen:<br>
 <code>Müller  →  MÃ¼ller</code></li>
 </ul>
 </div>
@@ -1137,14 +1135,14 @@ margin-right: 0; }
 <h2>csv: Einsatzbereiche</h2>
 <div style="font-size: 2rem">
 <ul>
-<li class="fragment">Datenimport -und -export</li>
-<li class="fragment">Datenaustausch zwischen Anwendungen</li>
-<li class="fragment">Bereitstellung offener Daten <em>(Open Data)</em></li>
+<li>Datenimport -und -export</li>
+<li>Datenaustausch zwischen Anwendungen</li>
+<li>Bereitstellung offener Daten <em>(Open Data)</em></li>
 </ul>
 <h3 id="nachteile">Nachteile</h3>
 <ul>
-<li class="fragment">Hoher Speicherbedarf im Vergleich zu anderen Dateiformaten zur Datenverarbeitung (z. B. in Python oder R)</li>
-<li class="fragment"><strong>Zeilenbasiert</strong>: Beim Laden großer Datenmengen kann man <strong>nicht nur bestimmte Spalten auswählen</strong></li>
+<li>Hoher Speicherbedarf im Vergleich zu anderen Dateiformaten zur Datenverarbeitung (z. B. in Python oder R)</li>
+<li><strong>Zeilenbasiert</strong>: Beim Laden großer Datenmengen kann man <strong>nicht nur bestimmte Spalten auswählen</strong></li>
 </ul>
 </div>
 </section>
@@ -1167,8 +1165,8 @@ margin-right: 0; }
 <p><br></p>
 <p><strong>Beispiele:</strong> Ein Angreifer trägt folgenden Wert ein:</p>
 <ul>
-<li class="fragment"><code>=HYPERLINK(&quot;http://angreifer.de&quot;)</code></li>
-<li class="fragment"><code>=cmd|&#39; /C calc&#39;!A0</code> (“führe folgenden Befehl aus, beende dann Eingabeaufforderung; starte Windows-Taschenrechner”)</li>
+<li><code>=HYPERLINK(&quot;http://angreifer.de&quot;)</code></li>
+<li><code>=cmd|&#39; /C calc&#39;!A0</code> (“führe folgenden Befehl aus, beende dann Eingabeaufforderung; starte Windows-Taschenrechner”)</li>
 </ul>
 </div>
 </section>
@@ -1251,12 +1249,12 @@ display:block!important;
 <h2>JSON: Anwendung</h2>
 <div style="font-size: 2.1rem">
 <ul>
-<li class="fragment"><strong>REST-APIs:</strong> Standardformat für Datenaustausch im Web</li>
-<li class="fragment"><strong>Konfigurationsdateien:</strong> <code>package.json, tsconfig.json</code></li>
-<li class="fragment"><strong>NoSQL-Datenbanken:</strong> MongoDB, CouchDB speichern JSON</li>
-<li class="fragment"><strong>Logs:</strong> Strukturierte Log-Ausgabe</li>
-<li class="fragment"><strong>Frontend-Backend-Kommunikation:</strong> Fetch, AJAX, WebSockets</li>
-<li class="fragment"><strong>JWT Tokens:</strong> Payload ist Base64-codiertes JSON</li>
+<li><strong>REST-APIs:</strong> Standardformat für Datenaustausch im Web</li>
+<li><strong>Konfigurationsdateien:</strong> <code>package.json, tsconfig.json</code></li>
+<li><strong>NoSQL-Datenbanken:</strong> MongoDB, CouchDB speichern JSON</li>
+<li><strong>Logs:</strong> Strukturierte Log-Ausgabe</li>
+<li><strong>Frontend-Backend-Kommunikation:</strong> Fetch, AJAX, WebSockets</li>
+<li><strong>JWT Tokens:</strong> Payload ist Base64-codiertes JSON</li>
 </ul>
 </div>
 <aside class="notes">
@@ -1486,12 +1484,12 @@ display:block!important;
 <div style="font-size: 2rem">
 <p>So schreibst Du gutes JSON:</p>
 <ul>
-<li class="fragment"><strong>Doppelte Anführungszeichen</strong> für Strings und Keys</li>
-<li class="fragment"><strong>2 oder 4 Spaces</strong> für Einrückung</li>
-<li class="fragment"><strong>Keine Kommentare</strong> (nicht erlaubt in JSON)</li>
-<li class="fragment"><strong>UTF-8</strong> als Standard-Encoding</li>
-<li class="fragment"><strong>Konsistente Benennung:</strong> <code>camelCase</code> oder <code>snake_case</code></li>
-<li class="fragment"><strong>keine trailing commas</strong></li>
+<li><strong>Doppelte Anführungszeichen</strong> für Strings und Keys</li>
+<li><strong>2 oder 4 Spaces</strong> für Einrückung</li>
+<li><strong>Keine Kommentare</strong> (nicht erlaubt in JSON)</li>
+<li><strong>UTF-8</strong> als Standard-Encoding</li>
+<li><strong>Konsistente Benennung:</strong> <code>camelCase</code> oder <code>snake_case</code></li>
+<li><strong>keine trailing commas</strong></li>
 </ul>
 </div>
 <aside class="notes">
@@ -1545,7 +1543,7 @@ display:block!important;
 </tr>
 </tbody>
 </table>
-<div class="fragment">
+<div>
 <p>CDATA = <em>Character Data</em>, speichert Text ungefiltert, <br> d. h. ohne dass XML-Sonderzeichen interpretiert werden</p>
 </div>
 </div>
@@ -1568,9 +1566,9 @@ display:block!important;
 <div style="font-size: 2rem">
 <p><strong>Wozu dient die DTD (Dokumenttyp-Definition)</strong> bei der Verwendung von XML-Dateien?</p>
 <ul>
-<li class="fragment">Dokumenttyp-Definition (DTD): Möglichkeit, Struktur und Inhalt von XML-Dokumenten zu definieren</li>
-<li class="fragment">Legt Regeln und Beschränkungen für Elemente, Attribute und deren Beziehungen in einem XML-Dokument fest</li>
-<li class="fragment">Stellt eine formale Beschreibung bereit, die es ermöglicht, die <strong>Gültigkeit</strong> und <strong>Konformität</strong> eines XML-Dokuments zu überprüfen</li>
+<li>Dokumenttyp-Definition (DTD): Möglichkeit, Struktur und Inhalt von XML-Dokumenten zu definieren</li>
+<li>Legt Regeln und Beschränkungen für Elemente, Attribute und deren Beziehungen in einem XML-Dokument fest</li>
+<li>Stellt eine formale Beschreibung bereit, die es ermöglicht, die <strong>Gültigkeit</strong> und <strong>Konformität</strong> eines XML-Dokuments zu überprüfen</li>
 </ul>
 </div>
 <aside class="notes">
@@ -1595,15 +1593,15 @@ display:block!important;
 <div class="column">
 <h3 id="well-formed">Well-formed</h3>
 <ul>
-<li class="fragment">Eine <em>well-formed</em> XML-Datei erfüllt die <strong>syntaktischen Regeln</strong> des XML-Formats</li>
-<li class="fragment">folgt den XML-Konventionen: korrektes <strong>Verschachteln</strong> von Elementen, Verwendung von <strong>Tags und Attribute</strong>n gemäß XML-Spezifikation</li>
-<li class="fragment">kann von einem <strong>XML-Parser</strong> gelesen werden, <strong>ohne</strong> dass <strong>Syntaxfehler</strong> auftreten</li>
+<li>Eine <em>well-formed</em> XML-Datei erfüllt die <strong>syntaktischen Regeln</strong> des XML-Formats</li>
+<li>folgt den XML-Konventionen: korrektes <strong>Verschachteln</strong> von Elementen, Verwendung von <strong>Tags und Attribute</strong>n gemäß XML-Spezifikation</li>
+<li>kann von einem <strong>XML-Parser</strong> gelesen werden, <strong>ohne</strong> dass <strong>Syntaxfehler</strong> auftreten</li>
 </ul>
 </div><div class="column">
 <h3 id="valid">Valid</h3>
 <ul>
-<li class="fragment">Eine <em>valid</em> XML-Datei erfüllt nicht nur die syntaktischen Anforderungen, sondern entspricht auch den <strong>Regeln und Einschränkungen</strong> einer definierten <strong>Dokumenttyp-Definition (DTD)</strong> oder eines <strong>XML-Schemas</strong></li>
-<li class="fragment">wird auf Konformität mit den in der DTD oder im XML-Schema festgelegten Regeln überprüft</li>
+<li>Eine <em>valid</em> XML-Datei erfüllt nicht nur die syntaktischen Anforderungen, sondern entspricht auch den <strong>Regeln und Einschränkungen</strong> einer definierten <strong>Dokumenttyp-Definition (DTD)</strong> oder eines <strong>XML-Schemas</strong></li>
+<li>wird auf Konformität mit den in der DTD oder im XML-Schema festgelegten Regeln überprüft</li>
 </ul>
 </div></div>
 </div>
@@ -1629,16 +1627,16 @@ display:block!important;
 <div class="column">
 <h3 id="csv">CSV</h3>
 <ul>
-<li class="fragment">Textbasiertes Format, bei dem Daten in Tabellenform organisiert sind</li>
-<li class="fragment">Jede Zeile repräsentiert einen Datensatz</li>
-<li class="fragment">die einzelnen Werte innerhalb einer Zeile sind durch Trennzeichen getrennt</li>
-<li class="fragment">CSV enthält normalerweise keine Strukturinformationen oder Hierarchie</li>
+<li>Textbasiertes Format, bei dem Daten in Tabellenform organisiert sind</li>
+<li>Jede Zeile repräsentiert einen Datensatz</li>
+<li>die einzelnen Werte innerhalb einer Zeile sind durch Trennzeichen getrennt</li>
+<li>CSV enthält normalerweise keine Strukturinformationen oder Hierarchie</li>
 </ul>
 </div><div class="column">
 <h3 id="xml">XML</h3>
 <ul>
-<li class="fragment">Markup-Sprache, die eine hierarchische Struktur verwendet</li>
-<li class="fragment">Daten werden in Tags eingebettet und können hierarchisch verschachtelt werden, um komplexe Hierarchien darzustellen</li>
+<li>Markup-Sprache, die eine hierarchische Struktur verwendet</li>
+<li>Daten werden in Tags eingebettet und können hierarchisch verschachtelt werden, um komplexe Hierarchien darzustellen</li>
 </ul>
 </div></div>
 </div>
@@ -1718,16 +1716,16 @@ display:block!important;
 <div class="column">
 <h3 id="xml-1">XML</h3>
 <ul>
-<li class="fragment">XML bevorzugen bei: SOAP, Dokumenten-Formaten, XSLT, Namespaces, Attributen, Schemas (XSD)</li>
-<li class="fragment">XML-Vorteile: Attribute, Kommentare, Mixed Content, Namespaces, XPath / XSLT</li>
-<li class="fragment">oft besser für Enterprise / SOAP</li>
+<li>XML bevorzugen bei: SOAP, Dokumenten-Formaten, XSLT, Namespaces, Attributen, Schemas (XSD)</li>
+<li>XML-Vorteile: Attribute, Kommentare, Mixed Content, Namespaces, XPath / XSLT</li>
+<li>oft besser für Enterprise / SOAP</li>
 </ul>
 </div><div class="column">
 <h3 id="json">JSON</h3>
 <ul>
-<li class="fragment">JSON bevorzugen bei: REST-APIs, Konfigurationen, moderne Web-Apps, NoSQL-Datenbanken</li>
-<li class="fragment">JSON-Vorteile: kompakter, schneller zu parsen, native Datentypen</li>
-<li class="fragment">oft besser geeignet für neue Projekte</li>
+<li>JSON bevorzugen bei: REST-APIs, Konfigurationen, moderne Web-Apps, NoSQL-Datenbanken</li>
+<li>JSON-Vorteile: kompakter, schneller zu parsen, native Datentypen</li>
+<li>oft besser geeignet für neue Projekte</li>
 </ul>
 </div></div>
 <aside class="notes">
@@ -1748,15 +1746,15 @@ display:block!important;
 <h2>XML: XSD, XPath, XSLT</h2>
 <div style="font-size: 2rem">
 <ul>
-<li class="fragment">XSD: <em>XML Schema Definition</em>, moderner Nachfolger von <br> DTD - <em>Document Type Definition</em>
+<li>XSD: <em>XML Schema Definition</em>, moderner Nachfolger von <br> DTD - <em>Document Type Definition</em>
 <ul>
-<li class="fragment">beschreibt und validiert XML-Dateien</li>
-<li class="fragment">kann im Gegensatz zu DTD Datentypen und Wertebereiche prüfen</li>
-<li class="fragment">Beispiel: Mit XSD kann man festlegen, dass <code>alter</code> eine Ganzzahl zwischen 0 und 150 sein muss</li>
-<li class="fragment">DTD kann nur festlegen, dass das Element <code>alter</code> vorhanden ist und Text enthält</li>
+<li>beschreibt und validiert XML-Dateien</li>
+<li>kann im Gegensatz zu DTD Datentypen und Wertebereiche prüfen</li>
+<li>Beispiel: Mit XSD kann man festlegen, dass <code>alter</code> eine Ganzzahl zwischen 0 und 150 sein muss</li>
+<li>DTD kann nur festlegen, dass das Element <code>alter</code> vorhanden ist und Text enthält</li>
 </ul></li>
-<li class="fragment">XPath: findet Elemente in XML</li>
-<li class="fragment">XSLT: transformiert XML in andere Formate</li>
+<li>XPath: findet Elemente in XML</li>
+<li>XSLT: transformiert XML in andere Formate</li>
 </ul>
 </div>
 </section>
@@ -1778,7 +1776,7 @@ display:block!important;
 <span id="cb7-11"><a aria-label="11"></a>  &lt;/xs:complexType&gt;</span>
 <span id="cb7-12"><a aria-label="12"></a> &lt;/xs:element&gt;</span>
 <span id="cb7-13"><a aria-label="13"></a>&lt;/xs:schema&gt;</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
-</div><div class="column fragment" style="width:40%;">
+</div><div class="column" style="width:40%;">
 <h3 id="passendes-xml">Passendes XML</h3>
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb8"><pre class="sourceCode numberSource text number-lines code-with-copy"><code class="sourceCode"><span id="cb8-1"><a aria-label="1"></a>&lt;?xml version=&quot;1.0&quot;?&gt;</span>
 <span id="cb8-2"><a aria-label="2"></a>&lt;note&gt;</span>
@@ -1796,20 +1794,20 @@ display:block!important;
 <p><strong>Welche Unterschied bestehen zwischen strukturierten, semi-strukturierten und unstrukturierten Daten?</strong></p>
 <h4 id="strukturierte-daten">Strukturierte Daten</h4>
 <ul>
-<li class="fragment">Klar definierte, erwartete Struktur</li>
-<li class="fragment">Können leicht in relationalen Datenbanken gespeichert und abgefragt werden</li>
+<li>Klar definierte, erwartete Struktur</li>
+<li>Können leicht in relationalen Datenbanken gespeichert und abgefragt werden</li>
 </ul>
 <h4 id="semistrukturierte-daten">Semistrukturierte Daten</h4>
 <ul>
-<li class="fragment">Fallen irgendwo zwischen strukturierte und unstruktierte Daten</li>
-<li class="fragment">Haben eine gewisse Struktur, die aber nicht so streng definiert ist</li>
-<li class="fragment">Können Metadaten oder Tags enthalten, die den Daten Kontext und Bedeutung verleihen, wie z. B. XML und JSON-Dateien</li>
+<li>Fallen irgendwo zwischen strukturierte und unstruktierte Daten</li>
+<li>Haben eine gewisse Struktur, die aber nicht so streng definiert ist</li>
+<li>Können Metadaten oder Tags enthalten, die den Daten Kontext und Bedeutung verleihen, wie z. B. XML und JSON-Dateien</li>
 </ul>
 <h4 id="unstrukturierte-daten">Unstrukturierte Daten</h4>
 <ul>
-<li class="fragment">Haben keine spezifische Struktur</li>
-<li class="fragment">Kommen in vielen verschiedenen Formaten vor</li>
-<li class="fragment">Beispiele: Bilder, Audio- und Videodateien und Webseiten</li>
+<li>Haben keine spezifische Struktur</li>
+<li>Kommen in vielen verschiedenen Formaten vor</li>
+<li>Beispiele: Bilder, Audio- und Videodateien und Webseiten</li>
 </ul>
 </div>
 <aside class="notes">
@@ -3086,7 +3084,7 @@ window.QuartoSupport = function () {
         }
           var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
           var mailtoRegex = new RegExp(/^mailto:/);
-            var filterRegex = new RegExp("https:\/\/fjodor\.github\.io\/lf8\/");
+            var filterRegex = new RegExp("https:\/\/fjodor\.github\.io\/LF8\/");
           var isInternal = (href) => {
               return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
           }

@@ -104,7 +104,7 @@
     "href": "06_Datenbanken.html#datenbank-anomalien",
     "title": "Datenbanken",
     "section": "Datenbank-Anomalien",
-    "text": "Datenbank-Anomalien\n\nDef.: Datenbankanomalien sind Probleme, die in einer Datenbank auftreten und zu Inkonsistenzen oder unerwünschten Effekten führen können.\n\n\n\n\n\n\n\n\n\nAnomalie\nBeschreibung\nBeispiel\n\n\n\n\nEinfüge-Anomalie\nDaten können nicht ohne Zusatzinfo eingefügt werden\nNeuer Kunde ohne Auftrag\n\n\nÄnderungs-Anomalie\nÄnderung an mehreren Stellen nötig\nKundenadresse in jeder Bestellung\n\n\nLösch-Anomalie\nBeim Löschen gehen andere Daten verloren\nLetzter Auftrag gelöscht → Kundendaten weg\n\n\n\n\nLösung:\n\nNormalisierung → Redundanzen eliminieren:\n\nAufteilung von Tabellen\nklare Definition von Beziehungen zwischen Tabellen\n\n\n\n\nvgl. Lernkarte AP2 2025 Nr. 105",
+    "text": "Datenbank-Anomalien\n\nDef.: Datenbankanomalien sind Probleme, die in einer Datenbank auftreten und zu Inkonsistenzen oder unerwünschten Effekten führen können.\n\n\n\n\n\n\n\n\n\nAnomalie\nBeschreibung\nBeispiel\n\n\n\n\nEinfüge-Anomalie\nDaten können nicht ohne Zusatzinfo eingefügt werden\nNeuer Kunde ohne Auftrag\n\n\nÄnderungs-Anomalie\nÄnderung an mehreren Stellen nötig\nKundenadresse in jeder Bestellung\n\n\nLösch-Anomalie\nBeim Löschen gehen andere Daten verloren\nLetzter Auftrag gelöscht → Kundendaten weg\n\n\n\n\nLösung:\n\n\nNormalisierung → Redundanzen eliminieren:\n\nAufteilung von Tabellen\nklare Definition von Beziehungen zwischen Tabellen\n\n\n\n\n\nvgl. Lernkarte AP2 2025 Nr. 105",
     "crumbs": [
       "06 Datenbanken (SQL, NoSQL)"
     ]
@@ -144,7 +144,7 @@
     "href": "06_Datenbanken.html#normalisierung-funktionale-abhängigkeit",
     "title": "Datenbanken",
     "section": "Normalisierung: Funktionale Abhängigkeit",
-    "text": "Normalisierung: Funktionale Abhängigkeit\n\nDefinition: Ein Attribut B ist funktional abhängig von Attribut A, wenn zu jedem Wert von A genau ein Wert von B gehört.\nSchreibweise: A → B (A bestimmt B)\nBeispiele:\n\nKundenNr → Name (zu jeder KundenNr gehört genau ein Name)\nBestellNr → Datum (zu jeder BestellNr gehört genau ein Datum)\nPLZ → Ort (zu jeder PLZ gehört genau ein Ort) - vereinfacht",
+    "text": "Normalisierung: Funktionale Abhängigkeit\n\nDefinition: Ein Attribut B ist funktional abhängig von Attribut A, wenn zu jedem Wert von A genau ein Wert von B gehört.\nSchreibweise: A → B (A bestimmt B)\n\nBeispiele:\n\nKundenNr → Name (zu jeder KundenNr gehört genau ein Name)\nBestellNr → Datum (zu jeder BestellNr gehört genau ein Datum)\nPLZ → Ort (zu jeder PLZ gehört genau ein Ort) - vereinfacht",
     "crumbs": [
       "06 Datenbanken (SQL, NoSQL)"
     ]
@@ -164,7 +164,7 @@
     "href": "06_Datenbanken.html#normalisierung-transitive-abhängigkeit",
     "title": "Datenbanken",
     "section": "Normalisierung: Transitive Abhängigkeit",
-    "text": "Normalisierung: Transitive Abhängigkeit\n\nDefinition: B ist transitiv abhängig von A, wenn A → C und C → B gilt, wobei C kein Schlüsselattribut ist.\nSchreibweise: A → C → B\nBeispiel: KundenNr → PLZ → Ort\n\nKundenNr bestimmt PLZ\nPLZ bestimmt Ort\nAlso: Ort ist transitiv abhängig von KundenNr (über PLZ)",
+    "text": "Normalisierung: Transitive Abhängigkeit\n\nDefinition: B ist transitiv abhängig von A, wenn A → C und C → B gilt, wobei C kein Schlüsselattribut ist.\nSchreibweise: A → C → B\n\nBeispiel: KundenNr → PLZ → Ort\n\nKundenNr bestimmt PLZ\nPLZ bestimmt Ort\nAlso: Ort ist transitiv abhängig von KundenNr (über PLZ)",
     "crumbs": [
       "06 Datenbanken (SQL, NoSQL)"
     ]
@@ -174,7 +174,7 @@
     "href": "06_Datenbanken.html#normalisierung-beispiel",
     "title": "Datenbanken",
     "section": "Normalisierung: Beispiel",
-    "text": "Normalisierung: Beispiel\n\nAusgangspunkt\n\n\n\n\n\n\n\n\n\n\n\n\nBestellNr\nDatum\nKundenName\nKundenOrt\nArtikel\nPreis\n\n\n\n\n1001\n2024-01-15\nMüller GmbH\nBerlin\nServer, Switch\n5000, 500\n\n\n1002\n2024-01-20\nMüller GmbH\nBerlin\nKabel\n50\n\n\n\n\n\nProbleme\n\nMehrere Werte in einer Zelle (Artikel, Preis)\nRedundanz (KundenName / Ort)",
+    "text": "Normalisierung: Beispiel\n\nAusgangspunkt\n\n\n\n\n\n\n\n\n\n\n\n\nBestellNr\nDatum\nKundenName\nKundenOrt\nArtikel\nPreis\n\n\n\n\n1001\n2024-01-15\nMüller GmbH\nBerlin\nServer, Switch\n5000, 500\n\n\n1002\n2024-01-20\nMüller GmbH\nBerlin\nKabel\n50\n\n\n\n\n\nProbleme\n\n\nMehrere Werte in einer Zelle (Artikel, Preis)\nRedundanz (KundenName / Ort)",
     "crumbs": [
       "06 Datenbanken (SQL, NoSQL)"
     ]
@@ -204,7 +204,7 @@
     "href": "06_Datenbanken.html#beispiel-3nf",
     "title": "Datenbanken",
     "section": "Beispiel: 3NF",
-    "text": "Beispiel: 3NF\n\n\n\n\n\nBestellNr\nDatum\nKundenName\nKOrt\n\n\n\n\n1001\n2024-01-15\nMüller GmbH\nBerlin\n\n\n\n\n\n\n\nBestellNr\nArtikel\nPreis\n\n\n\n\n1001\nServer\n5000\n\n\n1001\nSwitch\n500\n\n\n\n\n\nForderung: Keine transitiven Abhängigkeiten\n\nWo ist 3NF verletzt? KundenOrt hängt von KundenName ab (transitiv)\nLösung? Auslagerung in separate Tabelle\n\nKunde: KundenID, KundenName, KundenOrt\nBestellung: BestellNr, Datum, KundenID (FK)\nBestellPosition: BestellNr (FK), Artikel, Preis",
+    "text": "Beispiel: 3NF\n\n\n\n\n\nBestellNr\nDatum\nKundenName\nKOrt\n\n\n\n\n1001\n2024-01-15\nMüller GmbH\nBerlin\n\n\n\n\n\n\n\nBestellNr\nArtikel\nPreis\n\n\n\n\n1001\nServer\n5000\n\n\n1001\nSwitch\n500\n\n\n\n\n\nForderung: Keine transitiven Abhängigkeiten\n\n\nWo ist 3NF verletzt? KundenOrt hängt von KundenName ab (transitiv)\nLösung? Auslagerung in separate Tabelle\n\nKunde: KundenID, KundenName, KundenOrt\nBestellung: BestellNr, Datum, KundenID (FK)\nBestellPosition: BestellNr (FK), Artikel, Preis",
     "crumbs": [
       "06 Datenbanken (SQL, NoSQL)"
     ]
@@ -224,7 +224,7 @@
     "href": "06_Datenbanken.html#datenbanken-acid",
     "title": "Datenbanken",
     "section": "Datenbanken: ACID",
-    "text": "Datenbanken: ACID\n\n\nA: Atomicity = Atomität: Transaktion wird entweder vollständig oder gar nicht ausgeführt; falls Fehler: Rollback\nC: Consistency = Konsistenz: Datenbank führt nur Transaktionen aus, die alle vordefinierten Regeln, Gesetze und Integritätsbedingungen einhalten\nI: Isolation = Isolation: Gleichzeitig laufende Transaktionen behindern sich nicht gegenseitig; sie wirken so, als würden sie nacheinander ablaufen\nD: Durability = Dauerhaftigkeit: Sobald eine Transaktion erfolgreich abgeschlossen (committed) ist, bleiben die Änderungen dauerhaft gespeichert - selbst bei einem Stromausfall oder Systemabsturz\nBeispiel: Bei einer Überweisung werden beide Buchungen  (A: -100€; B: +100€) als eine Transaktion betrachtet.\n\nVertreter: PostgreSQL, Oracle, SQL Server, MySQL / InnoDB",
+    "text": "Datenbanken: ACID\n\n\n\nA: Atomicity = Atomität: Transaktion wird entweder vollständig oder gar nicht ausgeführt; falls Fehler: Rollback\nC: Consistency = Konsistenz: Datenbank führt nur Transaktionen aus, die alle vordefinierten Regeln, Gesetze und Integritätsbedingungen einhalten\nI: Isolation = Isolation: Gleichzeitig laufende Transaktionen behindern sich nicht gegenseitig; sie wirken so, als würden sie nacheinander ablaufen\nD: Durability = Dauerhaftigkeit: Sobald eine Transaktion erfolgreich abgeschlossen (committed) ist, bleiben die Änderungen dauerhaft gespeichert - selbst bei einem Stromausfall oder Systemabsturz\nBeispiel: Bei einer Überweisung werden beide Buchungen  (A: -100€; B: +100€) als eine Transaktion betrachtet.\n\n\nVertreter: PostgreSQL, Oracle, SQL Server, MySQL / InnoDB",
     "crumbs": [
       "06 Datenbanken (SQL, NoSQL)"
     ]
@@ -234,7 +234,7 @@
     "href": "06_Datenbanken.html#datenbanken-base",
     "title": "Datenbanken",
     "section": "Datenbanken: BASE",
-    "text": "Datenbanken: BASE\n\n\nBASE: Basically available, soft state, and eventually consistent  = grundsätzlich verfügbar, weicher Zustand, und schließlich konsistent\nBenutzer können jederzeit gleichzeitig zugreifen; ein Benutzer muss nicht warten, bis andere ihre Transaktionen abgeschlossen haben\nsoft state: Daten können vorübergehend temporäre Zustände haben, die sich auch ohne externe Trigger / Eingaben ändern können\nBeispiel: Beitrag in sozialen Netzwerken wird von mehreren Benutzern gleichzeitig bearbeitet; Änderung nicht sofort für alle sichtbar; später wird Beitrag automatisch aktualisiert\neventually consistent: Datensatz erreicht Konsistenz, wenn alle gleichzeitigen Aktualisierungen abgeschlossen sind\n\nVertreter: Cassandra, Riak, DynamoDB",
+    "text": "Datenbanken: BASE\n\n\n\nBASE: Basically available, soft state, and eventually consistent  = grundsätzlich verfügbar, weicher Zustand, und schließlich konsistent\nBenutzer können jederzeit gleichzeitig zugreifen; ein Benutzer muss nicht warten, bis andere ihre Transaktionen abgeschlossen haben\nsoft state: Daten können vorübergehend temporäre Zustände haben, die sich auch ohne externe Trigger / Eingaben ändern können\nBeispiel: Beitrag in sozialen Netzwerken wird von mehreren Benutzern gleichzeitig bearbeitet; Änderung nicht sofort für alle sichtbar; später wird Beitrag automatisch aktualisiert\neventually consistent: Datensatz erreicht Konsistenz, wenn alle gleichzeitigen Aktualisierungen abgeschlossen sind\n\n\nVertreter: Cassandra, Riak, DynamoDB",
     "crumbs": [
       "06 Datenbanken (SQL, NoSQL)"
     ]
@@ -254,7 +254,7 @@
     "href": "06_Datenbanken.html#cap-theorem-vs.-acid-und-base",
     "title": "Datenbanken",
     "section": "CAP-Theorem vs. ACID und BASE",
-    "text": "CAP-Theorem vs. ACID und BASE\n\nCAP-Theorem: Consistency, Availability, Partition Tolerance\nBei Netzwerkausfällen kann man nicht alle drei gleichzeitig garantieren.\n\n\nBASE\n\npriorisiert Availability und Partition Tolerance\nDatenbank bleibt hochverfügbar und verteilt\nbessere Skalierbarkeit\nKonsistenz wird notfalls erst später erreicht; eventual consistency\n\n\nACID\n\npriorisiert Consistency: Datenbank nach jeder Transaktion sofort konsistent",
+    "text": "CAP-Theorem vs. ACID und BASE\n\nCAP-Theorem: Consistency, Availability, Partition Tolerance\nBei Netzwerkausfällen kann man nicht alle drei gleichzeitig garantieren.\n\n\nBASE\n\n\npriorisiert Availability und Partition Tolerance\nDatenbank bleibt hochverfügbar und verteilt\nbessere Skalierbarkeit\nKonsistenz wird notfalls erst später erreicht; eventual consistency\n\n\n\nACID\n\n\npriorisiert Consistency: Datenbank nach jeder Transaktion sofort konsistent",
     "crumbs": [
       "06 Datenbanken (SQL, NoSQL)"
     ]
@@ -324,7 +324,7 @@
     "href": "04_Dateiformate.html#csv-grundlagen",
     "title": "Dateiformate",
     "section": "CSV: Grundlagen",
-    "text": "CSV: Grundlagen\n\n\nCSV = Comma-Separated Values\nTextbasiertes Format zur Speicherung tabellarischer Daten\nJede Zeile entspricht einem Datensatz\nWerte innerhalb einer Zeile werden durch ein Trennzeichen (Separator) getrennt\nVon fast allen Datenbank-, Tabellenkalkulations- und Statistikprogrammen unterstützt\n\n\nBeispiel\nID,Name,Ort\n1,Müller,Dresden\n2,Schmidt,Leipzig\n3,Meier,Chemnitz",
+    "text": "CSV: Grundlagen\n\n\nCSV = Comma-Separated Values\nTextbasiertes Format zur Speicherung tabellarischer Daten\nJede Zeile entspricht einem Datensatz\nWerte innerhalb einer Zeile werden durch ein Trennzeichen (Separator) getrennt\nVon fast allen Datenbank-, Tabellenkalkulations- und Statistikprogrammen unterstützt\n\nBeispiel\nID,Name,Ort\n1,Müller,Dresden\n2,Schmidt,Leipzig\n3,Meier,Chemnitz",
     "crumbs": [
       "04 Dateiformate (CSV, JSON, XML)"
     ]
@@ -614,7 +614,7 @@
     "href": "02_Algorithmen.html#sortieralgorithmen-bubble-sort",
     "title": "Python und Algorithmen",
     "section": "Sortieralgorithmen: Bubble Sort",
-    "text": "Sortieralgorithmen: Bubble Sort\n\nVergleicht wiederholt benachbarte Elemente und vertauscht sie, wenn sie sich in der falschen Reihenfolge befinden\nGrößte Elemente “wandern” pro Durchlauf nach rechts (wie Blasen nach oben)\nWird wiederholt, bis keine Vertauschungen mehr nötig sind\nVorteil: relativ einfach zu verstehen\nNachteil: ineffizient bei großen Datenmengen\nLaufzeit: O(n²)",
+    "text": "Sortieralgorithmen: Bubble Sort\n\n\nVergleicht wiederholt benachbarte Elemente und vertauscht sie, wenn sie sich in der falschen Reihenfolge befinden\nGrößte Elemente “wandern” pro Durchlauf nach rechts (wie Blasen nach oben)\nWird wiederholt, bis keine Vertauschungen mehr nötig sind\nVorteil: relativ einfach zu verstehen\nNachteil: ineffizient bei großen Datenmengen\nLaufzeit: O(n²)",
     "crumbs": [
       "02 Algorithmen"
     ]
@@ -664,7 +664,7 @@
     "href": "02_Algorithmen.html#sortieralgorithmen-selection-sort",
     "title": "Python und Algorithmen",
     "section": "Sortieralgorithmen: Selection Sort",
-    "text": "Sortieralgorithmen: Selection Sort\n\nSucht im unsortierten Teil das kleinste (oder größte) Element\nTauscht es an die aktuelle Position\nVerschiebt die Grenze zwischen sortiertem und unsortiertem Bereich Schritt für Schritt\nWenige Vertauschungen, aber viele Vergleiche\nLaufzeit: O(n²)",
+    "text": "Sortieralgorithmen: Selection Sort\n\n\nSucht im unsortierten Teil das kleinste (oder größte) Element\nTauscht es an die aktuelle Position\nVerschiebt die Grenze zwischen sortiertem und unsortiertem Bereich Schritt für Schritt\nWenige Vertauschungen, aber viele Vergleiche\nLaufzeit: O(n²)",
     "crumbs": [
       "02 Algorithmen"
     ]
@@ -684,7 +684,7 @@
     "href": "02_Algorithmen.html#sortieralgorithmen-insertion-sort",
     "title": "Python und Algorithmen",
     "section": "Sortieralgorithmen: Insertion Sort",
-    "text": "Sortieralgorithmen: Insertion Sort\n\nBaut die sortierte Liste schrittweise auf\nNimmt das nächste Element und fügt es an der richtigen Stelle im bereits sortierten Teil ein\nGut für kleine oder fast sortierte Listen\nIntuitiv (ähnlich wie Kartensortieren in der Hand)\nLaufzeit: O(n²), aber sehr schnell für fast sortierte Daten",
+    "text": "Sortieralgorithmen: Insertion Sort\n\n\nBaut die sortierte Liste schrittweise auf\nNimmt das nächste Element und fügt es an der richtigen Stelle im bereits sortierten Teil ein\nGut für kleine oder fast sortierte Listen\nIntuitiv (ähnlich wie Kartensortieren in der Hand)\nLaufzeit: O(n²), aber sehr schnell für fast sortierte Daten",
     "crumbs": [
       "02 Algorithmen"
     ]
@@ -704,7 +704,7 @@
     "href": "02_Algorithmen.html#sortieralgorithmen-merge-sort",
     "title": "Python und Algorithmen",
     "section": "Sortieralgorithmen: Merge Sort",
-    "text": "Sortieralgorithmen: Merge Sort\n\nTeilt die Liste rekursiv in immer kleinere Hälften\nSortiert die Teilstücke und führt sie geordnet wieder zusammen („merge“)\nNutzt das Prinzip Divide and Conquer (“Teile und herrsche”)\nSehr effizient, auch bei großen Datenmengen\nLaufzeit: O(n log n)\nStabil und gut parallelisierbar",
+    "text": "Sortieralgorithmen: Merge Sort\n\n\nTeilt die Liste rekursiv in immer kleinere Hälften\nSortiert die Teilstücke und führt sie geordnet wieder zusammen („merge“)\nNutzt das Prinzip Divide and Conquer (“Teile und herrsche”)\nSehr effizient, auch bei großen Datenmengen\nLaufzeit: O(n log n)\nStabil und gut parallelisierbar",
     "crumbs": [
       "02 Algorithmen"
     ]
@@ -984,7 +984,7 @@
     "href": "03_OOP_Klassendiagramm.html#oop-polymorphie-vielgestaltigkeit",
     "title": "OOP, Klassendiagramm",
     "section": "OOP: Polymorphie (“Vielgestaltigkeit”)",
-    "text": "OOP: Polymorphie (“Vielgestaltigkeit”)\n\nDefinition: Polymorphie (Vielgestaltigkeit) bedeutet, dass Objekte verschiedener Klassen über eine gemeinsame Schnittstelle angesprochen werden können und sich unterschiedlich verhalten.\n\nWie wird das unterschiedliche Verhalten der Objekte ausgelöst?\ndurch den Datentyp oder die Klasse\nKlassen teilen Methoden, aber die Implementierungen der Methoden können variieren\nWann wird entschieden, welche Implementierung ausgeführt wird? Zur Laufzeit! Tatsächlicher Objekttyp entscheidet\nverbessert Flexibilität\nerhöht Wiederverwendbarkeit von Code\nerleichtert standardisierte Schnittstellen\n\n\n\nLernkarten AP2 2025 Nr. 141",
+    "text": "OOP: Polymorphie (“Vielgestaltigkeit”)\n\nDefinition: Polymorphie (Vielgestaltigkeit) bedeutet, dass Objekte verschiedener Klassen über eine gemeinsame Schnittstelle angesprochen werden können und sich unterschiedlich verhalten.\n\n\nWie wird das unterschiedliche Verhalten der Objekte ausgelöst?\ndurch den Datentyp oder die Klasse\nKlassen teilen Methoden, aber die Implementierungen der Methoden können variieren\nWann wird entschieden, welche Implementierung ausgeführt wird? Zur Laufzeit! Tatsächlicher Objekttyp entscheidet\nverbessert Flexibilität\nerhöht Wiederverwendbarkeit von Code\nerleichtert standardisierte Schnittstellen\n\n\n\n\nLernkarten AP2 2025 Nr. 141",
     "crumbs": [
       "03 OOP Klassendiagramm"
     ]
@@ -1084,7 +1084,7 @@
     "href": "03_OOP_Klassendiagramm.html#klassendiagramm-erläuterung",
     "title": "OOP, Klassendiagramm",
     "section": "Klassendiagramm: Erläuterung",
-    "text": "Klassendiagramm: Erläuterung\n\nDas Klassendiagramm zeigt Klassen, ihre Attribute und Methoden sowie Beziehungen zwischen Klassen.\n\nKlassen und Objekte: Welche Klassen gibt es und welche Objekte repräsentieren sie?\nAttribute und Operationen: Welche Eigenschaften und Verhaltensweisen haben die Klassen?\nBeziehungen: Wie sind die Klassen miteinander verknüpft (z. B. durch Assoziationen und Vererbungen)?\nSichtbarkeit: Welche Attribute und Operationen sind öffentlich, privat oder geschützt?\nKardinalität: Wie viele Instanzen einer Klasse können mit einer anderen in Beziehung stehen?\n\n\n\nLernkarten AP2 2025 Nr. 131",
+    "text": "Klassendiagramm: Erläuterung\n\nDas Klassendiagramm zeigt Klassen, ihre Attribute und Methoden sowie Beziehungen zwischen Klassen.\n\n\nKlassen und Objekte: Welche Klassen gibt es und welche Objekte repräsentieren sie?\nAttribute und Operationen: Welche Eigenschaften und Verhaltensweisen haben die Klassen?\nBeziehungen: Wie sind die Klassen miteinander verknüpft (z. B. durch Assoziationen und Vererbungen)?\nSichtbarkeit: Welche Attribute und Operationen sind öffentlich, privat oder geschützt?\nKardinalität: Wie viele Instanzen einer Klasse können mit einer anderen in Beziehung stehen?\n\n\n\n\nLernkarten AP2 2025 Nr. 131",
     "crumbs": [
       "03 OOP Klassendiagramm"
     ]
@@ -1224,7 +1224,7 @@
     "href": "05_HTTP_REST_SOAP.html#osm-anfrage-und-antwort",
     "title": "HTTP-Methoden, REST und SOAP",
     "section": "OSM: Anfrage und Antwort",
-    "text": "OSM: Anfrage und Antwort\n\nAnfrage\nGET /search?q=Dresden+Hauptbahnhof&format=jsonv2\nAntwort (gekürzt)\n{\n  \"lat\": \"51.0404713\",\n  \"lon\": \"13.7317066\",\n  \"display_name\": \"Dresden Hauptbahnhof, ...\"\n}\n\nAnfrage erfolgt über HTTP\nAntwort wird als JSON geliefert\nDie Daten können direkt in Python weiterverarbeitet werden",
+    "text": "OSM: Anfrage und Antwort\n\nAnfrage\nGET /search?q=Dresden+Hauptbahnhof&format=jsonv2\nAntwort (gekürzt)\n{\n  \"lat\": \"51.0404713\",\n  \"lon\": \"13.7317066\",\n  \"display_name\": \"Dresden Hauptbahnhof, ...\"\n}\n\n\nAnfrage erfolgt über HTTP\nAntwort wird als JSON geliefert\nDie Daten können direkt in Python weiterverarbeitet werden",
     "crumbs": [
       "05 HTTP-Methoden, REST APIs, SOAP"
     ]
@@ -1324,7 +1324,7 @@
     "href": "05_HTTP_REST_SOAP.html#rest-apis-grundlagen",
     "title": "HTTP-Methoden, REST und SOAP",
     "section": "REST APIs: Grundlagen",
-    "text": "REST APIs: Grundlagen\n\nGrundlagen siehe LF7: REST\n\nREST = Representational State Transfer\n\nAPI = Application Programming Interface\n\nREST-API: Set von Regeln und Konventionen für den Aufbau von Webdiensten\nNutzt Standard-HTTP-Methoden (wie GET, POST, PUT, DELETE) zur Interaktion mit Ressourcen, die durch eindeutige URLs identifiziert werden\nZustandslos: jede Anfrage enthält alle Informationen, die benötigt werden, um sie zu bearbeiten, ohne sich auf frühere Anfragen zu beziehen\n\n\n\nLernkarte AP2 2025 Nr. 163",
+    "text": "REST APIs: Grundlagen\n\nGrundlagen siehe LF7: REST\n\n\nREST = Representational State Transfer\n\nAPI = Application Programming Interface\n\nREST-API: Set von Regeln und Konventionen für den Aufbau von Webdiensten\nNutzt Standard-HTTP-Methoden (wie GET, POST, PUT, DELETE) zur Interaktion mit Ressourcen, die durch eindeutige URLs identifiziert werden\nZustandslos: jede Anfrage enthält alle Informationen, die benötigt werden, um sie zu bearbeiten, ohne sich auf frühere Anfragen zu beziehen\n\n\n\n\nLernkarte AP2 2025 Nr. 163",
     "crumbs": [
       "05 HTTP-Methoden, REST APIs, SOAP"
     ]
