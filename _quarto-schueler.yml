@@ -1,0 +1,43 @@
+project:
+  type: website
+
+website:
+  title: "LF8"
+  sidebar:
+    style: "docked"
+    search: false   # später auf true setzen
+    contents:
+      - href: index.qmd
+        text: Home
+      - href: 01_Willkommen_Struktur.qmd
+        text: 01 Willkommen zu LF8 - Themen und Zeitplan
+      - href: 02_Algorithmen.qmd
+        text: 02 Algorithmen
+      - href: 03_OOP_Klassendiagramm.qmd
+        text: 03 OOP Klassendiagramm
+      - href: 04_Dateiformate.qmd
+        text: 04 Dateiformate (CSV, JSON, XML)
+      - href: 05_HTTP_REST_SOAP.qmd
+        text: 05 HTTP-Methoden, REST APIs, SOAP
+      - href: 06_Datenbanken.qmd
+        text: 06 Datenbanken (SQL, NoSQL)
+
+filters:
+  - remove-fragments.lua
+
+format:
+  revealjs:
+    embed-resources: true
+    include-after-body: libs/backlink.html
+    css: libs/styles.css
+    logo: libs/_Images/logo-AFBB.svg
+    profile: public
+
+profiles:
+  internal:
+    # zum Zeigen, mit Bildern
+  public:
+    # zum Veröffentlichen, ohne manche Bilder
+
+publish:
+  gh-pages: true
